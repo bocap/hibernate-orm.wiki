@@ -7,6 +7,7 @@ I prefer to base the integration directly on the user's branch.  I will "rebase 
 
 ### Check their work
 This involves:
+
 * verifying the changes, which mostly involves running the tests (most likely you will need to use gradlew!)
 * checking code style
 * checking commit messages (i.e., making sure they reference the JIRA issue key) and amending any bad commit messages.
