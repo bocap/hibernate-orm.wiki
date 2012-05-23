@@ -21,7 +21,9 @@ Create a "topic" branch on which you will work.  The convention is to name the b
 Do yo thang
 
 ### Commit
-Commit the changes.  Be sure to use the JIRA issue key in the commit message.
+Commit the changes.  Be sure to use the JIRA issue key in the commit message.  
+
+_Prior to commiting, if you want to pull in the latest upstream changes (highly appreciated btw), please use rebasing rather than merging.  Merging creates "merge commits" that really muck up the project timeline._
 
 ### Push
 This is pushing the changes to your fork of the upstream repo.  Assuming the GitHub remote to your fork is named origin (which is the Git default on clone, although most people change these around based on personal taste): `git push origin HHH-123`
