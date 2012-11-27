@@ -13,4 +13,4 @@ For members of the development team, details on one approach for applying pull r
 
 Taking a page from the Gradle development team, I want to take a look at moving to a more formalized process for defining, discussing and scoping proposals for enhancements and new features.  The idea is that each such change would have its own wiki page.  At the very least this would make it easy for contributors to help implement these changes and ideally make it easier to document them later.
 
-See [Hibernate O/RM Development Proposals] for this list of proposals.
+See [Development Proposals](https://github.com/hibernate/hibernate-orm/wiki/Development-Proposals) for this list of proposals.
