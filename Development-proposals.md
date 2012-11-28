@@ -7,7 +7,7 @@ Proposals which are still in the discussion/design phase.
 * [JdbcSession](proposals-JdbcSession)
 * Merge Session/EntityManager
 * [Loader redesign](proposals-Loader-redesign)
-* SQL generation
+* [SQL generation](proposals-SQL-gen)
 
 
 ## In development
