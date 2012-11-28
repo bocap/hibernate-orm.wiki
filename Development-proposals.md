@@ -4,7 +4,7 @@ List of proposals for enhancements and new features.
 
 Proposals which are still in the discussion/design phase.
 
-* JdbcSession
+* [JdbcSession][JdbcSession-proposal]
 * Merge Session/EntityManager
 * Loader redesign
 * SQL generation
