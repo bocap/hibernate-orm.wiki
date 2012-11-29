@@ -2,13 +2,13 @@ The name here comes from the name often used on the database side.  It represent
 
 More to come...
 
-<a href="http://github.com/hibernate/hibernate-orm{{ page.url }}#disqus_thread" data-disqus-identifier="{{ page.url }}"></a>
+<a href="https://github.com/hibernate/hibernate-orm/wiki/Proposal---JdbcSession#disqus_thread" data-disqus-identifier="{{ page.url }}"></a>
 <div id="disqus_thread"></div>
 <script type="text/javascript">
 /* * * CONFIGURATION VARIABLES: EDIT BEFORE PASTING INTO YOUR WEBPAGE * * */
 var disqus_shortname = 'hibernate-orm';
-var disqus_identifier = '{{ page.url }}';
-var disqus_url = 'https://github.com/hibernate/hibernate-orm{{ page.url }}';
+var disqus_identifier = 'https://github.com/hibernate/hibernate-orm/wiki/Proposal---JdbcSession';
+var disqus_url = 'https://github.com/hibernate/hibernate-orm/wiki/Proposal---JdbcSession';
 
 /* * * DON'T EDIT BELOW THIS LINE * * */
 (function() {
@@ -25,8 +25,8 @@ dsq.src = 'http://' + disqus_shortname + '.disqus.com/embed.js';
 <script type="text/javascript">
 		/* * * CONFIGURATION VARIABLES: EDIT BEFORE PASTING INTO YOUR WEBPAGE * * */
 var disqus_shortname = 'hibernate-orm';
-var disqus_identifier = '{{ page.url }}';
-var disqus_url = 'https://github.com/hibernate/hibernate-orm{{ page.url }}';
+var disqus_identifier = 'https://github.com/hibernate/hibernate-orm/wiki/Proposal---JdbcSession';
+var disqus_url = 'https://github.com/hibernate/hibernate-orm/wiki/Proposal---JdbcSession';
 
 		/* * * DON'T EDIT BELOW THIS LINE * * */
 		(function () {
