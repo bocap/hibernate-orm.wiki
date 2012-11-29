@@ -2,7 +2,7 @@ The name here comes from the name often used on the database side.  It represent
 
 More to come...
 
-<a href="http://erjjones.github.com{{ page.url }}#disqus_thread" data-disqus-identifier="{{ page.url }}"></a>
+<a href="http://github.com/hibernate/hibernate-orm{{ page.url }}#disqus_thread" data-disqus-identifier="{{ page.url }}"></a>
 <div id="disqus_thread"></div>
 <script type="text/javascript">
 /* * * CONFIGURATION VARIABLES: EDIT BEFORE PASTING INTO YOUR WEBPAGE * * */
