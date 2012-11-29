@@ -4,10 +4,10 @@ List of proposals for enhancements and new features.
 
 Proposals which are still in the discussion/design phase.
 
-* [JdbcSession](proposals-JdbcSession)
+* [JdbcSession](Proposal---JdbcSession)
 * Merge Session/EntityManager
-* [Loader redesign](proposals-Loader-redesign)
-* [SQL generation](proposals-SQL-gen)
+* [Loader redesign](Proposal---Loader-redesign)
+* [SQL generation](Proposal---SQL-generation)
 
 
 ## In development
