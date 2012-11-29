@@ -7,6 +7,6 @@ Obviously, doing the same basic thing in 3 or more places is not ideal.  Additio
 
 The basic proposal here is to move to an AST based approach to generating SQL.
 
-_This proposal relates to the [Loader redesign](Loader-redesgn-proposal) proposal._
+_This proposal has a high correlation to the [Loader redesign](Proposal---Loader-redesign) proposal._
 
 More to come...
