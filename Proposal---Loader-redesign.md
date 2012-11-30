@@ -13,6 +13,8 @@ List of things to consider in implementing:
 * scrollable results + collection fetching should cause fetching to be done subsequently (subselect, etc).  That is to allow unification of the concepts of (a) load a row, (b) load a row sequentially and (c) load a row sequentially n reverse.  However, scrollable results + collection fetching + locking could be problematic
 * paging + collection fetching should automatically cause fetching to be done subsequently (subselect, etc).  This allows the paging numbers to refer to the number of results ultimately returned to the user rather than the number of SQL results, which is a more natural expectation
 * better overall handling for follow-on locking
+* I really like the idea of org.hibernate.loader.spi.AbstractResultProcessor.SubSelectFetchHandler for handling "follow on" stuff.  The general idea is a delegate which exposes 2 callbacks: one called as we process each row, and a second called after we are all done.  This pattern fits for both subselect fetching and follow-on locking.  _For that to work fully, would need to expand the current API there a bit to allow correlation during first callback between entity/collection and its corresponding return/fetch._
+
 
 Proof-of-concept work is housed at https://github.com/sebersole/hibernate-loader-redesign
 
