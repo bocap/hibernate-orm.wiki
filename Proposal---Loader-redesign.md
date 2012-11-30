@@ -8,4 +8,9 @@ The reasoning here is that this would allow better reuse of instances.  LoadPlan
 
 Also the LoadPlan would remain the same whether we are batching or not, how many ResultSets we are processing (think chained ResultSets or procedure cursor output params)
 
+
+Proof-of-concept work is housed at https://github.com/sebersole/hibernate-loader-redesign
+
+Jira is at https://hibernate.onjira.com/browse/HHH-7841
+
 More to come...
