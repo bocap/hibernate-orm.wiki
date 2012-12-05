@@ -1,4 +1,5 @@
 --------------------------------------------------------------------------------------
+
 JPA-related
 
 ElementCollection is annotated with @JoinTable, but should be @CollectionTable (should we allow @JoinTable?)
@@ -15,7 +16,9 @@ An attribute is annotated with @Embedded, its class is not annotated with @Embed
 	org/hibernate/test/annotations/derivedidentities/e5/b/DerivedIdentityIdClassParentSameIdTypeEmbeddedIdDepTest.java
 	org/hibernate/test/annotations/strategy/StrategyTest.java
 	org/hibernate/test/annotations/target/TargetTest.java
+
 ---------------------------------------------------------------------------------
+
 NPE DUE TO UNINITIALIZED STUFF IN COLLECTIONS
 
 org/hibernate/test/annotations/collectionelement/OrderByTest.java
@@ -36,13 +39,16 @@ list does not have index type bound; causes NPE
 	org/hibernate/test/querycache/HqlQueryCachePutResultTransformerTest.java
 
 ---------------------------------------------------------------------------------
+
 ELEMENT COLLECTIONS
 
 Element collection is not supported using annotations (Wrong attribute nature for toOne attribute: ELEMENT_COLLECTION_BASIC):
 	org/hibernate/test/annotations/embedded/EmbeddedTest
 	org/hibernate/test/annotations/collectionelement/CollectionElementTest
 	org/hibernate/test/annotations/override/AssociationOverrideTest
+
 ---------------------------------------------------------------------------------
+
 IDs
 
 key-many-to-one is not supported
@@ -121,6 +127,7 @@ one-to-many on a join table is not supported:
 	org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyJoinTest.java
 
 ---------------------------------------------------------------------------------
+
 INHERITANCE
 
 org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
@@ -143,9 +150,8 @@ org/hibernate/test/subclassfilter/DiscrimSubclassFilterTest.java
 org/hibernate/test/subclassfilter/JoinedSubclassFilterTest.java
 org/hibernate/test/subclassfilter/UnionSubclassFilterTest.java
 
-
-
 ---------------------------------------------------------------------------------
+
 Non-JPA:
 
 org/hibernate/test/annotations/any/AnyTest.java
@@ -156,6 +162,7 @@ org/hibernate/test/entitymode/map/basic/DynamicClassTest.java
 org/hibernate/test/entitymode/map/subclass/SubclassDynamicMapTest.java
 
 --------------------------------------------------------------------------------
+
 To be categorized:
 
 A mapped superclass cannot extend an entity:
