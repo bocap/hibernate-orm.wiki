@@ -1,4 +1,3 @@
-
 ### JPA-related
 
 #### ElementCollection is annotated with @JoinTable, but should be @CollectionTable (should we allow @JoinTable?)
@@ -9,14 +8,6 @@
 *	org/hibernate/test/annotations/collectionelement/QueryTest.java
 *	org/hibernate/test/annotations/indexcoll/IndexedCollectionTest.java
 *	org/hibernate/test/annotations/override/AssociationOverrideSchemaTest.java
-
-#### An attribute is annotated with @Embedded, its class is not annotated with @Embeddable (should this be allowed?):
-
-*	org/hibernate/test/annotations/cid/CompositeIdTest.java
-*	org/hibernate/test/annotations/derivedidentities/e3/a/DerivedIdentityEmbeddedIdParentIdClassTest.java
-*	org/hibernate/test/annotations/derivedidentities/e5/b/DerivedIdentityIdClassParentSameIdTypeEmbeddedIdDepTest.java
-*	org/hibernate/test/annotations/strategy/StrategyTest.java
-*	org/hibernate/test/annotations/target/TargetTest.java
 
 ### XML PROCESSING
 
@@ -427,4 +418,8 @@ one-to-one is not supported using annotations:
 * org/hibernate/test/typedmanytoone/TypedManyToOneTest.java
 * org/hibernate/test/typedonetoone/TypedOneToOneTest.java
 
-
+*	org/hibernate/test/annotations/cid/CompositeIdTest.java
+*	org/hibernate/test/annotations/derivedidentities/e3/a/DerivedIdentityEmbeddedIdParentIdClassTest.java
+*	org/hibernate/test/annotations/derivedidentities/e5/b/DerivedIdentityIdClassParentSameIdTypeEmbeddedIdDepTest.java
+*	org/hibernate/test/annotations/strategy/StrategyTest.java
+*	org/hibernate/test/annotations/target/TargetTest.java
