@@ -2,12 +2,11 @@
 
 #### ElementCollection is annotated with @JoinTable, but should be @CollectionTable (should we allow @JoinTable?)
 
-*	org/hibernate/test/annotations/collectionelement/indexedCollection/IndexedCollectionOfElementsTest.java
-*	org/hibernate/test/annotations/collectionelement/ordered/ElementCollectionSortingTest.java
-*	org/hibernate/test/annotations/cascade/CascadeToEmbeddedManyToOneTest.java
-*	org/hibernate/test/annotations/collectionelement/QueryTest.java
-*	org/hibernate/test/annotations/indexcoll/IndexedCollectionTest.java
-*	org/hibernate/test/annotations/override/AssociationOverrideSchemaTest.java
+
+(stliu) No, it should be _@CollectionTable_ that used with _@ElementCollection_ , all failing tests are fixed now (some one has been moved to another catalog)
+
+
+
 
 ### XML PROCESSING
 
@@ -72,6 +71,11 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 #### <nested-composite-element> is not supported:
 * org/hibernate/test/legacy/ComponentNotNullTest.java
+
+### @AttributeOverride / @AssociationOverride is not used 
+
+* org.hibernate.test.annotations.override.AssociationOverrideSchemaTest
+
 
 ### Derived (formula) values
 
@@ -288,7 +292,7 @@ one-to-one is not supported using annotations:
 * org/hibernate/test/annotations/join/JoinTest.java
 
 * org/hibernate/test/annotations/lob/SerializableToBlobTypeTest.java
-
+* org/hibernate/test/annotations/indexcoll/IndexedCollectionTest.java
 
 * org/hibernate/test/annotations/manytomany/ManyToManyTest.java
 * org/hibernate/test/annotations/manytoone/referencedcolumnname/ManyToOneReferencedColumnNameTest.java
@@ -337,8 +341,6 @@ one-to-one is not supported using annotations:
 * org/hibernate/test/collection/ordered/joinedInheritence/OrderCollectionOfJoinedHierarchyTest.java
 
 * org/hibernate/test/collection/original/CollectionTest.java
-
-* org/hibernate/test/component/cascading/toone/CascadeToComponentAssociationTest.java
 
 * org/hibernate/test/connections/SuppliedConnectionTest.java
 
@@ -419,7 +421,7 @@ one-to-one is not supported using annotations:
 * org/hibernate/test/typedonetoone/TypedOneToOneTest.java
 
 *	org/hibernate/test/annotations/cid/CompositeIdTest.java
-*	org/hibernate/test/annotations/derivedidentities/e3/a/DerivedIdentityEmbeddedIdParentIdClassTest.java
+
 *	org/hibernate/test/annotations/derivedidentities/e5/b/DerivedIdentityIdClassParentSameIdTypeEmbeddedIdDepTest.java
 *	org/hibernate/test/annotations/strategy/StrategyTest.java
 *	org/hibernate/test/annotations/target/TargetTest.java
