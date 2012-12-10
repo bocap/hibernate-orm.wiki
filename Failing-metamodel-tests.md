@@ -57,7 +57,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/legacy/ParentChildTest
 * org/hibernate/test/ternary/TernaryTest
 
-### <idbag> is not supported yet:
+### "idbag" is not supported yet:
 
 * org/hibernate/test/idbag/IdBagTest.java
 * org/hibernate/test/collection/idbag/PersistentIdBagTest.java
