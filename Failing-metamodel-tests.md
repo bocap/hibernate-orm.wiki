@@ -89,9 +89,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/collection/map/PersistentMapTest
 * org/hibernate/test/map/MapIndexFormulaTest
 
-#### many-to-one using formula join:
-* org/hibernate/test/formulajoin/FormulaJoinTest.java
-
 ### IDs
 
 #### "hilo"/TableGenerator ID generator not working (TableGenerator is deprecated; should the ID generator be changed for these tests? if so, to which generator?):
@@ -143,6 +140,13 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 #### Property-ref to uninitialized embeddable field (or property)
 * org/hibernate/test/propertyref/component/partial/PartialComponentPropertyRefTest.java
 
+#### <properties> is not supported yet
+* org/hibernate/test/abstractembeddedcomponents/propertyref/AbstractComponentPropertyRefTest
+* org/hibernate/test/bidi/AuctionTest
+* org/hibernate/test/formulajoin/FormulaJoinTest
+* org/hibernate/test/cuk/CompositePropertyRefTest
+* org/hibernate/test/propertyref/inheritence/joined/JoinedSubclassPropertyRefTest
+
 #### Property-ref to attribute in super-EntityBinding:
 
 * org/hibernate/test/propertyref/inheritence/discrim/SubclassPropertyRefTest.java
@@ -169,12 +173,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 
 ### ASSOCIATIONS
-
-one-to-one:
-
-Bidirectional one-to-one is not supported
-* org/hibernate/test/abstractembeddedcomponents/propertyref/AbstractComponentPropertyRefTest.java
-* org/hibernate/test/cuk/CompositePropertyRefTest.java
 
 one-to-one is not supported using annotations:
 	org/hibernate/test/annotations/entity/BasicHibernateAnnotationsTest.java
@@ -215,7 +213,6 @@ one-to-one is not supported using annotations:
 ### INHERITANCE
 
 #### Joined-subclass is not supported yet
-* org/hibernate/test/propertyref/inheritence/joined/JoinedSubclassPropertyRefTest.java
 * org/hibernate/test/legacy/SQLFunctionsTest.java
 
 #### Union-subclass is not supported yet
@@ -323,8 +320,6 @@ one-to-one is not supported using annotations:
 * org/hibernate/test/annotations/xml/hbm/HbmWithIdentityTest.java
 
 * org/hibernate/test/batchfetch/BatchFetchTest.java
-
-* org/hibernate/test/bidi/AuctionTest.java
 
 * org/hibernate/test/cid/CompositeIdWithGeneratorTest.java
 
