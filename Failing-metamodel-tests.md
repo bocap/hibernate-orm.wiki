@@ -36,7 +36,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 	* org/hibernate/test/querycache/HqlQueryCacheNormalResultTransformerTest.java
 	* org/hibernate/test/querycache/HqlQueryCachePutResultTransformerTest.java
 
-### <map-key-many-to-many>, <composite-map-key>, <index>, <composite-index>, <index-many-to-many>, and <index-many-to-any> NOT SUPPORTED; (message maybe out-of-date...)
+### HBM "map-key-many-to-many", "composite-map-key", "index", "composite-index", "index-many-to-many", and "index-many-to-any" NOT SUPPORTED; (message maybe out-of-date...)
 
 * org/hibernate/test/criteria/CriteriaQueryTest.java
 * org/hibernate/test/collection/backref/map/compkey/BackrefCompositeMapKeyTest
