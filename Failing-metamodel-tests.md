@@ -140,7 +140,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 #### Property-ref to uninitialized embeddable field (or property)
 * org/hibernate/test/propertyref/component/partial/PartialComponentPropertyRefTest.java
 
-#### <properties> is not supported yet
+#### HBM "properties" is not supported yet
 * org/hibernate/test/abstractembeddedcomponents/propertyref/AbstractComponentPropertyRefTest
 * org/hibernate/test/bidi/AuctionTest
 * org/hibernate/test/formulajoin/FormulaJoinTest
