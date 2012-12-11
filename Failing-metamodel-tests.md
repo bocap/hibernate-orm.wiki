@@ -11,6 +11,7 @@
 ### XML PROCESSING
 
 Invalid content was found starting with element 'sql-delete'. One of '{"http://www.hibernate.org/xsd/hibernate-mapping":filter}' is expected.]:
+
 * org/hibernate/test/legacy/CustomSQLTest.java
 
 ### NPE DUE TO UNINITIALIZED STUFF IN COLLECTIONS
@@ -22,19 +23,10 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 ##### Index column value is not initialized, resulting in NPE:
 
 * org/hibernate/test/annotations/enumerated/mapkey/MapKeyEnumeratedTest.java
-* org/hibernate/test/propertyref/DoesNotWorkTest.java
 
 # list does not have index type bound; causes NPE
 
-	* org/hibernate/test/cid/CompositeIdTest.java
-	* org/hibernate/test/legacy/MultiTableTest.java
-	* org/hibernate/test/legacy/SQLLoaderTest.java
-	* org/hibernate/test/querycache/CriteriaQueryCacheIgnoreResultTransformerTest.java
-	* org/hibernate/test/querycache/CriteriaQueryCacheNormalResultTransformerTest.java
-	* org/hibernate/test/querycache/CriteriaQueryCachePutResultTransformerTest.java
-	* org/hibernate/test/querycache/HqlQueryCacheIgnoreResultTransformerTest.java
-	* org/hibernate/test/querycache/HqlQueryCacheNormalResultTransformerTest.java
-	* org/hibernate/test/querycache/HqlQueryCachePutResultTransformerTest.java
+
 
 ### HBM "map-key-many-to-many", "composite-map-key", "index", "composite-index", "index-many-to-many", and "index-many-to-any" NOT SUPPORTED; (message maybe out-of-date...)
 
@@ -56,6 +48,10 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/legacy/FumTest
 * org/hibernate/test/legacy/ParentChildTest
 * org/hibernate/test/ternary/TernaryTest
+
+### NotYetImplementedException: join key column sql type is not binded if not explicitly set
+
+* org/hibernate/test/legacy/SQLLoaderTest.java
 
 ### "idbag" is not supported yet:
 
@@ -187,6 +183,10 @@ one-to-one is not supported using annotations:
 	org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest.java
 	org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java
 
+#### NotYetImplementedException: One-to-one using annotations is not supported yet
+
+* org/hibernate/test/cid/CompositeIdTest.java
+
 #### one-to-one on a join table is not supported yet
 * org/hibernate/test/onetoone/link/OneToOneLinkTest
 
@@ -214,6 +214,7 @@ one-to-one is not supported using annotations:
 
 #### Joined-subclass is not supported yet
 * org/hibernate/test/legacy/SQLFunctionsTest.java
+* org/hibernate/test/legacy/MultiTableTest.java
 
 #### Union-subclass is not supported yet
 * org/hibernate/test/propertyref/inheritence/union/UnionSubclassPropertyRefTest.java
