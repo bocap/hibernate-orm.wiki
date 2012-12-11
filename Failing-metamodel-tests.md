@@ -183,9 +183,6 @@ one-to-one is not supported using annotations:
 	org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest.java
 	org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java
 
-#### NotYetImplementedException: One-to-one using annotations is not supported yet
-
-* org/hibernate/test/cid/CompositeIdTest.java
 
 #### one-to-one on a join table is not supported yet
 * org/hibernate/test/onetoone/link/OneToOneLinkTest
