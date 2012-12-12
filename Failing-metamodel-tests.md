@@ -94,6 +94,15 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/idgen/enhanced/table/BasicTableTest.java
 * org/hibernate/test/idgen/enhanced/table/HiLoTableTest.java
 
+
+#### virtual id attribute 
+
+* org.hibernate.test.legacy.MasterDetailTest
+
+    see [HHH-7858](https://hibernate.onjira.com/browse/HHH-7858)    
+
+
+
 #### key-many-to-one is not supported
 	*	org/hibernate/test/annotations/cid/keymanytoone/EagerKeyManyToOneTest.java
 	*	org/hibernate/test/keymanytoone/bidir/embedded/KeyManyToOneTest.java
@@ -158,14 +167,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 #### Bug with qualified entity class not in specified package
 * org/hibernate/test/manytomanyassociationclass/compositeid/ManyToManyAssociationClassCompositeIdTest.java
-
-### META-ATTRIBUTES
-
-#### NPE getting MetaAttribute:
-* org/hibernate/test/legacy/MasterDetailTest.java
-
-
-
 
 
 ### ASSOCIATIONS
