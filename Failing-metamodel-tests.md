@@ -161,7 +161,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 ### META-ATTRIBUTES
 
-* NPE getting MetaAttribute:
+#### NPE getting MetaAttribute:
 * org/hibernate/test/legacy/MasterDetailTest.java
 
 
@@ -170,18 +170,18 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 ### ASSOCIATIONS
 
-one-to-one is not supported using annotations:
-	org/hibernate/test/annotations/entity/BasicHibernateAnnotationsTest.java
-	org/hibernate/test/annotations/cascade/circle/identity/CascadeCircleIdentityIdTest.java
-	org/hibernate/test/annotations/cascade/circle/sequence/CascadeCircleSequenceIdTest.java
-	org/hibernate/test/annotations/cascade/NonNullableCircularDependencyCascadeTest.java
-	org/hibernate/test/annotations/manytoone/ManyToOneJoinTest.java
-	org/hibernate/test/annotations/manytoone/ManyToOneTest.java
-	org/hibernate/test/annotations/naturalid/ImmutableNaturalKeyLookupTest.java
-	org/hibernate/test/annotations/onetoone/hhh4851/HHH4851Test.java
-	org/hibernate/test/annotations/onetoone/OneToOneTest.java
-	org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest.java
-	org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java
+#### one-to-one is not supported using annotations:
+* org/hibernate/test/annotations/entity/BasicHibernateAnnotationsTest.java
+* org/hibernate/test/annotations/cascade/circle/identity/CascadeCircleIdentityIdTest.java
+* org/hibernate/test/annotations/cascade/circle/sequence/CascadeCircleSequenceIdTest.java
+* org/hibernate/test/annotations/cascade/NonNullableCircularDependencyCascadeTest.java
+* org/hibernate/test/annotations/manytoone/ManyToOneJoinTest.java
+* org/hibernate/test/annotations/manytoone/ManyToOneTest.java
+* org/hibernate/test/annotations/naturalid/ImmutableNaturalKeyLookupTest.java
+* org/hibernate/test/annotations/onetoone/hhh4851/HHH4851Test.java
+* org/hibernate/test/annotations/onetoone/OneToOneTest.java
+* org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest.java
+* org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java
 
 
 #### one-to-one on a join table is not supported yet
