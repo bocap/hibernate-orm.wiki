@@ -65,7 +65,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 	*	org/hibernate/test/annotations/collectionelement/CollectionElementTest
 	*	org/hibernate/test/annotations/override/AssociationOverrideTest
 
-#### <nested-composite-element> is not supported:
+#### "nested-composite-element" is not supported:
 * org/hibernate/test/legacy/ComponentNotNullTest.java
 
 ### @AttributeOverride / @AssociationOverride is not used 
