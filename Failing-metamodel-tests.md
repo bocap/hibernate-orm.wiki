@@ -216,7 +216,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 #### Union-subclass is not supported yet
 * org/hibernate/test/propertyref/inheritence/union/UnionSubclassPropertyRefTest.java
-* org/hibernate/test/legacy/IJ2Test.java
+
 
 ### Subclass extended in separate hbm.xml file
 * org/hibernate/test/legacy/ABCTest.java
@@ -227,7 +227,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/inheritance/joined/JoinedSubclassTest.java
 * org/hibernate/test/annotations/inheritance/mixed/SubclassTest.java
 * org/hibernate/test/annotations/inheritance/SubclassTest.java
-* org/hibernate/test/annotations/inheritance/union/SubclassTest.java
+
 * org/hibernate/test/annotations/JoinedSubclassTest.java
 
 * org/hibernate/test/annotations/filter/subclass/joined/JoinedSubClassTest.java
@@ -235,7 +235,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/filter/subclass/tableperclass/TablePerClassTest.java
 
 
-* org/hibernate/test/unionsubclass2/UnionSubclassTest.java
+
 * org/hibernate/test/unionsubclass/alias/SellCarTest.java
 * org/hibernate/test/unionsubclass/UnionSubclassTest.java
 
@@ -297,8 +297,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/onetomany/OrderByTest.java
 
 * org/hibernate/test/annotations/override/AttributeOverrideTest.java
-
-* org/hibernate/test/annotations/polymorphism/PolymorphismTest.java
 
 * org/hibernate/test/annotations/query/QueryAndSQLTest.java
 * org/hibernate/test/annotations/quote/QuoteGlobalTest.java
