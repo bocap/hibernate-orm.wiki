@@ -136,11 +136,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/derivedidentities/e6/a/DerivedIdentityEmbeddedIdParentSameIdTypeIdClassDepTest.java
 * org/hibernate/test/annotations/derivedidentities/e6/b/DerivedIdentityEmbeddedIdParentSameIdTypeEmbeddedIdDepTest.java
 
-### PROPERTY-REFS
-
-#### Property-ref to uninitialized embeddable field (or property)
-* org/hibernate/test/propertyref/component/partial/PartialComponentPropertyRefTest.java
-
 #### HBM "properties" is not supported yet
 * org/hibernate/test/abstractembeddedcomponents/propertyref/AbstractComponentPropertyRefTest
 * org/hibernate/test/bidi/AuctionTest
