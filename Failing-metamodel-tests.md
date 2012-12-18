@@ -333,9 +333,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/dynamicentity/tuplizer2/ImprovedTuplizerDynamicEntityTest.java
 * org/hibernate/test/dynamicentity/tuplizer/TuplizerDynamicEntityTest.java
 
-* org/hibernate/test/event/collection/association/bidirectional/manytomany/BidirectionalManyToManySetToSetCollectionEventTest.java
-* org/hibernate/test/event/collection/association/unidirectional/manytomany/UnidirectionalManyToManyBagCollectionEventTest.java
-
 * org/hibernate/test/events/CallbackTest.java
 
 
@@ -346,13 +343,9 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 * org/hibernate/test/hql/joinedSubclass/JoinedSubclassBulkManipTest.java
 
-
-
 * org/hibernate/test/idgen/enhanced/sequence/BasicSequenceTest.java
 
 * org/hibernate/test/idgen/identity/joinedSubClass/JoinedSubclassHierarchyWithIdentityGenerationTest.java
-
-
 
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyTest.java
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyFailureExpectedTest.java
@@ -371,11 +364,9 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 * org/hibernate/test/jpa/proxy/JPAProxyTest.java
 
-
 * org/hibernate/test/legacy/MapTest.java
 * org/hibernate/test/legacy/OneToOneCacheTest.java
 * org/hibernate/test/legacy/QueryByExampleTest.java
-
 
 * org/hibernate/test/manytomanyassociationclass/surrogateid/generated/ManyToManyAssociationClassGeneratedIdTest.java
 * org/hibernate/test/manytomany/batchload/BatchedManyToManyTest.java
