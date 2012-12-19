@@ -112,9 +112,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/idmanytoone/alphabetical/AlphabeticalIdManyToOneTest.java
 * org/hibernate/test/annotations/idmanytoone/IdManyToOneTest.java
 
-* org/hibernate/test/annotations/id/generationmappings/NewGeneratorMappingsTest.java
 * org/hibernate/test/annotations/id/sequences/HibernateSequenceTest.java
-* org/hibernate/test/annotations/id/sequences/IdTest.java
 
 * Derived IDs are not supported:
 
@@ -343,8 +341,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 * org/hibernate/test/hql/joinedSubclass/JoinedSubclassBulkManipTest.java
 
-* org/hibernate/test/idgen/enhanced/sequence/BasicSequenceTest.java
-
 * org/hibernate/test/idgen/identity/joinedSubClass/JoinedSubclassHierarchyWithIdentityGenerationTest.java
 
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyTest.java
@@ -378,7 +374,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/naturalid/nullable/NullableNaturalIdTest.java
 * org/hibernate/test/ondelete/OnDeleteTest.java
 
-* org/hibernate/test/optlock/OptimisticLockTest.java
 * org/hibernate/test/ordered/OrderByTest.java
 
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java
@@ -390,9 +385,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/stats/StatsTest.java
 
 * org/hibernate/test/tm/CMTTest.java
-
-* org/hibernate/test/typedmanytoone/TypedManyToOneTest.java
-* org/hibernate/test/typedonetoone/TypedOneToOneTest.java
 
 *	org/hibernate/test/annotations/cid/CompositeIdTest.java
 
