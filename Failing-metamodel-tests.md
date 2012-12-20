@@ -358,8 +358,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/join/JoinTest.java
 * org/hibernate/test/join/OptionalJoinTest.java
 
-* org/hibernate/test/jpa/proxy/JPAProxyTest.java
-
 * org/hibernate/test/legacy/MapTest.java
 * org/hibernate/test/legacy/OneToOneCacheTest.java
 * org/hibernate/test/legacy/QueryByExampleTest.java
