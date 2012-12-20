@@ -389,3 +389,4 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 *	org/hibernate/test/annotations/derivedidentities/e5/b/DerivedIdentityIdClassParentSameIdTypeEmbeddedIdDepTest.java
 *	org/hibernate/test/annotations/strategy/StrategyTest.java
 *	org/hibernate/test/annotations/target/TargetTest.java
+* org.hibernate.test.jpa.proxy.JPAProxyTest
