@@ -145,6 +145,19 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 * org/hibernate/test/propertyref/inheritence/discrim/SubclassPropertyRefTest.java
 
+#### temp tables are not supported:
+
+*	org/hibernate/test/onetomany/OneToManyTest.java
+*	org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyJoinTest.java
+*	org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyJoinFailureExpectedTest.java
+*	org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyJoinTest.java
+*	org/hibernate/test/immutable/entitywithmutablecollection/noninverse/EntityWithNonInverseOneToManyJoinTest.java
+*	org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyJoinTest.java
+
+### extra lazy collection is not working
+
+* org/hibernate/test/collection/original/CollectionTest.testExtraLazy
+
 ### NAMED QUERIES
 
 ### Named SQLQuery with return-join-element fails
@@ -187,15 +200,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/orphan/one2one/fk/composite/DeleteOneToOneOrphansTest.java
 * org/hibernate/test/orphan/one2one/fk/reversed/bidirectional/DeleteOneToOneOrphansTest.java
 * org/hibernate/test/orphan/one2one/fk/reversed/unidirectional/DeleteOneToOneOrphansTest.java
-
-#### one-to-many on a join table is not supported:
-
-*	org/hibernate/test/onetomany/OneToManyTest.java
-*	org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyJoinTest.java
-*	org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyJoinFailureExpectedTest.java
-*	org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyJoinTest.java
-*	org/hibernate/test/immutable/entitywithmutablecollection/noninverse/EntityWithNonInverseOneToManyJoinTest.java
-*	org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyJoinTest.java
 
 ### INHERITANCE
 
@@ -321,8 +325,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 * org/hibernate/test/collection/ordered/joinedInheritence/OrderCollectionOfJoinedHierarchyTest.java
 
-* org/hibernate/test/collection/original/CollectionTest.java
-
 * org/hibernate/test/connections/SuppliedConnectionTest.java
 
 * org/hibernate/test/cut/CompositeUserTypeTest.java
@@ -354,9 +356,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/interfaceproxy/InterfaceProxyTest.java
 
 * org/hibernate/test/joinedsubclass/JoinedSubclassTest.java
-
-* org/hibernate/test/join/JoinTest.java
-* org/hibernate/test/join/OptionalJoinTest.java
 
 * org/hibernate/test/legacy/MapTest.java
 * org/hibernate/test/legacy/OneToOneCacheTest.java
