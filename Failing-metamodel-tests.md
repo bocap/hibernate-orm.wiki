@@ -98,16 +98,10 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
     see [HHH-7858](https://hibernate.onjira.com/browse/HHH-7858)    
 
+#### key-many-to-one bugs
 
+* org.hibernate.test.keymanytoone.bidir.embedded.KeyManyToOneTest (key-many-to-one attribute FK is joined twice)
 
-#### key-many-to-one is not supported
-	*	org/hibernate/test/annotations/cid/keymanytoone/EagerKeyManyToOneTest.java
-	*	org/hibernate/test/keymanytoone/bidir/embedded/KeyManyToOneTest.java
-	*	org/hibernate/test/keymanytoone/bidir/component/EagerKeyManyToOneTest.java
-	*	org/hibernate/test/keymanytoone/bidir/component/LazyKeyManyToOneTest.java
-	*	org/hibernate/test/idprops/IdentifierPropertyReferencesTest
-	*	org/hibernate/test/keymanytoone/bidir/component/EagerKeyManyToOneTest
-	*	org/hibernate/test/keymanytoone/bidir/component/LazyKeyManyToOneTest
 
 * org/hibernate/test/annotations/idclassgeneratedvalue/IdClassGeneratedValueTest.java
 * org/hibernate/test/annotations/idmanytoone/alphabetical/AlphabeticalIdManyToOneTest.java
@@ -134,6 +128,11 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/derivedidentities/e5/c/ForeignGeneratorViaMapsIdTest.java
 * org/hibernate/test/annotations/derivedidentities/e6/a/DerivedIdentityEmbeddedIdParentSameIdTypeIdClassDepTest.java
 * org/hibernate/test/annotations/derivedidentities/e6/b/DerivedIdentityEmbeddedIdParentSameIdTypeEmbeddedIdDepTest.java
+
+### Immutable collections
+
+* org.hibernate.test.immutable.ImmutableTest.testImmutableCollectionWithMerge (immutable collection was changed with merge)
+* org.hibernate.test.immutable.ImmutableTest.testImmutableCollectionWithUpdate (reassociated object has a dirty collection with update)
 
 #### HBM "properties" is not supported yet
 * org/hibernate/test/abstractembeddedcomponents/propertyref/AbstractComponentPropertyRefTest
@@ -196,7 +195,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/onetoone/link/OneToOneLinkTest.java
 * org/hibernate/test/onetoone/nopojo/DynamicMapOneToOneTest.java
 * org/hibernate/test/onetoone/optional/OptionalOneToOneTest.java
-* org/hibernate/test/onetoone/singletable/DiscrimSubclassOneToOneTest.java
 
 * org/hibernate/test/orphan/one2one/fk/composite/DeleteOneToOneOrphansTest.java
 * org/hibernate/test/orphan/one2one/fk/reversed/bidirectional/DeleteOneToOneOrphansTest.java
@@ -350,7 +348,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyFailureExpectedTest.java
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyTest.java
 * org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyTest.java
-* org/hibernate/test/immutable/ImmutableTest.java
 
 * org/hibernate/test/interceptor/InterceptorTest.java
 
