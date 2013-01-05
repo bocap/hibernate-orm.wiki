@@ -205,6 +205,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 #### Joined-subclass is not supported yet
 * org/hibernate/test/legacy/SQLFunctionsTest.java
 * org/hibernate/test/legacy/MultiTableTest.java
+* org/hibernate/test/ondelete/OnDeleteTest.java
 
 #### Union-subclass is not supported yet
 * org/hibernate/test/propertyref/inheritence/union/UnionSubclassPropertyRefTest.java
@@ -332,10 +333,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/dynamicentity/tuplizer2/ImprovedTuplizerDynamicEntityTest.java
 * org/hibernate/test/dynamicentity/tuplizer/TuplizerDynamicEntityTest.java
 
-* org/hibernate/test/events/CallbackTest.java
-
-
-
 * org/hibernate/test/filter/DynamicFilterTest.java
 * org/hibernate/test/filter/hql/BasicFilteredBulkManipulationTest.java
 * org/hibernate/test/filter/hql/JoinedFilteredBulkManipulationTest.java
@@ -367,7 +364,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/naturalid/inheritance/InheritedNaturalIdTest.java
 * org/hibernate/test/naturalid/mutable/MutableNaturalIdTest.java
 * org/hibernate/test/naturalid/nullable/NullableNaturalIdTest.java
-* org/hibernate/test/ondelete/OnDeleteTest.java
+
 
 * org/hibernate/test/ordered/OrderByTest.java
 
