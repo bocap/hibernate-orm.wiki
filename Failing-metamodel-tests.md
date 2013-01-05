@@ -165,11 +165,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/joinfetch/JoinFetchTest.java
 * org/hibernate/test/resulttransformer/ResultTransformerTest.java
 
-### IMPORTS
-
-#### Bug with qualified entity class not in specified package
-* org/hibernate/test/manytomanyassociationclass/compositeid/ManyToManyAssociationClassCompositeIdTest.java
-
 
 ### ASSOCIATIONS
 
