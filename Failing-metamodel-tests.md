@@ -362,8 +362,8 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/mixed/MixedTest.java
 * org/hibernate/test/namingstrategy/NamingStrategyTest.java
 * org/hibernate/test/naturalid/inheritance/InheritedNaturalIdTest.java
-* org/hibernate/test/naturalid/mutable/MutableNaturalIdTest.java
-* org/hibernate/test/naturalid/nullable/NullableNaturalIdTest.java
+
+
 
 
 * org/hibernate/test/ordered/OrderByTest.java
