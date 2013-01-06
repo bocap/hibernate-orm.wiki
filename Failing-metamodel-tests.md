@@ -220,7 +220,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 * org/hibernate/test/annotations/filter/subclass/joined/JoinedSubClassTest.java
 * org/hibernate/test/annotations/filter/subclass/singletable/SingleTableTest.java
-* org/hibernate/test/annotations/filter/subclass/tableperclass/TablePerClassTest.java
+
 
 
 
