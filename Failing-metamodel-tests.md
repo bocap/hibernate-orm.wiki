@@ -219,7 +219,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/JoinedSubclassTest.java
 
 * org/hibernate/test/annotations/filter/subclass/joined/JoinedSubClassTest.java
-* org/hibernate/test/annotations/filter/subclass/singletable/SingleTableTest.java
+
 
 
 
@@ -262,7 +262,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/beanvalidation/DDLWithoutCallbackTest.java
 * org/hibernate/test/annotations/engine/collection/UnidirCollectionWithMultipleOwnerTest.java
 
-* org/hibernate/test/annotations/filter/secondarytable/SecondaryTableTest.java
 
 * org/hibernate/test/annotations/generics/EmbeddedGenericsTest.java
 * org/hibernate/test/annotations/generics/GenericsTest.java
