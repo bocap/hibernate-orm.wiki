@@ -28,26 +28,23 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 
 
-### HBM "map-key-many-to-many", "composite-map-key", "index", "composite-index", "index-many-to-many", and "index-many-to-any" NOT SUPPORTED; (message maybe out-of-date...)
-
-* org/hibernate/test/criteria/CriteriaQueryTest.java
-* org/hibernate/test/collection/backref/map/compkey/BackrefCompositeMapKeyTest
-* org/hibernate/test/criteria/CriteriaQueryTest
-* org/hibernate/test/hql/ASTParserLoadingOrderByTest
-* org/hibernate/test/hql/ASTParserLoadingTest
-* org/hibernate/test/hql/BulkManipulationTest
+### HBM "map-key-many-to-many", "index", "composite-index", "index-many-to-many", and "index-many-to-any" NOT SUPPORTED; (message maybe out-of-date...)
 * org/hibernate/test/hql/ClassicTranslatorTest
 * org/hibernate/test/hql/CriteriaClassicAggregationReturnTest
-* org/hibernate/test/hql/CriteriaHQLAlignmentTest
-* org/hibernate/test/hql/EJBQLTest
 * org/hibernate/test/hql/HQLTest
-* org/hibernate/test/hql/ScrollableCollectionFetchingTest
-* org/hibernate/test/hql/WithClauseTest
-* org/hibernate/test/legacy/ABCProxyTest
 * org/hibernate/test/legacy/FooBarTest
 * org/hibernate/test/legacy/FumTest
 * org/hibernate/test/legacy/ParentChildTest
 * org/hibernate/test/ternary/TernaryTest
+
+### HBM "composite-map-key" is not supported yet
+* org/hibernate/test/collection/backref/map/compkey/BackrefCompositeMapKeyTest
+
+<many-to-any not supported yet
+* org/hibernate/test/hql/ASTParserLoadingTest
+
+Nested composite collection element is not supported yet.
+* org/hibernate/test/hql/EJBQLTest
 
 ### NotYetImplementedException: join key column sql type is not binded if not explicitly set
 
@@ -198,9 +195,19 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 ### INHERITANCE
 
 #### Joined-subclass is not supported yet
+* org/hibernate/test/hql/ScrollableCollectionFetchingTest
 * org/hibernate/test/legacy/SQLFunctionsTest.java
 * org/hibernate/test/legacy/MultiTableTest.java
 * org/hibernate/test/ondelete/OnDeleteTest.java
+
+##### JoinedSubclassEntityPersister.tableKeyColumns is null
+* org/hibernate/test/criteria/CriteriaQueryTest.java
+* org/hibernate/test/hql/ASTParserLoadingOrderByTest
+* org/hibernate/test/hql/BulkManipulationTest
+* org/hibernate/test/hql/CriteriaHQLAlignmentTest
+* org/hibernate/test/hql/WithClauseTest
+
+
 
 #### Union-subclass is not supported yet
 * org/hibernate/test/propertyref/inheritence/union/UnionSubclassPropertyRefTest.java
@@ -230,7 +237,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/subclassfilter/DiscrimSubclassFilterTest.java
 * org/hibernate/test/subclassfilter/JoinedSubclassFilterTest.java
 * org/hibernate/test/subclassfilter/UnionSubclassFilterTest.java
-
 
 
 ### Non-JPA:
@@ -344,6 +350,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 * org/hibernate/test/joinedsubclass/JoinedSubclassTest.java
 
+* org/hibernate/test/legacy/ABCProxyTest
 * org/hibernate/test/legacy/MapTest.java
 * org/hibernate/test/legacy/OneToOneCacheTest.java
 * org/hibernate/test/legacy/QueryByExampleTest.java
