@@ -28,13 +28,15 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 
 
-### HBM "map-key-many-to-many", "index", "composite-index", "index-many-to-many", and "index-many-to-any" NOT SUPPORTED; (message maybe out-of-date...)
+### HBM "index-many-to-many" NOT SUPPORTED
 * org/hibernate/test/hql/ClassicTranslatorTest
 * org/hibernate/test/hql/CriteriaClassicAggregationReturnTest
 * org/hibernate/test/hql/HQLTest
 * org/hibernate/test/legacy/FooBarTest
 * org/hibernate/test/legacy/FumTest
 * org/hibernate/test/legacy/ParentChildTest
+
+### HBM "map-key-many-to-many" NOT SUPPORTED
 * org/hibernate/test/ternary/TernaryTest
 
 ### HBM many-to-any not supported yet
