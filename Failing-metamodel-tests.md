@@ -192,6 +192,12 @@ Nested composite collection element is not supported yet.
 * org/hibernate/test/orphan/one2one/fk/reversed/bidirectional/DeleteOneToOneOrphansTest.java
 * org/hibernate/test/orphan/one2one/fk/reversed/unidirectional/DeleteOneToOneOrphansTest.java
 
+#### many-to-many
+
+* org/hibernate/test/annotations/quote/QuoteTest.java
+* org/hibernate/test/annotations/query/QueryAndSQLTest.java
+* org/hibernate/test/annotations/quote/QuoteGlobalTest.java
+
 ### INHERITANCE
 
 #### Joined-subclass is not supported yet
@@ -264,7 +270,6 @@ Nested composite collection element is not supported yet.
 ### TBD
 
 * org/hibernate/test/annotations/enumerated/ormXml/OrmXmlEnumTypeTest.java
-* org/hibernate/test/annotations/beanvalidation/DDLTest.java
 * org/hibernate/test/annotations/beanvalidation/DDLWithoutCallbackTest.java
 * org/hibernate/test/annotations/engine/collection/UnidirCollectionWithMultipleOwnerTest.java
 
@@ -291,9 +296,8 @@ Nested composite collection element is not supported yet.
 
 * org/hibernate/test/annotations/override/AttributeOverrideTest.java
 
-* org/hibernate/test/annotations/query/QueryAndSQLTest.java
-* org/hibernate/test/annotations/quote/QuoteGlobalTest.java
-* org/hibernate/test/annotations/quote/QuoteTest.java
+
+
 
 * org/hibernate/test/annotations/quote/resultsetmappings/ExplicitSqlResultSetMappingTest.java
 
