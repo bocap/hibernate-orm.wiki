@@ -16,10 +16,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 ### NPE DUE TO UNINITIALIZED STUFF IN COLLECTIONS
 
-#### element type is not initialized, causing NPE
-
-* org/hibernate/test/annotations/collectionelement/OrderByTest.java
-
 ##### Index column value is not initialized, resulting in NPE:
 
 * org/hibernate/test/annotations/enumerated/mapkey/MapKeyEnumeratedTest.java
@@ -364,11 +360,6 @@ Nested composite collection element is not supported yet.
 * org/hibernate/test/mixed/MixedTest.java
 * org/hibernate/test/namingstrategy/NamingStrategyTest.java
 * org/hibernate/test/naturalid/inheritance/InheritedNaturalIdTest.java
-
-
-
-
-* org/hibernate/test/ordered/OrderByTest.java
 
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java
 
