@@ -37,10 +37,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/legacy/ParentChildTest
 * org/hibernate/test/ternary/TernaryTest
 
-### HBM "composite-map-key" is not supported yet
-* org/hibernate/test/collection/backref/map/compkey/BackrefCompositeMapKeyTest
-
-<many-to-any not supported yet
+### HBM many-to-any not supported yet
 * org/hibernate/test/hql/ASTParserLoadingTest
 
 Nested composite collection element is not supported yet.
