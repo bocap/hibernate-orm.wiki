@@ -45,6 +45,11 @@ Nested composite collection element is not supported yet.
 
 * org/hibernate/test/legacy/SQLLoaderTest.java
 
+### referenced join columns do not correspond with columns bound for an attribute binding
+* org.hibernate.test.annotations.cid.CompositeIdTest
+* org.hibernate.test.annotations.manytoone.referencedcolumnname.ManyToOneReferencedColumnNameTest
+* org.hibernate.test.annotations.onetomany.OrderByTest
+
 ### "idbag" is not supported yet:
 
 * org/hibernate/test/idbag/IdBagTest.java
@@ -284,15 +289,10 @@ Nested composite collection element is not supported yet.
 * org/hibernate/test/annotations/indexcoll/IndexedCollectionTest.java
 
 * org/hibernate/test/annotations/manytomany/ManyToManyTest.java
-* org/hibernate/test/annotations/manytoone/referencedcolumnname/ManyToOneReferencedColumnNameTest.java
 * org/hibernate/test/annotations/manytoonewithformula/ManyToOneWithFormulaTest.java
 * org/hibernate/test/annotations/notfound/NotFoundTest.java
-* org/hibernate/test/annotations/onetomany/OrderByTest.java
 
 * org/hibernate/test/annotations/override/AttributeOverrideTest.java
-
-
-
 
 * org/hibernate/test/annotations/quote/resultsetmappings/ExplicitSqlResultSetMappingTest.java
 
@@ -370,8 +370,6 @@ Nested composite collection element is not supported yet.
 * org/hibernate/test/stats/StatsTest.java
 
 * org/hibernate/test/tm/CMTTest.java
-
-*	org/hibernate/test/annotations/cid/CompositeIdTest.java
 
 *	org/hibernate/test/annotations/derivedidentities/e5/b/DerivedIdentityIdClassParentSameIdTypeEmbeddedIdDepTest.java
 *	org/hibernate/test/annotations/strategy/StrategyTest.java
