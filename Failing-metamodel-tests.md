@@ -204,6 +204,9 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 #### Joined-subclass is not supported yet
 * org/hibernate/test/hql/ScrollableCollectionFetchingTest
 * org/hibernate/test/legacy/SQLFunctionsTest.java
+	
+	only _testBroken_ is failing now
+
 * org/hibernate/test/legacy/MultiTableTest.java
 * org/hibernate/test/ondelete/OnDeleteTest.java
 
@@ -302,13 +305,10 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/tableperclass/TablePerClassTest.java
 * org/hibernate/test/annotations/tuplizer/TuplizerTest.java
 * org/hibernate/test/annotations/uniqueconstraint/UniqueConstraintTest.java
-* org/hibernate/test/annotations/various/IndexTest.java
 * org/hibernate/test/annotations/various/readwriteexpression/ColumnTransformerTest.java
 * org/hibernate/test/annotations/xml/ejb3/Ejb3XmlTest.java
 * org/hibernate/test/annotations/xml/ejb3/OrmVersion1SupportedTest.java
 * org/hibernate/test/annotations/xml/hbm/HbmTest.java
-* org/hibernate/test/annotations/xml/hbm/HbmWithIdentityTest.java
-
 * org/hibernate/test/batchfetch/BatchFetchTest.java
 
 * org/hibernate/test/cid/CompositeIdWithGeneratorTest.java
@@ -322,9 +322,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/collection/custom/parameterized/ParameterizedUserCollectionTypeHbmVariantTest.java
 
 * org/hibernate/test/collection/map/hhh7557/EntityMapTest.java
-
-* org/hibernate/test/collection/ordered/joinedInheritence/OrderCollectionOfJoinedHierarchyTest.java
-
 * org/hibernate/test/connections/SuppliedConnectionTest.java
 
 * org/hibernate/test/cut/CompositeUserTypeTest.java
@@ -360,8 +357,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/manytomany/ordered/OrderedManyToManyTest.java
 * org/hibernate/test/mixed/MixedTest.java
 * org/hibernate/test/namingstrategy/NamingStrategyTest.java
-* org/hibernate/test/naturalid/inheritance/InheritedNaturalIdTest.java
-
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java
 
 * org/hibernate/test/queryplan/GetHqlQueryPlanTest.java
