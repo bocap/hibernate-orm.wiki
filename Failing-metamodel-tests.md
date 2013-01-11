@@ -38,9 +38,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 ### HBM many-to-any not supported yet
 * org/hibernate/test/hql/ASTParserLoadingTest
 
-Nested composite collection element is not supported yet.
-* org/hibernate/test/hql/EJBQLTest
-
 ### NotYetImplementedException: join key column sql type is not binded if not explicitly set
 
 * org/hibernate/test/legacy/SQLLoaderTest.java
@@ -59,12 +56,16 @@ Nested composite collection element is not supported yet.
 ### ELEMENT COLLECTIONS
 
 #### Element collection is not supported using annotations (Wrong attribute nature for toOne attribute: ELEMENT_COLLECTION_BASIC):
-	*	org/hibernate/test/annotations/embedded/EmbeddedTest
 	*	org/hibernate/test/annotations/collectionelement/CollectionElementTest
 	*	org/hibernate/test/annotations/override/AssociationOverrideTest
 
-#### "nested-composite-element" is not supported:
-* org/hibernate/test/legacy/ComponentNotNullTest.java
+#### Misc bugs with embeddables (HHH-7919):
+* org.hibernate.test.legacy.ComponentNotNullTest (HBM "nested-composite-element" is not supported)
+* org/hibernate/test/hql/EJBQLTest
+* org.hibernate.test.annotations.embedded.EmbeddedTest.testDefaultCollectionTable
+* org.hibernate.test.annotations.embedded.EmbeddedTest.testDottedProperty
+* org.hibernate.test.annotations.embedded.EmbeddedTest.testEmbeddableInsideEmbeddable
+* org.hibernate.test.annotations.embedded.EmbeddedTest.testEmbeddedSuperclass
 
 ### @AttributeOverride / @AssociationOverride is not used 
 
