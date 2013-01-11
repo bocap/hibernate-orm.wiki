@@ -344,9 +344,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyTest.java
 
 * org/hibernate/test/interfaceproxy/InterfaceProxyTest.java
-
-* org/hibernate/test/joinedsubclass/JoinedSubclassTest.java
-
 * org/hibernate/test/legacy/ABCProxyTest
 * org/hibernate/test/legacy/MapTest.java
 * org/hibernate/test/legacy/OneToOneCacheTest.java
