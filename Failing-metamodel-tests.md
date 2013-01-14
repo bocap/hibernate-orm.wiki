@@ -136,14 +136,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 * org/hibernate/test/propertyref/inheritence/discrim/SubclassPropertyRefTest.java
 
-#### temp tables are not supported:
-
-*	org/hibernate/test/onetomany/OneToManyTest.java
-*	org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyJoinTest.java
-*	org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyJoinTest.java
-*	org/hibernate/test/immutable/entitywithmutablecollection/noninverse/EntityWithNonInverseOneToManyJoinTest.java
-*	org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyJoinTest.java
-
 ### extra lazy collection is not working
 
 * org/hibernate/test/collection/original/CollectionTest.testExtraLazy
@@ -203,17 +195,12 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 ### INHERITANCE
 
 #### Joined-subclass is not supported yet
-* org/hibernate/test/hql/ScrollableCollectionFetchingTest
 * org/hibernate/test/legacy/MultiTableTest.java
-* org/hibernate/test/ondelete/OnDeleteTest.java
-
-	<key on-delete> is not binded
 
 ##### JoinedSubclassEntityPersister.tableKeyColumns is null
 * org.hibernate.test.criteria.CriteriaQueryTest#testCriteriaCollectionOfValue
 * org/hibernate/test/hql/ASTParserLoadingOrderByTest
 * org/hibernate/test/hql/BulkManipulationTest
-* org/hibernate/test/hql/CriteriaHQLAlignmentTest
 * org/hibernate/test/hql/WithClauseTest
 
 
@@ -233,13 +220,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/inheritance/SubclassTest.java
 
 * org/hibernate/test/annotations/JoinedSubclassTest.java
-
-* org/hibernate/test/annotations/filter/subclass/joined/JoinedSubClassTest.java
-
-
-
-
-
 * org/hibernate/test/unionsubclass/alias/SellCarTest.java
 * org/hibernate/test/unionsubclass/UnionSubclassTest.java
 
@@ -329,16 +309,9 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/filter/DynamicFilterTest.java
 * org/hibernate/test/filter/hql/BasicFilteredBulkManipulationTest.java
 * org/hibernate/test/filter/hql/JoinedFilteredBulkManipulationTest.java
-
-* org/hibernate/test/hql/joinedSubclass/JoinedSubclassBulkManipTest.java
-
-* org/hibernate/test/idgen/identity/joinedSubClass/JoinedSubclassHierarchyWithIdentityGenerationTest.java
-
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyTest.java
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyTest.java
 * org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyTest.java
-
-* org/hibernate/test/interfaceproxy/InterfaceProxyTest.java
 * org/hibernate/test/legacy/ABCProxyTest
 * org/hibernate/test/legacy/MapTest.java
 * org/hibernate/test/legacy/OneToOneCacheTest.java
@@ -347,7 +320,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/manytomanyassociationclass/surrogateid/generated/ManyToManyAssociationClassGeneratedIdTest.java
 * org/hibernate/test/manytomany/batchload/BatchedManyToManyTest.java
 * org/hibernate/test/manytomany/ordered/OrderedManyToManyTest.java
-* org/hibernate/test/mixed/MixedTest.java
 * org/hibernate/test/namingstrategy/NamingStrategyTest.java
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java
 
