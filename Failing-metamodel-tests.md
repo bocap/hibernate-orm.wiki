@@ -98,9 +98,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 #### key-many-to-one bugs
 
-* org.hibernate.test.keymanytoone.bidir.embedded.KeyManyToOneTest (key-many-to-one attribute FK is joined twice)
-
-
 * org/hibernate/test/annotations/idclassgeneratedvalue/IdClassGeneratedValueTest.java
 * org/hibernate/test/annotations/idmanytoone/alphabetical/AlphabeticalIdManyToOneTest.java
 * org/hibernate/test/annotations/idmanytoone/IdManyToOneTest.java
@@ -110,7 +107,7 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * Derived IDs are not supported:
 
 	* org/hibernate/test/annotations/derivedidentities/bidirectional/CompositeDerivedIdentityTest.java
-	* org/hibernate/test/annotations/derivedidentities/e1/a/DerivedIdentitySimpleParentIdClassDepTest.java
+	* org.hibernate.test.annotations.derivedidentities.e1.a.DerivedIdentitySimpleParentIdClassDepTest#testManyToOne
 	* org/hibernate/test/annotations/derivedidentities/e1/b2/IdClassGeneratedValueManyToOneTest.java
 	* org/hibernate/test/annotations/derivedidentities/e1/b/DerivedIdentitySimpleParentEmbeddedIdDepTest.java
 	* org/hibernate/test/annotations/derivedidentities/e1/b/specjmapid/IdMapManyToOneSpecjTest.java
@@ -127,10 +124,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/derivedidentities/e6/a/DerivedIdentityEmbeddedIdParentSameIdTypeIdClassDepTest.java
 * org/hibernate/test/annotations/derivedidentities/e6/b/DerivedIdentityEmbeddedIdParentSameIdTypeEmbeddedIdDepTest.java
 
-### Immutable collections
-
-* org.hibernate.test.immutable.ImmutableTest.testImmutableCollectionWithMerge (immutable collection was changed with merge)
-* org.hibernate.test.immutable.ImmutableTest.testImmutableCollectionWithUpdate (reassociated object has a dirty collection with update)
 
 #### HBM "properties" is not supported yet
 * org/hibernate/test/abstractembeddedcomponents/propertyref/AbstractComponentPropertyRefTest
@@ -147,7 +140,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 *	org/hibernate/test/onetomany/OneToManyTest.java
 *	org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyJoinTest.java
-*	org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyJoinFailureExpectedTest.java
 *	org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyJoinTest.java
 *	org/hibernate/test/immutable/entitywithmutablecollection/noninverse/EntityWithNonInverseOneToManyJoinTest.java
 *	org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyJoinTest.java
@@ -183,11 +175,20 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 #### one-to-one on a join table is not supported yet
 * org/hibernate/test/onetoone/link/OneToOneLinkTest
 
-* org/hibernate/test/onetoone/formula/OneToOneFormulaTest.java
+* org.hibernate.test.onetoone.formula.OneToOneFormulaTest#testOneToOneFormula
+
+	(stliu) Not sure if I understand this correctly, but I think it relates to the order of how we process the <key> and <key-many-to-one> elements.
+
+	I'm talking about _org.hibernate.metamodel.internal.source.hbm.RootEntitySourceImpl.NonAggregatedCompositeIdentifierSourceImpl#getAttributeSourcesMakingUpIdentifier_
+
+	In the above method, the <key> is added first and <key-many-to-one> second, in most case, this is fine, but not this test. Since the _formulas_ defined in the _Person_ are supposed to match this composite id, orderly. 
+
+	In the hbm file, they are matched correctly, but since we changed the order in the above method, so, when loading the Person and initialize the Address, it uses _Person#name_ (just loaded, as the first element defined in the formula) and _HOME_ (second formula) as the composite key to load _Address_ with sql "where address.personName = ? and address.personName = ?"
+
 * org/hibernate/test/onetoone/joined/JoinedSubclassOneToOneTest.java
 * org/hibernate/test/onetoone/link/OneToOneLinkTest.java
 * org/hibernate/test/onetoone/nopojo/DynamicMapOneToOneTest.java
-* org/hibernate/test/onetoone/optional/OptionalOneToOneTest.java
+
 
 * org/hibernate/test/orphan/one2one/fk/composite/DeleteOneToOneOrphansTest.java
 * org/hibernate/test/orphan/one2one/fk/reversed/bidirectional/DeleteOneToOneOrphansTest.java
@@ -203,15 +204,13 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 #### Joined-subclass is not supported yet
 * org/hibernate/test/hql/ScrollableCollectionFetchingTest
-* org/hibernate/test/legacy/SQLFunctionsTest.java
-	
-	only _testBroken_ is failing now
-
 * org/hibernate/test/legacy/MultiTableTest.java
 * org/hibernate/test/ondelete/OnDeleteTest.java
 
+	<key on-delete> is not binded
+
 ##### JoinedSubclassEntityPersister.tableKeyColumns is null
-* org/hibernate/test/criteria/CriteriaQueryTest.java
+* org.hibernate.test.criteria.CriteriaQueryTest#testCriteriaCollectionOfValue
 * org/hibernate/test/hql/ASTParserLoadingOrderByTest
 * org/hibernate/test/hql/BulkManipulationTest
 * org/hibernate/test/hql/CriteriaHQLAlignmentTest
@@ -282,9 +281,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/generics/GenericsTest.java
 
 * org/hibernate/test/annotations/identifiercollection/IdentifierCollectionTest.java
-
-* org/hibernate/test/annotations/immutable/ImmutableTest.java
-
 * org/hibernate/test/annotations/indexcoll/MapKeyTest.java
 
 * org/hibernate/test/annotations/join/JoinTest.java
@@ -339,7 +335,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/idgen/identity/joinedSubClass/JoinedSubclassHierarchyWithIdentityGenerationTest.java
 
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyTest.java
-* org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyFailureExpectedTest.java
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyTest.java
 * org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyTest.java
 
