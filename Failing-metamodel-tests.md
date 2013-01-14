@@ -1,13 +1,3 @@
-### JPA-related
-
-#### ElementCollection is annotated with @JoinTable, but should be @CollectionTable (should we allow @JoinTable?)
-
-
-(stliu) No, it should be _@CollectionTable_ that used with _@ElementCollection_ , all failing tests are fixed now (some one has been moved to another catalog)
-
-
-
-
 ### XML PROCESSING
 
 Invalid content was found starting with element 'sql-delete'. One of '{"http://www.hibernate.org/xsd/hibernate-mapping":filter}' is expected.]:
@@ -56,8 +46,9 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 ### ELEMENT COLLECTIONS
 
 #### Element collection is not supported using annotations (Wrong attribute nature for toOne attribute: ELEMENT_COLLECTION_BASIC):
-	*	org/hibernate/test/annotations/collectionelement/CollectionElementTest
-	*	org/hibernate/test/annotations/override/AssociationOverrideTest
+
+* org/hibernate/test/annotations/collectionelement/CollectionElementTest
+* org/hibernate/test/annotations/override/AssociationOverrideTest
 
 #### Misc bugs with embeddables (HHH-7919):
 * org.hibernate.test.legacy.ComponentNotNullTest (HBM "nested-composite-element" is not supported)
@@ -104,21 +95,21 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 * org/hibernate/test/annotations/id/sequences/HibernateSequenceTest.java
 
-* Derived IDs are not supported:
+#### Derived IDs are not supported:
 
-	* org/hibernate/test/annotations/derivedidentities/bidirectional/CompositeDerivedIdentityTest.java
-	* org.hibernate.test.annotations.derivedidentities.e1.a.DerivedIdentitySimpleParentIdClassDepTest#testManyToOne
-	* org/hibernate/test/annotations/derivedidentities/e1/b2/IdClassGeneratedValueManyToOneTest.java
-	* org/hibernate/test/annotations/derivedidentities/e1/b/DerivedIdentitySimpleParentEmbeddedIdDepTest.java
-	* org/hibernate/test/annotations/derivedidentities/e1/b/specjmapid/IdMapManyToOneSpecjTest.java
-	* org/hibernate/test/annotations/derivedidentities/e1/b/specjmapid/lazy/CompositeKeyDeleteTest.java
-	* org/hibernate/test/annotations/derivedidentities/e1/c/DerivedIdentitySimpleParentEmbeddedDepTest.java
-	* org/hibernate/test/annotations/derivedidentities/e2/a/DerivedIdentityIdClassParentIdClassDepTest.java
-	* org/hibernate/test/annotations/derivedidentities/e2/b/DerivedIdentityIdClassParentEmbeddedIdDepTest.java
-	* org/hibernate/test/annotations/derivedidentities/e3/b/DerivedIdentityEmbeddedIdParentEmbeddedIdDepTest.java
-	* org/hibernate/test/annotations/derivedidentities/e4/a/DerivedIdentitySimpleParentSimpleDepTest.java
-	* org/hibernate/test/annotations/derivedidentities/e4/b/DerivedIdentitySimpleParentSimpleDepMapsIdTest.java
-	* org/hibernate/test/annotations/derivedidentities/e5/a/DerivedIdentityIdClassParentSameIdTypeIdClassDepTest.java
+* org/hibernate/test/annotations/derivedidentities/bidirectional/CompositeDerivedIdentityTest.java
+* org.hibernate.test.annotations.derivedidentities.e1.a.DerivedIdentitySimpleParentIdClassDepTest#testManyToOne
+* org/hibernate/test/annotations/derivedidentities/e1/b2/IdClassGeneratedValueManyToOneTest.java
+* org/hibernate/test/annotations/derivedidentities/e1/b/DerivedIdentitySimpleParentEmbeddedIdDepTest.java
+* org/hibernate/test/annotations/derivedidentities/e1/b/specjmapid/IdMapManyToOneSpecjTest.java
+* org/hibernate/test/annotations/derivedidentities/e1/b/specjmapid/lazy/CompositeKeyDeleteTest.java
+* org/hibernate/test/annotations/derivedidentities/e1/c/DerivedIdentitySimpleParentEmbeddedDepTest.java
+* org/hibernate/test/annotations/derivedidentities/e2/a/DerivedIdentityIdClassParentIdClassDepTest.java
+* org/hibernate/test/annotations/derivedidentities/e2/b/DerivedIdentityIdClassParentEmbeddedIdDepTest.java
+* org/hibernate/test/annotations/derivedidentities/e3/b/DerivedIdentityEmbeddedIdParentEmbeddedIdDepTest.java
+* org/hibernate/test/annotations/derivedidentities/e4/a/DerivedIdentitySimpleParentSimpleDepTest.java
+* org/hibernate/test/annotations/derivedidentities/e4/b/DerivedIdentitySimpleParentSimpleDepMapsIdTest.java
+* org/hibernate/test/annotations/derivedidentities/e5/a/DerivedIdentityIdClassParentSameIdTypeIdClassDepTest.java
 
 * org/hibernate/test/annotations/derivedidentities/e5/c/ForeignGeneratorViaMapsIdTest.java
 * org/hibernate/test/annotations/derivedidentities/e6/a/DerivedIdentityEmbeddedIdParentSameIdTypeIdClassDepTest.java
@@ -211,6 +202,8 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 ### Subclass extended in separate hbm.xml file
 * org/hibernate/test/legacy/ABCTest.java
+
+### Named query binding
 * org/hibernate/test/legacy/StatisticsTest.java
 
 
@@ -255,29 +248,19 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/enumerated/ormXml/OrmXmlEnumTypeTest.java
 * org/hibernate/test/annotations/beanvalidation/DDLWithoutCallbackTest.java
 * org/hibernate/test/annotations/engine/collection/UnidirCollectionWithMultipleOwnerTest.java
-
-
 * org/hibernate/test/annotations/generics/EmbeddedGenericsTest.java
 * org/hibernate/test/annotations/generics/GenericsTest.java
-
 * org/hibernate/test/annotations/identifiercollection/IdentifierCollectionTest.java
 * org/hibernate/test/annotations/indexcoll/MapKeyTest.java
-
 * org/hibernate/test/annotations/join/JoinTest.java
-
 * org/hibernate/test/annotations/lob/SerializableToBlobTypeTest.java
 * org/hibernate/test/annotations/indexcoll/IndexedCollectionTest.java
-
 * org/hibernate/test/annotations/manytomany/ManyToManyTest.java
 * org/hibernate/test/annotations/manytoonewithformula/ManyToOneWithFormulaTest.java
 * org/hibernate/test/annotations/notfound/NotFoundTest.java
-
 * org/hibernate/test/annotations/override/AttributeOverrideTest.java
-
 * org/hibernate/test/annotations/quote/resultsetmappings/ExplicitSqlResultSetMappingTest.java
-
 * org/hibernate/test/annotations/referencedcolumnname/ReferencedColumnNameTest.java
-
 * org/hibernate/test/annotations/tableperclass/TablePerClassTest.java
 * org/hibernate/test/annotations/tuplizer/TuplizerTest.java
 * org/hibernate/test/annotations/uniqueconstraint/UniqueConstraintTest.java
@@ -286,22 +269,14 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/xml/ejb3/OrmVersion1SupportedTest.java
 * org/hibernate/test/annotations/xml/hbm/HbmTest.java
 * org/hibernate/test/batchfetch/BatchFetchTest.java
-
 * org/hibernate/test/cid/CompositeIdWithGeneratorTest.java
-
-
-
 * org/hibernate/test/collection/custom/basic/UserCollectionTypeAnnotationsVariantTest.java
 * org/hibernate/test/collection/custom/basic/UserCollectionTypeHbmVariantTest.java
-
 * org/hibernate/test/collection/custom/parameterized/ParameterizedUserCollectionTypeAnnotationsVariantTest.java
 * org/hibernate/test/collection/custom/parameterized/ParameterizedUserCollectionTypeHbmVariantTest.java
-
 * org/hibernate/test/collection/map/hhh7557/EntityMapTest.java
 * org/hibernate/test/connections/SuppliedConnectionTest.java
-
 * org/hibernate/test/cut/CompositeUserTypeTest.java
-
 * org/hibernate/test/dynamicentity/interceptor/InterceptorDynamicEntityTest.java
 * org/hibernate/test/dynamicentity/tuplizer2/ImprovedTuplizerDynamicEntityTest.java
 * org/hibernate/test/dynamicentity/tuplizer/TuplizerDynamicEntityTest.java
@@ -323,6 +298,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/sql/hand/query/NativeSQLQueriesTest.java
 * org/hibernate/test/sql/hand/quotedidentifiers/NativeSqlAndQuotedIdentifiersTest.java
 * org/hibernate/test/stats/StatsTest.java
-*	org/hibernate/test/annotations/derivedidentities/e5/b/DerivedIdentityIdClassParentSameIdTypeEmbeddedIdDepTest.java
-*	org/hibernate/test/annotations/strategy/StrategyTest.java
-*	org/hibernate/test/annotations/target/TargetTest.java
+* org/hibernate/test/annotations/derivedidentities/e5/b/DerivedIdentityIdClassParentSameIdTypeEmbeddedIdDepTest.java
+* org/hibernate/test/annotations/strategy/StrategyTest.java
+* org/hibernate/test/annotations/target/TargetTest.java
