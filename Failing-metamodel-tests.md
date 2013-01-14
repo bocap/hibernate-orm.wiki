@@ -316,21 +316,15 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/legacy/MapTest.java
 * org/hibernate/test/legacy/OneToOneCacheTest.java
 * org/hibernate/test/legacy/QueryByExampleTest.java
-
 * org/hibernate/test/manytomanyassociationclass/surrogateid/generated/ManyToManyAssociationClassGeneratedIdTest.java
 * org/hibernate/test/manytomany/batchload/BatchedManyToManyTest.java
 * org/hibernate/test/manytomany/ordered/OrderedManyToManyTest.java
 * org/hibernate/test/namingstrategy/NamingStrategyTest.java
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java
-
 * org/hibernate/test/queryplan/GetHqlQueryPlanTest.java
 * org/hibernate/test/sql/hand/query/NativeSQLQueriesTest.java
 * org/hibernate/test/sql/hand/quotedidentifiers/NativeSqlAndQuotedIdentifiersTest.java
-
 * org/hibernate/test/stats/StatsTest.java
-
-* org/hibernate/test/tm/CMTTest.java
-
 *	org/hibernate/test/annotations/derivedidentities/e5/b/DerivedIdentityIdClassParentSameIdTypeEmbeddedIdDepTest.java
 *	org/hibernate/test/annotations/strategy/StrategyTest.java
 *	org/hibernate/test/annotations/target/TargetTest.java
