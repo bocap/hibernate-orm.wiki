@@ -305,8 +305,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/dynamicentity/interceptor/InterceptorDynamicEntityTest.java
 * org/hibernate/test/dynamicentity/tuplizer2/ImprovedTuplizerDynamicEntityTest.java
 * org/hibernate/test/dynamicentity/tuplizer/TuplizerDynamicEntityTest.java
-
-* org/hibernate/test/filter/DynamicFilterTest.java
 * org/hibernate/test/filter/hql/BasicFilteredBulkManipulationTest.java
 * org/hibernate/test/filter/hql/JoinedFilteredBulkManipulationTest.java
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyTest.java
