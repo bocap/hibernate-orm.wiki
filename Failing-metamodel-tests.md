@@ -80,6 +80,8 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/idgen/enhanced/table/BasicTableTest.java
 * org/hibernate/test/idgen/enhanced/table/HiLoTableTest.java
 
+### Aggregated composite ID annotated with @Id instead of @EmbeddedId
+* org/hibernate/test/annotations/join/JoinTest.java
 
 #### virtual id attribute 
 
@@ -252,7 +254,6 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 * org/hibernate/test/annotations/generics/GenericsTest.java
 * org/hibernate/test/annotations/identifiercollection/IdentifierCollectionTest.java
 * org/hibernate/test/annotations/indexcoll/MapKeyTest.java
-* org/hibernate/test/annotations/join/JoinTest.java
 * org/hibernate/test/annotations/lob/SerializableToBlobTypeTest.java
 * org/hibernate/test/annotations/indexcoll/IndexedCollectionTest.java
 * org/hibernate/test/annotations/manytomany/ManyToManyTest.java
