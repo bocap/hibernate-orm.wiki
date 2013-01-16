@@ -1,8 +1,6 @@
 ### XML PROCESSING
 
-Invalid content was found starting with element 'sql-delete'. One of '{"http://www.hibernate.org/xsd/hibernate-mapping":filter}' is expected.]:
-
-* org/hibernate/test/legacy/CustomSQLTest.java
+* org/hibernate/test/legacy/CustomSQLTest.java  (HHH-7925)
 
 ### NPE DUE TO UNINITIALIZED STUFF IN COLLECTIONS
 
@@ -158,22 +156,9 @@ Invalid content was found starting with element 'sql-delete'. One of '{"http://w
 
 #### one-to-one on a join table is not supported yet
 * org/hibernate/test/onetoone/link/OneToOneLinkTest
-
-* org.hibernate.test.onetoone.formula.OneToOneFormulaTest#testOneToOneFormula
-
-	(stliu) Not sure if I understand this correctly, but I think it relates to the order of how we process the <key> and <key-many-to-one> elements.
-
-	I'm talking about _org.hibernate.metamodel.internal.source.hbm.RootEntitySourceImpl.NonAggregatedCompositeIdentifierSourceImpl#getAttributeSourcesMakingUpIdentifier_
-
-	In the above method, the <key> is added first and <key-many-to-one> second, in most case, this is fine, but not this test. Since the _formulas_ defined in the _Person_ are supposed to match this composite id, orderly. 
-
-	In the hbm file, they are matched correctly, but since we changed the order in the above method, so, when loading the Person and initialize the Address, it uses _Person#name_ (just loaded, as the first element defined in the formula) and _HOME_ (second formula) as the composite key to load _Address_ with sql "where address.personName = ? and address.personName = ?"
-
 * org/hibernate/test/onetoone/joined/JoinedSubclassOneToOneTest.java
 * org/hibernate/test/onetoone/link/OneToOneLinkTest.java
 * org/hibernate/test/onetoone/nopojo/DynamicMapOneToOneTest.java
-
-
 * org/hibernate/test/orphan/one2one/fk/composite/DeleteOneToOneOrphansTest.java
 * org/hibernate/test/orphan/one2one/fk/reversed/bidirectional/DeleteOneToOneOrphansTest.java
 * org/hibernate/test/orphan/one2one/fk/reversed/unidirectional/DeleteOneToOneOrphansTest.java
