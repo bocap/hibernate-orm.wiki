@@ -49,7 +49,6 @@
 * org/hibernate/test/hql/EJBQLTest
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testDefaultCollectionTable
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testDottedProperty
-* org.hibernate.test.annotations.embedded.EmbeddedTest.testEmbeddableInsideEmbeddable
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testEmbeddedSuperclass
 
 ### @AttributeOverride / @AssociationOverride is not used 
@@ -73,9 +72,6 @@
 * org/hibernate/test/subselect/SubselectTest.java
 * org/hibernate/test/idgen/enhanced/table/BasicTableTest.java
 * org/hibernate/test/idgen/enhanced/table/HiLoTableTest.java
-
-### Aggregated composite ID annotated with @Id instead of @EmbeddedId
-* org/hibernate/test/annotations/join/JoinTest.java
 
 #### virtual id attribute 
 
@@ -200,6 +196,12 @@
 * org/hibernate/test/subclassfilter/DiscrimSubclassFilterTest.java
 * org/hibernate/test/subclassfilter/JoinedSubclassFilterTest.java
 * org/hibernate/test/subclassfilter/UnionSubclassFilterTest.java
+
+### Sequential selects on secondary tables not working
+* org.hibernate.test.annotations.join.JoinTest.testCustomSQL()
+* org.hibernate.test.annotations.join.testFetchModeOnSecondaryTable
+* org.hibernate.test.annotations.join.testManyToOne
+
 
 
 ### Non-JPA:
