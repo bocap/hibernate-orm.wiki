@@ -44,6 +44,15 @@
 * org/hibernate/test/annotations/collectionelement/CollectionElementTest
 * org/hibernate/test/annotations/override/AssociationOverrideTest
 
+### Bidirectional many-to-many using annotations is not working
+
+### One-to-many on a join table using annotations is not working even though tests are passing.
+
+### Default columns for HBM basic collections are not correct
+
+### Maps using annotations is not working
+
+
 #### Misc bugs with embeddables (HHH-7919):
 * org.hibernate.test.legacy.ComponentNotNullTest (HBM "nested-composite-element" is not supported)
 * org/hibernate/test/hql/EJBQLTest
