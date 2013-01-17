@@ -284,4 +284,11 @@
 * org/hibernate/test/sql/hand/quotedidentifiers/NativeSqlAndQuotedIdentifiersTest.java
 * org/hibernate/test/stats/StatsTest.java
 * org/hibernate/test/annotations/strategy/StrategyTest.java
+
+	The entity used in this test has the follow unique constraint `@Table(uniqueConstraints = {@UniqueConstraint(columnNames = {"start.country", "start.city"})})` , it uses a attribute path ( aka, logical column name in the old metamodel ) to define the constraint column name, it used to work fine, we have _org.hibernate.cfg.Configuration.MappingsImpl.TableColumnNameBinding_ that maintaining the logical column name and physical column name mapping.
+
+	But in the new metamodel, we don't have such concept, so when creating unique constraint, it can't find the column and then have no choice but creating new one, which caused duplicated columns.
+
+	It seems incorrect to use attribute path here, according to the JPA SPEC, but hard to tell if we should "correct" this, since we don't know if it will cause imcompatibility issue, I'd like to get this fixed and make migration easier.
+
 * org/hibernate/test/annotations/target/TargetTest.java
