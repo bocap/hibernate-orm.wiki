@@ -26,10 +26,6 @@
 ### HBM many-to-any not supported yet
 * org/hibernate/test/hql/ASTParserLoadingTest
 
-### NotYetImplementedException: join key column sql type is not binded if not explicitly set
-
-* org/hibernate/test/legacy/SQLLoaderTest.java
-
 ### referenced join columns do not correspond with columns bound for an attribute binding
 * org.hibernate.test.annotations.cid.CompositeIdTest
 * org.hibernate.test.annotations.manytoone.referencedcolumnname.ManyToOneReferencedColumnNameTest
@@ -191,8 +187,6 @@
 * org/hibernate/test/legacy/ABCTest.java
 
 ### Named query binding
-* org/hibernate/test/legacy/StatisticsTest.java
-
 
 * org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
 * org/hibernate/test/annotations/inheritance/joined/JoinedSubclassTest.java
@@ -254,7 +248,6 @@
 * org/hibernate/test/annotations/xml/ejb3/Ejb3XmlTest.java
 * org/hibernate/test/annotations/xml/ejb3/OrmVersion1SupportedTest.java
 * org/hibernate/test/annotations/xml/hbm/HbmTest.java
-* org/hibernate/test/batchfetch/BatchFetchTest.java
 * org/hibernate/test/cid/CompositeIdWithGeneratorTest.java
 * org/hibernate/test/collection/custom/basic/UserCollectionTypeAnnotationsVariantTest.java
 * org/hibernate/test/collection/custom/basic/UserCollectionTypeHbmVariantTest.java
@@ -274,9 +267,7 @@
 * org/hibernate/test/legacy/ABCProxyTest
 * org/hibernate/test/legacy/MapTest.java
 * org/hibernate/test/legacy/OneToOneCacheTest.java
-* org/hibernate/test/legacy/QueryByExampleTest.java
 * org/hibernate/test/manytomanyassociationclass/surrogateid/generated/ManyToManyAssociationClassGeneratedIdTest.java
-* org/hibernate/test/manytomany/batchload/BatchedManyToManyTest.java
 * org/hibernate/test/manytomany/ordered/OrderedManyToManyTest.java
 * org/hibernate/test/namingstrategy/NamingStrategyTest.java
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java
