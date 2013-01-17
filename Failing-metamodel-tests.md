@@ -168,6 +168,7 @@
 * org/hibernate/test/annotations/quote/QuoteTest.java
 * org/hibernate/test/annotations/query/QueryAndSQLTest.java
 * org/hibernate/test/annotations/quote/QuoteGlobalTest.java
+* org/hibernate/test/annotations/target/TargetTest.java
 
 ### INHERITANCE
 
@@ -291,4 +292,4 @@
 
 	It seems incorrect to use attribute path here, according to the JPA SPEC, but hard to tell if we should "correct" this, since we don't know if it will cause imcompatibility issue, I'd like to get this fixed and make migration easier.
 
-* org/hibernate/test/annotations/target/TargetTest.java
+
