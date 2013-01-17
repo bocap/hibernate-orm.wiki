@@ -166,7 +166,6 @@
 
 #### many-to-many
 
-* org/hibernate/test/annotations/quote/QuoteTest.java
 * org/hibernate/test/annotations/query/QueryAndSQLTest.java
 * org/hibernate/test/annotations/quote/QuoteGlobalTest.java
 * org/hibernate/test/annotations/target/TargetTest.java
