@@ -237,9 +237,6 @@
 * org.hibernate.test.unconstrained.UnconstrainedTest
 * org.hibernate.test.collection.original.CollectionTest
 
-### DynamicParameterizedType is not binded (HHH-7963)
-* org/hibernate/test/annotations/lob/SerializableToBlobTypeTest.java
-
 ### TBD
 
 * org/hibernate/test/annotations/beanvalidation/DDLWithoutCallbackTest.java
