@@ -240,7 +240,6 @@
 
 ### TBD
 
-* org/hibernate/test/annotations/enumerated/ormXml/OrmXmlEnumTypeTest.java
 * org/hibernate/test/annotations/beanvalidation/DDLWithoutCallbackTest.java
 * org/hibernate/test/annotations/engine/collection/UnidirCollectionWithMultipleOwnerTest.java
 * org/hibernate/test/annotations/generics/EmbeddedGenericsTest.java
