@@ -234,6 +234,10 @@
 
 *	org/hibernate/test/annotations/onetomany/OneToManyTest.java
 
+### NotFound.IGNORE
+
+* org/hibernate/test/annotations/notfound/NotFoundTest.java (HHH-7916)
+
 ### TBD
 
 * org/hibernate/test/annotations/enumerated/ormXml/OrmXmlEnumTypeTest.java
@@ -247,7 +251,6 @@
 * org/hibernate/test/annotations/indexcoll/IndexedCollectionTest.java
 * org/hibernate/test/annotations/manytomany/ManyToManyTest.java
 * org/hibernate/test/annotations/manytoonewithformula/ManyToOneWithFormulaTest.java
-* org/hibernate/test/annotations/notfound/NotFoundTest.java
 * org/hibernate/test/annotations/override/AttributeOverrideTest.java
 * org/hibernate/test/annotations/quote/resultsetmappings/ExplicitSqlResultSetMappingTest.java
 * org/hibernate/test/annotations/referencedcolumnname/ReferencedColumnNameTest.java
@@ -264,7 +267,6 @@
 * org/hibernate/test/collection/custom/parameterized/ParameterizedUserCollectionTypeAnnotationsVariantTest.java
 * org/hibernate/test/collection/custom/parameterized/ParameterizedUserCollectionTypeHbmVariantTest.java
 * org/hibernate/test/collection/map/hhh7557/EntityMapTest.java
-* org/hibernate/test/connections/SuppliedConnectionTest.java
 * org/hibernate/test/cut/CompositeUserTypeTest.java
 * org/hibernate/test/dynamicentity/interceptor/InterceptorDynamicEntityTest.java
 * org/hibernate/test/dynamicentity/tuplizer2/ImprovedTuplizerDynamicEntityTest.java
