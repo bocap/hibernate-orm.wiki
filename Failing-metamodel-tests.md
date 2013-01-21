@@ -215,9 +215,6 @@
 ### Non-JPA:
 
 * org/hibernate/test/annotations/any/AnyTest.java
-
-* org/hibernate/test/annotations/array/ArrayTest.java
-
 * org/hibernate/test/entitymode/map/basic/DynamicClassTest.java
 * org/hibernate/test/entitymode/map/subclass/SubclassDynamicMapTest.java
 
@@ -234,9 +231,14 @@
 
 *	org/hibernate/test/annotations/onetomany/OneToManyTest.java
 
-### NotFound.IGNORE
+### NotFound.IGNORE (HHH-7916)
 
-* org/hibernate/test/annotations/notfound/NotFoundTest.java (HHH-7916)
+* org/hibernate/test/annotations/notfound/NotFoundTest.java 
+* org.hibernate.test.unconstrained.UnconstrainedTest
+* org.hibernate.test.collection.original.CollectionTest
+
+### DynamicParameterizedType is not binded (HHH-7963)
+* org/hibernate/test/annotations/lob/SerializableToBlobTypeTest.java
 
 ### TBD
 
@@ -246,7 +248,7 @@
 * org/hibernate/test/annotations/generics/GenericsTest.java
 * org/hibernate/test/annotations/identifiercollection/IdentifierCollectionTest.java
 * org/hibernate/test/annotations/indexcoll/MapKeyTest.java
-* org/hibernate/test/annotations/lob/SerializableToBlobTypeTest.java
+
 * org/hibernate/test/annotations/indexcoll/IndexedCollectionTest.java
 * org/hibernate/test/annotations/manytomany/ManyToManyTest.java
 * org/hibernate/test/annotations/manytoonewithformula/ManyToOneWithFormulaTest.java
