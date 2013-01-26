@@ -268,7 +268,11 @@
 * org/hibernate/test/cut/CompositeUserTypeTest.java
 * org/hibernate/test/dynamicentity/interceptor/InterceptorDynamicEntityTest.java
 * org/hibernate/test/dynamicentity/tuplizer2/ImprovedTuplizerDynamicEntityTest.java
-* org/hibernate/test/dynamicentity/tuplizer/TuplizerDynamicEntityTest.java
+
+	there is no place to call things like this `cfg.getEntityTuplizerFactory().registerDefaultTuplizerClass( EntityMode.POJO, MyEntityTuplizer.class );` with in new _SessionFactoryBuilder_
+
+	IMO, both _org.hibernate.tuple.component.ComponentTuplizerFactory_ and _org.hibernate.tuple.entity.EntityTuplizerFactory_ should be SF scope services.
+
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyTest.java
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyTest.java
 * org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyTest.java
