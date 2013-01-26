@@ -279,7 +279,6 @@
 * org/hibernate/test/manytomany/ordered/OrderedManyToManyTest.java
 * org/hibernate/test/namingstrategy/NamingStrategyTest.java
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java
-* org/hibernate/test/queryplan/GetHqlQueryPlanTest.java
 * org/hibernate/test/sql/hand/query/NativeSQLQueriesTest.java
 * org/hibernate/test/annotations/strategy/StrategyTest.java
 
