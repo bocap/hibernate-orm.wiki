@@ -266,7 +266,6 @@
 * org/hibernate/test/collection/custom/parameterized/ParameterizedUserCollectionTypeHbmVariantTest.java
 * org/hibernate/test/collection/map/hhh7557/EntityMapTest.java
 * org/hibernate/test/cut/CompositeUserTypeTest.java
-* org/hibernate/test/dynamicentity/interceptor/InterceptorDynamicEntityTest.java
 * org/hibernate/test/dynamicentity/tuplizer2/ImprovedTuplizerDynamicEntityTest.java
 
 	there is no place to call things like this `cfg.getEntityTuplizerFactory().registerDefaultTuplizerClass( EntityMode.POJO, MyEntityTuplizer.class );` with in new _SessionFactoryBuilder_
