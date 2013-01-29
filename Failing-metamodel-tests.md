@@ -252,11 +252,10 @@
 * org/hibernate/test/annotations/override/AttributeOverrideTest.java
 	
 	_@AttributeOverrides_ on _@ElementCollection_ is not working when the element type is embeddable
-	
+
 * org/hibernate/test/annotations/quote/resultsetmappings/ExplicitSqlResultSetMappingTest.java
 * org/hibernate/test/annotations/referencedcolumnname/ReferencedColumnNameTest.java
 * org/hibernate/test/annotations/uniqueconstraint/UniqueConstraintTest.java
-* org/hibernate/test/annotations/various/readwriteexpression/ColumnTransformerTest.java
 * org/hibernate/test/annotations/xml/ejb3/Ejb3XmlTest.java
 * org/hibernate/test/annotations/xml/ejb3/OrmVersion1SupportedTest.java
 * org/hibernate/test/annotations/xml/hbm/HbmTest.java
