@@ -252,7 +252,6 @@
 * org/hibernate/test/annotations/override/AttributeOverrideTest.java
 * org/hibernate/test/annotations/quote/resultsetmappings/ExplicitSqlResultSetMappingTest.java
 * org/hibernate/test/annotations/referencedcolumnname/ReferencedColumnNameTest.java
-* org/hibernate/test/annotations/tableperclass/TablePerClassTest.java
 * org/hibernate/test/annotations/uniqueconstraint/UniqueConstraintTest.java
 * org/hibernate/test/annotations/various/readwriteexpression/ColumnTransformerTest.java
 * org/hibernate/test/annotations/xml/ejb3/Ejb3XmlTest.java
