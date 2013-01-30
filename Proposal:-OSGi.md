@@ -25,4 +25,4 @@ We're also looking into auto-discovery of Hibernate extension points in Bundles:
 One specific question involves the Services.  Should these be treated just like any other class in the Bundle?  Or, should we also create an OSGi ServiceListener and have users register Services with the container?
 
 # Help!
-Although a few of us have past experience with OSGi environments, it would be extremely useful to know more about the community's use cases.  If you have any relevant details, insights, or concerns, please join the discussion on HHH-7527 or its subtasks.  Thanks!
+Although a few of us have past experience with OSGi environments, it would be extremely useful to know more about the community's use cases.  If you have any relevant details, insights, feedback, or concerns, please join the discussion on HHH-7527 or its subtasks.  Thanks!
