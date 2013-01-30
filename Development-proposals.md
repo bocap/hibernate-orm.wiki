@@ -10,7 +10,7 @@ Proposals which are still in the discussion/design phase.
 * Merge Session/EntityManager
 * [Loader redesign](Proposal---Loader-redesign)
 * [SQL generation](Proposal---SQL-generation)
-* [OSGi](Proposal:---OSGi)
+* [SQL generation](Proposal---SQL-generation)
 
 
 ## In development
