@@ -17,10 +17,10 @@
             * hbm: if property-ref specified, depends on relational model for property-ref 
           in referenced entity binding
             * annotations: provided by source
-    * required to create Hibernate type (i.e. ManyToOneType):
-        * uniqueKeyPropertyName: JoinColumnResolutionDelegate.getReferencedAttributeName()
-            1. uniqueKeyPropertyName can be in a referencedEntityBinding super-EntityBinding
-            2. uniqueKeyPropertyName can be a sub-attribute of a CompositeAttributeBinding (e.g., contactInfo.socialSecurityNumber)
+* required to create Hibernate type (i.e. ManyToOneType):
+    * uniqueKeyPropertyName: JoinColumnResolutionDelegate.getReferencedAttributeName()
+        1. uniqueKeyPropertyName can be in a referencedEntityBinding super-EntityBinding
+        2. uniqueKeyPropertyName can be a sub-attribute of a CompositeAttributeBinding (e.g., contactInfo.socialSecurityNumber)
         * hbm: provided via property-ref or null
         * annotations: name of attribute binding w/ relational model ==  JoinColumnResolutionDelegate.getJoinColumns( context ); if not found, then need to 
 wait until relational model for all singular attributes in the referenced entity 
