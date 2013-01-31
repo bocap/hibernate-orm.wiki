@@ -1,13 +1,13 @@
-https://hibernate.onjira.com/browse/HHH-7527
+[https://hibernate.onjira.com/browse/HHH-7527](https://hibernate.onjira.com/browse/HHH-7527)
 
-**HHH-7527 (and sub-tasks) will address Hibernate ORM in OSGi environments.**
+**[HHH-7527](https://hibernate.onjira.com/browse/HHH-7527) (and sub-tasks) will address Hibernate ORM in OSGi environments.**
 
 # Use Cases
 1. Enterprise OSGi.  The OSGi container/runtime is in charge of aggregating all of the Bundles' persistence units into a single unit.  That persistence unit is given to hibernate-entitymanager's BundleActivator.  The container/runtime is also in charge of creating and managing the EntityManagerFactory.
 2. Users' Bundles create and manage their own JPA EntityManagerFactory, using packages exported by the hibernate-entitymanager Bundle.
 3. Users' Bundles create and manage their own SessionFactory, using packages exported by the hibernate-core Bundle.  hibernate-entitymanager can be uninstalled entirely.
 
-HHH-7527 will initially address #1.  All ORM modules will have their own Bundle Manifests.  In addition, hibernate-entitymanager will define a Bundle-Activator.  The HibernateBundleActivator will provide HibernatePersistenceProvider as a "javax.persistence.provider" in the OSGi container.  It will also be in charge of managing discovered Bundles' ClassLoaders, etc.
+[HHH-7527](https://hibernate.onjira.com/browse/HHH-7527) will initially address #1.  All ORM modules will have their own Bundle Manifests.  In addition, hibernate-entitymanager will define a Bundle-Activator.  The HibernateBundleActivator will provide HibernatePersistenceProvider as a "javax.persistence.provider" in the OSGi container.  It will also be in charge of managing discovered Bundles' ClassLoaders, etc.
 
 Eventually, we'd like to follow up by addressing #2 & #3.  This may mean some of #1's functionality is pulled into hibernate-core or split up.  Discussions are on-going.
 
