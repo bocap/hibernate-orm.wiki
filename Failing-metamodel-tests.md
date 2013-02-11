@@ -181,12 +181,6 @@
 * org/hibernate/test/hql/BulkManipulationTest
 * org/hibernate/test/hql/WithClauseTest
 
-
-
-#### Union-subclass is not supported yet
-* org/hibernate/test/propertyref/inheritence/union/UnionSubclassPropertyRefTest.java
-
-
 ### Subclass extended in separate hbm.xml file
 * org/hibernate/test/legacy/ABCTest.java
 
@@ -198,7 +192,6 @@
 * org/hibernate/test/annotations/inheritance/SubclassTest.java
 
 * org/hibernate/test/annotations/JoinedSubclassTest.java
-* org/hibernate/test/unionsubclass/alias/SellCarTest.java
 * org/hibernate/test/unionsubclass/UnionSubclassTest.java
 
 * org/hibernate/test/subclassfilter/DiscrimSubclassFilterTest.java
@@ -240,7 +233,6 @@
 ### TBD
 
 * org/hibernate/test/annotations/beanvalidation/DDLWithoutCallbackTest.java
-* org/hibernate/test/annotations/engine/collection/UnidirCollectionWithMultipleOwnerTest.java
 * org/hibernate/test/annotations/generics/EmbeddedGenericsTest.java
 * org/hibernate/test/annotations/generics/GenericsTest.java
 * org/hibernate/test/annotations/identifiercollection/IdentifierCollectionTest.java
