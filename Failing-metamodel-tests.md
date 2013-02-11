@@ -181,6 +181,9 @@
 * org/hibernate/test/hql/BulkManipulationTest
 * org/hibernate/test/hql/WithClauseTest
 
+### Union-subclass with abstract root entity with generated ID not supported
+* org/hibernate/test/unionsubclass/UnionSubclassTest.java
+
 ### Subclass extended in separate hbm.xml file
 * org/hibernate/test/legacy/ABCTest.java
 
@@ -192,7 +195,6 @@
 * org/hibernate/test/annotations/inheritance/SubclassTest.java
 
 * org/hibernate/test/annotations/JoinedSubclassTest.java
-* org/hibernate/test/unionsubclass/UnionSubclassTest.java
 
 * org/hibernate/test/subclassfilter/DiscrimSubclassFilterTest.java
 * org/hibernate/test/subclassfilter/JoinedSubclassFilterTest.java
