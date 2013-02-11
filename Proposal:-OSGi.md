@@ -13,6 +13,9 @@
 
 Eventually, we'd like to follow up by addressing #2 & #3.  This may mean some of #1's functionality is pulled into hibernate-core or split up.  Discussions are on-going.
 
+# Jar Scanning #
+In all other environments, Hibernate uses Jar scanning to find entities, mapping files, resources, etc.  This currently does not work in an OSGi environment.  At least within Karaf, the persistence unit's root URL uses the "bundle:/" protocol.  Although a stream handler is provided in order to locate classes or resources, we cannot find a way to get a handle on the actual jar for scanning.  This needs investigated further.
+
 # Bundle Scanning & Metadata
 The HibernateBundleActivator registers itself as a BundleListener.  ACTIVE Bundles need to be maintained for scanning and class loading.  The prototype currently provides a custom ClassLoader that iterates through **all** ACTIVE Bundles until a class or resource is located, each time its requested.  This is terrible for obvious reasons.
 
