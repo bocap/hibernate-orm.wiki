@@ -1,6 +1,8 @@
-[https://hibernate.onjira.com/browse/HHH-7527](https://hibernate.onjira.com/browse/HHH-7527)
-
 **[HHH-7527](https://hibernate.onjira.com/browse/HHH-7527) (and sub-tasks) will address Hibernate ORM in OSGi environments.**
+
+**[OSGi-specific ORM branch](https://github.com/brmeyer/hibernate-orm/tree/4.2-osgi)**
+**[4.2 Pull Request](https://github.com/hibernate/hibernate-orm/pull/465/files)**
+**[Example client bundles](https://github.com/brmeyer/HibernateOSGi)**
 
 # Use Cases
 1. Enterprise OSGi.  The OSGi container/runtime is in charge of aggregating all of the Bundles' persistence units into a single unit.  That persistence unit is given to hibernate-entitymanager's BundleActivator.  The container/runtime is also in charge of creating and managing the EntityManagerFactory.
@@ -24,6 +26,11 @@ Instead, we're discussing alternatives and improvements:
 We're also looking into auto-discovery of Hibernate extension points in Bundles: Services, Integrators, Types, UserTypes, etc.  This presents numerous complications, so we're looking for help with use cases.
 
 One specific question involves the Services.  Should these be treated just like any other class in the Bundle?  Or, should we also create an OSGi ServiceListener and have users register Services with the container?
+
+# Bundle Ordering #
+Current examples require that client bundles be activated *before* Hibernate.  At least within Karaf, when hibernate-entitymanagers's BundleActivator is started, the persistence unit is provided even though the client bundle hasn't completely started yet.  If that happens, you'll get an "illegal bundle state" exception.
+
+Is there a better way for the activator to watch for bundles with PUs prior to registering the persistence provider?
 
 # Help!
 Although a few of us have past experience with OSGi environments, it would be extremely useful to know more about the community's use cases.  If you have any relevant details, insights, feedback, or concerns, please join the discussion on HHH-7527 or its subtasks.  Thanks!
