@@ -1,8 +1,8 @@
 **[HHH-7527](https://hibernate.onjira.com/browse/HHH-7527) (and sub-tasks) will address Hibernate ORM in OSGi environments.**
 
-**[OSGi-specific ORM branch](https://github.com/brmeyer/hibernate-orm/tree/4.2-osgi)**
-**[4.2 Pull Request](https://github.com/hibernate/hibernate-orm/pull/465/files)**
-**[Example client bundles](https://github.com/brmeyer/HibernateOSGi)**
+**[OSGi-specific ORM branch](https://github.com/brmeyer/hibernate-orm/tree/4.2-osgi)**<br/>
+**[4.2 Pull Request](https://github.com/hibernate/hibernate-orm/pull/465/files)**<br/>
+**[Example client bundles](https://github.com/brmeyer/HibernateOSGi)**<br/>
 
 # Use Cases
 1. Enterprise OSGi.  The OSGi container/runtime is in charge of aggregating all of the Bundles' persistence units into a single unit.  That persistence unit is given to hibernate-entitymanager's BundleActivator.  The container/runtime is also in charge of creating and managing the EntityManagerFactory.
