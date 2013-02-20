@@ -14,6 +14,7 @@ List of things to consider in implementing:
 * paging + collection fetching should automatically cause fetching to be done subsequently (subselect, etc).  This allows the paging numbers to refer to the number of results ultimately returned to the user rather than the number of SQL results, which is a more natural expectation
 * better overall handling for follow-on locking
 * I really like the idea of org.hibernate.loader.spi.AbstractResultProcessor.SubSelectFetchHandler for handling "follow on" stuff.  The general idea is a delegate which exposes 2 callbacks: one called as we process each row, and a second called after we are all done.  This pattern fits for both subselect fetching and follow-on locking.  _For that to work fully, would need to expand the current API there a bit to allow correlation during first callback between entity/collection and its corresponding return/fetch._
+* Part of the process here is replacing the JoinWalkers with a true "visitor" approach.  A potential improvement building off of that in terms of start up performance would be to simultaneously perform the multiple walkings of an entity tree in the same call (by passing multiple visitation strategies).  If workable, could be a big perf win.
 
 
 Proof-of-concept work is housed at https://github.com/sebersole/hibernate-loader-redesign
