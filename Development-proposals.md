@@ -8,13 +8,14 @@ Proposals which are still in the discussion/design phase.
 
 * [JdbcSession](Proposal---JdbcSession)
 * Merge Session/EntityManager
-* [Loader redesign](Proposal---Loader-redesign)
 * [SQL generation](Proposal---SQL-generation)
 
 
 ## In development
 
 Proposals which have fully incubated (or at least incubated enough to start proof-of-concept).
+
+* [Loader redesign](Proposal---Loader-redesign)
 
 
 ## Complete
