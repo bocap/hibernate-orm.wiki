@@ -16,6 +16,7 @@ Proposals which are still in the discussion/design phase.
 Proposals which have fully incubated (or at least incubated enough to start proof-of-concept).
 
 * [Loader redesign](Proposal---Loader-redesign)
+* [OSGi Support](Proposal:-OSGi)
 
 
 ## Complete
