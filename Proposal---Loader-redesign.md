@@ -8,7 +8,10 @@ The reasoning here is that this would allow better reuse of instances.  LoadPlan
 
 Also the LoadPlan would remain the same whether we are batching or not, how many ResultSets we are processing (think chained ResultSets or procedure cursor output params)
 
+An optional goal is to help OGM reuse as much of the generic code as possible. Today `OgmLoader` is a copy paste from the Hibernate ORM code later adapted to use the NoSQL GridDialect. This goal is not a must have of the Loader redesign but rather a nice to have.
+
 ## Considerations
+
 List of things to consider in implementing:
 * scrollable results + collection fetching should cause fetching to be done subsequently (subselect, etc).  That is to allow unification of the concepts of (a) load a row, (b) load a row sequentially and (c) load a row sequentially n reverse.  However, scrollable results + collection fetching + locking could be problematic
 * paging + collection fetching should automatically cause fetching to be done subsequently (subselect, etc).  This allows the paging numbers to refer to the number of results ultimately returned to the user rather than the number of SQL results, which is a more natural expectation
