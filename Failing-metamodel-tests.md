@@ -10,8 +10,6 @@
 
 # list does not have index type bound; causes NPE
 
-
-
 ### HBM "index-many-to-many" NOT SUPPORTED
 * org/hibernate/test/hql/ClassicTranslatorTest
 * org/hibernate/test/hql/CriteriaClassicAggregationReturnTest
@@ -22,9 +20,6 @@
 
 ### HBM "map-key-many-to-many" NOT SUPPORTED
 * org/hibernate/test/ternary/TernaryTest
-
-### HBM many-to-any not supported yet
-* org/hibernate/test/hql/ASTParserLoadingTest
 
 ### referenced join columns do not correspond with columns bound for an attribute binding
 * org.hibernate.test.annotations.cid.CompositeIdTest
@@ -44,14 +39,9 @@
 * org/hibernate/test/annotations/collectionelement/CollectionElementTest
 * org/hibernate/test/annotations/override/AssociationOverrideTest
 
-### Bidirectional many-to-many using annotations is not working
-
-### One-to-many on a join table using annotations is not working even though tests are passing.
-
 ### Default columns for HBM basic collections are not correct
 
 ### Maps using annotations is not working
-
 
 #### Misc bugs with embeddables (HHH-7919):
 * org.hibernate.test.legacy.ComponentNotNullTest (HBM "nested-composite-element" is not supported)
@@ -151,7 +141,6 @@
 * org/hibernate/test/annotations/naturalid/ImmutableNaturalKeyLookupTest.java
 * org/hibernate/test/annotations/onetoone/hhh4851/HHH4851Test.java
 * org/hibernate/test/annotations/onetoone/OneToOneTest.java
-* org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest.java
 * org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java
 
 
@@ -160,9 +149,6 @@
 * org/hibernate/test/onetoone/joined/JoinedSubclassOneToOneTest.java
 * org/hibernate/test/onetoone/link/OneToOneLinkTest.java
 * org/hibernate/test/onetoone/nopojo/DynamicMapOneToOneTest.java
-* org/hibernate/test/orphan/one2one/fk/composite/DeleteOneToOneOrphansTest.java
-* org/hibernate/test/orphan/one2one/fk/reversed/bidirectional/DeleteOneToOneOrphansTest.java
-* org/hibernate/test/orphan/one2one/fk/reversed/unidirectional/DeleteOneToOneOrphansTest.java
 
 #### many-to-many
 
@@ -208,7 +194,7 @@
 
 
 ### Non-JPA:
-
+* org/hibernate/test/hql/ASTParserLoadingTest (uses many-to-any)
 * org/hibernate/test/annotations/any/AnyTest.java
 * org/hibernate/test/entitymode/map/basic/DynamicClassTest.java
 * org/hibernate/test/entitymode/map/subclass/SubclassDynamicMapTest.java
@@ -241,7 +227,6 @@
 * org/hibernate/test/annotations/indexcoll/MapKeyTest.java
 
 * org/hibernate/test/annotations/indexcoll/IndexedCollectionTest.java
-* org/hibernate/test/annotations/manytomany/ManyToManyTest.java
 * org/hibernate/test/annotations/manytoonewithformula/ManyToOneWithFormulaTest.java
 * org/hibernate/test/annotations/override/AttributeOverrideTest.java
 	
@@ -252,7 +237,6 @@
 * org/hibernate/test/annotations/uniqueconstraint/UniqueConstraintTest.java
 * org/hibernate/test/annotations/xml/ejb3/Ejb3XmlTest.java
 * org/hibernate/test/annotations/xml/ejb3/OrmVersion1SupportedTest.java
-* org/hibernate/test/annotations/xml/hbm/HbmTest.java
 * org/hibernate/test/cid/CompositeIdWithGeneratorTest.java
 * org/hibernate/test/collection/custom/basic/UserCollectionTypeAnnotationsVariantTest.java
 * org/hibernate/test/collection/custom/basic/UserCollectionTypeHbmVariantTest.java
@@ -269,11 +253,9 @@
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyTest.java
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyTest.java
 * org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyTest.java
-* org/hibernate/test/legacy/ABCProxyTest
 * org/hibernate/test/legacy/MapTest.java
 * org/hibernate/test/legacy/OneToOneCacheTest.java
 * org/hibernate/test/manytomanyassociationclass/surrogateid/generated/ManyToManyAssociationClassGeneratedIdTest.java
-* org/hibernate/test/manytomany/ordered/OrderedManyToManyTest.java
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java
 * org/hibernate/test/sql/hand/query/NativeSQLQueriesTest.java
 * org/hibernate/test/annotations/strategy/StrategyTest.java
