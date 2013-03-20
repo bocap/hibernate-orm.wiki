@@ -147,7 +147,6 @@
 #### one-to-one on a join table is not supported yet
 * org/hibernate/test/onetoone/link/OneToOneLinkTest
 * org/hibernate/test/onetoone/joined/JoinedSubclassOneToOneTest.java
-* org/hibernate/test/onetoone/link/OneToOneLinkTest.java
 * org/hibernate/test/onetoone/nopojo/DynamicMapOneToOneTest.java
 
 #### many-to-many
@@ -191,8 +190,6 @@
 * org.hibernate.test.annotations.join.testFetchModeOnSecondaryTable
 * org.hibernate.test.annotations.join.testManyToOne
 
-
-
 ### Non-JPA:
 * org/hibernate/test/hql/ASTParserLoadingTest (uses many-to-any)
 * org/hibernate/test/annotations/any/AnyTest.java
@@ -203,10 +200,6 @@
 	
 *	org/hibernate/test/annotations/entitynonentity/EntityNonEntityTest.java
 *	org/hibernate/test/annotations/mappedsuperclass/intermediate/IntermediateMappedSuperclassTest.java 
-
-#### Non-matching number columns in foreign key source columns [FRIEND2FRIEND : 2] and target columns [Friend : 1]
-	
-*	org/hibernate/test/annotations/manytomany/ManyToManyMaxFetchDepth0Test.java
 
 #### The annotation property [XXX] of annotation [@YYY] is not of type ZZZ
 
