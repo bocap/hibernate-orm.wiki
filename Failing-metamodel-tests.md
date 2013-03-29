@@ -82,14 +82,12 @@
 
 * org/hibernate/test/annotations/idclassgeneratedvalue/IdClassGeneratedValueTest.java
 * org/hibernate/test/annotations/idmanytoone/alphabetical/AlphabeticalIdManyToOneTest.java
-* org/hibernate/test/annotations/idmanytoone/IdManyToOneTest.java
 
 * org/hibernate/test/annotations/id/sequences/HibernateSequenceTest.java
 
 #### Derived IDs are not supported:
 
-* org/hibernate/test/annotations/derivedidentities/bidirectional/CompositeDerivedIdentityTest.java
-* org.hibernate.test.annotations.derivedidentities.e1.a.DerivedIdentitySimpleParentIdClassDepTest#testManyToOne
+* org.hibernate.test.annotations.derivedidentities.e1.a.DerivedIdentitySimpleParentIdClassDepTest
 * org/hibernate/test/annotations/derivedidentities/e1/b2/IdClassGeneratedValueManyToOneTest.java
 * org/hibernate/test/annotations/derivedidentities/e1/b/DerivedIdentitySimpleParentEmbeddedIdDepTest.java
 * org/hibernate/test/annotations/derivedidentities/e1/b/specjmapid/IdMapManyToOneSpecjTest.java
@@ -97,6 +95,7 @@
 * org/hibernate/test/annotations/derivedidentities/e1/c/DerivedIdentitySimpleParentEmbeddedDepTest.java
 * org/hibernate/test/annotations/derivedidentities/e2/a/DerivedIdentityIdClassParentIdClassDepTest.java
 * org/hibernate/test/annotations/derivedidentities/e2/b/DerivedIdentityIdClassParentEmbeddedIdDepTest.java
+* org/hibernate/test/annotations/derivedidentities/e3/a/DerivedIdentityEmbeddedIdParentIdClassTest.java
 * org/hibernate/test/annotations/derivedidentities/e3/b/DerivedIdentityEmbeddedIdParentEmbeddedIdDepTest.java
 * org/hibernate/test/annotations/derivedidentities/e4/a/DerivedIdentitySimpleParentSimpleDepTest.java
 * org/hibernate/test/annotations/derivedidentities/e4/b/DerivedIdentitySimpleParentSimpleDepMapsIdTest.java
@@ -131,23 +130,19 @@
 
 ### ASSOCIATIONS
 
-#### one-to-one is not supported using annotations:
-* org/hibernate/test/annotations/entity/BasicHibernateAnnotationsTest.java
-* org/hibernate/test/annotations/cascade/circle/identity/CascadeCircleIdentityIdTest.java
-* org/hibernate/test/annotations/cascade/circle/sequence/CascadeCircleSequenceIdTest.java
-* org/hibernate/test/annotations/cascade/NonNullableCircularDependencyCascadeTest.java
+#### @OneToOne
 * org/hibernate/test/annotations/manytoone/ManyToOneJoinTest.java
 * org/hibernate/test/annotations/manytoone/ManyToOneTest.java
-* org/hibernate/test/annotations/naturalid/ImmutableNaturalKeyLookupTest.java
-* org/hibernate/test/annotations/onetoone/hhh4851/HHH4851Test.java
-* org/hibernate/test/annotations/onetoone/OneToOneTest.java
-* org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java
+* org/hibernate/test/annotations/entity/BasicHibernateAnnotationsTest.java (@OneToOne with mappedBy)
+* org/hibernate/test/annotations/naturalid/ImmutableNaturalKeyLookupTest.java (@OneToOne with mappedBy)
+* org/hibernate/test/annotations/onetoone/hhh4851/HHH4851Test.java  (@OneToOne with mappedBy)
+* org/hibernate/test/annotations/onetoone/primarykey/NullablePrimaryKeyTest (@OneToOne with mappedBy)
+* org/hibernate/test/annotations/onetoone/OneToOneTest.java (@OneToOne with mappedBy)
+* org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest  (@OneToOne with mappedBy)
+* org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java  (@OneToOne with mappedBy)
 
 
-#### one-to-one on a join table is not supported yet
-* org/hibernate/test/onetoone/link/OneToOneLinkTest
-* org/hibernate/test/onetoone/joined/JoinedSubclassOneToOneTest.java
-* org/hibernate/test/onetoone/nopojo/DynamicMapOneToOneTest.java
+
 
 #### many-to-many
 
@@ -195,6 +190,7 @@
 * org/hibernate/test/annotations/any/AnyTest.java
 * org/hibernate/test/entitymode/map/basic/DynamicClassTest.java
 * org/hibernate/test/entitymode/map/subclass/SubclassDynamicMapTest.java
+* org/hibernate/test/onetoone/nopojo/DynamicMapOneToOneTest.java
 
 #### A mapped superclass cannot extend an entity:
 	
