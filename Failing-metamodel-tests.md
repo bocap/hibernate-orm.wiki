@@ -31,6 +31,7 @@
 * org/hibernate/test/idbag/IdBagTest.java
 * org/hibernate/test/collection/idbag/PersistentIdBagTest.java
 * org.hibernate.test.annotations.collectionelement.indexedCollection.IndexedCollectionOfElementsTest
+* org/hibernate/test/annotations/identifiercollection/IdentifierCollectionTest.java
 
 ### ELEMENT COLLECTIONS
 
@@ -104,6 +105,8 @@
 * org/hibernate/test/annotations/derivedidentities/e5/c/ForeignGeneratorViaMapsIdTest.java
 * org/hibernate/test/annotations/derivedidentities/e6/a/DerivedIdentityEmbeddedIdParentSameIdTypeIdClassDepTest.java
 * org/hibernate/test/annotations/derivedidentities/e6/b/DerivedIdentityEmbeddedIdParentSameIdTypeEmbeddedIdDepTest.java
+* org/hibernate/test/annotations/query/QueryAndSQLTest.java
+* org/hibernate/test/cid/CompositeIdWithGeneratorTest.java
 
 #### HBM "properties" is not supported yet
 * org/hibernate/test/abstractembeddedcomponents/propertyref/AbstractComponentPropertyRefTest
@@ -145,6 +148,8 @@
 
 #### many-to-many
 
+
+* org/hibernate/test/annotations/quote/QuoteGlobalTest.java
 * org/hibernate/test/annotations/target/TargetTest.java
 
 ### INHERITANCE
@@ -204,12 +209,37 @@
 * org.hibernate.test.unconstrained.UnconstrainedTest
 * org.hibernate.test.collection.original.CollectionTest
 
-### TBD
+### Generic Collection 
 
-* org/hibernate/test/annotations/beanvalidation/DDLWithoutCallbackTest.java
+the collection attribute with generic is not handled well, esp when it is a composited collection with generic @Embeddable
+
 * org/hibernate/test/annotations/generics/EmbeddedGenericsTest.java
 * org/hibernate/test/annotations/generics/GenericsTest.java
-* org/hibernate/test/annotations/identifiercollection/IdentifierCollectionTest.java
+
+### Plural Attribute Laziness 
+
+see _org.hibernate.metamodel.internal.source.hbm.AbstractPluralAttributeSourceImpl#getFetchTiming_ and  _org.hibernate.cfg.HbmBinder#initOuterJoinFetchSetting_
+
+* org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyTest.java
+* org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyTest.java
+
+### Custom Collection Type is not working
+
+The problem is in this method, at least kind of _org.hibernate.metamodel.internal.HibernateTypeHelper#bindHibernateTypeDescriptor_, 
+
+In this method, if the passed in _resolvedType_ is not null, then we assume it is the **type** and just ignore the _explicitTypeName_.
+
+for Ann, the _@CollectionType_ is not bindded at all.
+
+* org/hibernate/test/collection/custom/basic/UserCollectionTypeAnnotationsVariantTest.java
+* org/hibernate/test/collection/custom/basic/UserCollectionTypeHbmVariantTest.java
+* org/hibernate/test/collection/custom/parameterized/ParameterizedUserCollectionTypeAnnotationsVariantTest.java
+* org/hibernate/test/collection/custom/parameterized/ParameterizedUserCollectionTypeHbmVariantTest.java
+
+### TBD
+
+
+
 * org/hibernate/test/annotations/indexcoll/MapKeyTest.java
 
 * org/hibernate/test/annotations/indexcoll/IndexedCollectionTest.java
@@ -223,21 +253,17 @@
 * org/hibernate/test/annotations/uniqueconstraint/UniqueConstraintTest.java
 * org/hibernate/test/annotations/xml/ejb3/Ejb3XmlTest.java
 * org/hibernate/test/annotations/xml/ejb3/OrmVersion1SupportedTest.java
-* org/hibernate/test/cid/CompositeIdWithGeneratorTest.java
-* org/hibernate/test/collection/custom/basic/UserCollectionTypeAnnotationsVariantTest.java
-* org/hibernate/test/collection/custom/basic/UserCollectionTypeHbmVariantTest.java
-* org/hibernate/test/collection/custom/parameterized/ParameterizedUserCollectionTypeAnnotationsVariantTest.java
-* org/hibernate/test/collection/custom/parameterized/ParameterizedUserCollectionTypeHbmVariantTest.java
+
+
+
 * org/hibernate/test/collection/map/hhh7557/EntityMapTest.java
-* org/hibernate/test/cut/CompositeUserTypeTest.java
-* org/hibernate/test/dynamicentity/tuplizer2/ImprovedTuplizerDynamicEntityTest.java
+
 
 	there is no place to call things like this `cfg.getEntityTuplizerFactory().registerDefaultTuplizerClass( EntityMode.POJO, MyEntityTuplizer.class );` with in new _SessionFactoryBuilder_
 
 	IMO, both _org.hibernate.tuple.component.ComponentTuplizerFactory_ and _org.hibernate.tuple.entity.EntityTuplizerFactory_ should be SF scope services.
 
-* org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyTest.java
-* org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyTest.java
+
 * org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyTest.java
 * org/hibernate/test/legacy/MapTest.java
 * org/hibernate/test/legacy/OneToOneCacheTest.java
