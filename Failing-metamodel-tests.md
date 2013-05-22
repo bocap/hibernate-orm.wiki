@@ -127,6 +127,8 @@
 * org/hibernate/test/joinfetch/JoinFetchTest.java
 * org/hibernate/test/resulttransformer/ResultTransformerTest.java
 
+### Named SQLQuery
+* org/hibernate/test/annotations/query/QueryAndSQLTest
 
 ### ASSOCIATIONS
 
@@ -141,12 +143,8 @@
 * org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest  (@OneToOne with mappedBy)
 * org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java  (@OneToOne with mappedBy)
 
-
-
-
 #### many-to-many
 
-* org/hibernate/test/annotations/query/QueryAndSQLTest.java
 * org/hibernate/test/annotations/quote/QuoteGlobalTest.java
 * org/hibernate/test/annotations/target/TargetTest.java
 
