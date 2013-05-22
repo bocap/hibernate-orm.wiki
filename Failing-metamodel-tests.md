@@ -145,7 +145,6 @@
 
 #### many-to-many
 
-* org/hibernate/test/annotations/quote/QuoteGlobalTest.java
 * org/hibernate/test/annotations/target/TargetTest.java
 
 ### INHERITANCE
