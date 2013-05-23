@@ -119,9 +119,10 @@
 
 * org/hibernate/test/propertyref/inheritence/discrim/SubclassPropertyRefTest.java
 
-### extra lazy collection is not working
+### laziness is not correctly set
 
 * org/hibernate/test/collection/original/CollectionTest.testExtraLazy
+* org/hibernate/test/legacy/OneToOneCacheTest.java
 
 ### NAMED QUERIES
 
@@ -270,7 +271,7 @@ for Ann, the _@CollectionType_ is not bindded at all.
 
 * org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyTest.java
 * org/hibernate/test/legacy/MapTest.java
-* org/hibernate/test/legacy/OneToOneCacheTest.java
+
 * org/hibernate/test/manytomanyassociationclass/surrogateid/generated/ManyToManyAssociationClassGeneratedIdTest.java
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java
 
