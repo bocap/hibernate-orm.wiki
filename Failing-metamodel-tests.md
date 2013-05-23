@@ -236,6 +236,10 @@ for Ann, the _@CollectionType_ is not bindded at all.
 * org/hibernate/test/collection/custom/parameterized/ParameterizedUserCollectionTypeAnnotationsVariantTest.java
 * org/hibernate/test/collection/custom/parameterized/ParameterizedUserCollectionTypeHbmVariantTest.java
 
+* org/hibernate/test/sql/hand/query/NativeSQLQueriesTest.java
+
+	this is actually a custom user type issue, it uses a custom _UserType_ as a composite attribute's type, where runs into _org.hibernate.metamodel.internal.HibernateTypeHelper#bindJdbcDataType_ and this method checks only if the type is an instance of _CompositeType_, doesn't check _CompositeUserType_ nor _UserType_ at all.
+
 ### TBD
 
 
@@ -269,7 +273,7 @@ for Ann, the _@CollectionType_ is not bindded at all.
 * org/hibernate/test/legacy/OneToOneCacheTest.java
 * org/hibernate/test/manytomanyassociationclass/surrogateid/generated/ManyToManyAssociationClassGeneratedIdTest.java
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java
-* org/hibernate/test/sql/hand/query/NativeSQLQueriesTest.java
+
 * org/hibernate/test/annotations/strategy/StrategyTest.java
 
 	The entity used in this test has the follow unique constraint `@Table(uniqueConstraints = {@UniqueConstraint(columnNames = {"start.country", "start.city"})})` , it uses a attribute path ( aka, logical column name in the old metamodel ) to define the constraint column name, it used to work fine, we have _org.hibernate.cfg.Configuration.MappingsImpl.TableColumnNameBinding_ that maintaining the logical column name and physical column name mapping.
