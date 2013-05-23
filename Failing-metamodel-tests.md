@@ -172,6 +172,11 @@
 ### Subclass extended in separate hbm.xml file
 * org/hibernate/test/legacy/ABCTest.java
 
+### index constarint creation (HHH-8262)
+
+* org.hibernate.test.legacy.ABCTest#testHigherLevelIndexDefinition
+
+
 ### Named query binding
 
 * org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
