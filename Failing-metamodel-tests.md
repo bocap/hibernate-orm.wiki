@@ -138,19 +138,19 @@
 
 ### ASSOCIATIONS
 
-#### @OneToOne
+#### @OneToOne with mappedBy specified
+* org.hibernate.test.annotations.derivedidentities.bidirectional.OneToOneWithDerivedIdentityTest 
 * org/hibernate/test/annotations/manytoone/ManyToOneJoinTest.java
 * org/hibernate/test/annotations/manytoone/ManyToOneTest.java
-* org/hibernate/test/annotations/entity/BasicHibernateAnnotationsTest.java (@OneToOne with mappedBy)
-* org/hibernate/test/annotations/naturalid/ImmutableNaturalKeyLookupTest.java (@OneToOne with mappedBy)
-* org/hibernate/test/annotations/onetoone/hhh4851/HHH4851Test.java  (@OneToOne with mappedBy)
-* org/hibernate/test/annotations/onetoone/primarykey/NullablePrimaryKeyTest (@OneToOne with mappedBy)
-* org/hibernate/test/annotations/onetoone/OneToOneTest.java (@OneToOne with mappedBy)
-* org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest  (@OneToOne with mappedBy)
-* org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java  (@OneToOne with mappedBy)
+* org/hibernate/test/annotations/entity/BasicHibernateAnnotationsTest.java
+* org/hibernate/test/annotations/naturalid/ImmutableNaturalKeyLookupTest.java
+* org/hibernate/test/annotations/onetoone/hhh4851/HHH4851Test.java
+* org/hibernate/test/annotations/onetoone/primarykey/NullablePrimaryKeyTest
+* org/hibernate/test/annotations/onetoone/OneToOneTest.java
+* org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest
+* org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java
 
 #### many-to-many
-
 
 * org/hibernate/test/annotations/quote/QuoteGlobalTest.java
 * org/hibernate/test/annotations/target/TargetTest.java
