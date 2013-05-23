@@ -169,9 +169,6 @@
 ### Union-subclass with abstract root entity with generated ID not supported
 * org/hibernate/test/unionsubclass/UnionSubclassTest.java
 
-### Subclass extended in separate hbm.xml file
-* org/hibernate/test/legacy/ABCTest.java
-
 ### index constarint creation (HHH-8262)
 
 * org.hibernate.test.legacy.ABCTest#testHigherLevelIndexDefinition
