@@ -44,6 +44,8 @@
 
 ### Maps using annotations is not working
 
+* org/hibernate/test/collection/map/hhh7557/EntityMapTest.java
+
 #### Misc bugs with embeddables (HHH-7919):
 * org.hibernate.test.legacy.ComponentNotNullTest (HBM "nested-composite-element" is not supported)
 * org/hibernate/test/hql/EJBQLTest
@@ -258,15 +260,6 @@ for Ann, the _@CollectionType_ is not bindded at all.
 
 * org/hibernate/test/annotations/xml/ejb3/Ejb3XmlTest.java
 * org/hibernate/test/annotations/xml/ejb3/OrmVersion1SupportedTest.java
-
-
-
-* org/hibernate/test/collection/map/hhh7557/EntityMapTest.java
-
-
-	there is no place to call things like this `cfg.getEntityTuplizerFactory().registerDefaultTuplizerClass( EntityMode.POJO, MyEntityTuplizer.class );` with in new _SessionFactoryBuilder_
-
-	IMO, both _org.hibernate.tuple.component.ComponentTuplizerFactory_ and _org.hibernate.tuple.entity.EntityTuplizerFactory_ should be SF scope services.
 
 
 * org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyTest.java
