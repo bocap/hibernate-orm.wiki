@@ -180,9 +180,6 @@
 
 * org/hibernate/test/annotations/JoinedSubclassTest.java
 
-* org/hibernate/test/subclassfilter/DiscrimSubclassFilterTest.java
-
-
 ### Sequential selects on secondary tables not working
 * org.hibernate.test.annotations.join.JoinTest.testCustomSQL()
 * org.hibernate.test.annotations.join.testFetchModeOnSecondaryTable
