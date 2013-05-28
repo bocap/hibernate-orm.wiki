@@ -166,9 +166,6 @@
 * org/hibernate/test/hql/BulkManipulationTest
 * org/hibernate/test/hql/WithClauseTest
 
-### Union-subclass with abstract root entity with generated ID not supported
-* org/hibernate/test/unionsubclass/UnionSubclassTest.java
-
 ### index constarint creation (HHH-8262)
 
 * org.hibernate.test.legacy.ABCTest#testHigherLevelIndexDefinition
@@ -184,8 +181,7 @@
 * org/hibernate/test/annotations/JoinedSubclassTest.java
 
 * org/hibernate/test/subclassfilter/DiscrimSubclassFilterTest.java
-* org/hibernate/test/subclassfilter/JoinedSubclassFilterTest.java
-* org/hibernate/test/subclassfilter/UnionSubclassFilterTest.java
+
 
 ### Sequential selects on secondary tables not working
 * org.hibernate.test.annotations.join.JoinTest.testCustomSQL()
