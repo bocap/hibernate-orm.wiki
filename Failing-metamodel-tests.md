@@ -177,11 +177,6 @@
 
 * org/hibernate/test/annotations/JoinedSubclassTest.java
 
-### Sequential selects on secondary tables not working
-* org.hibernate.test.annotations.join.JoinTest.testCustomSQL()
-* org.hibernate.test.annotations.join.testFetchModeOnSecondaryTable
-* org.hibernate.test.annotations.join.testManyToOne
-
 ### Non-JPA:
 * org/hibernate/test/hql/ASTParserLoadingTest (uses many-to-any)
 * org/hibernate/test/annotations/any/AnyTest.java
