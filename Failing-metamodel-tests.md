@@ -69,14 +69,6 @@
 * org/hibernate/test/map/MapIndexFormulaTest
 
 ### IDs
-
-#### "hilo"/TableGenerator ID generator not working (TableGenerator is deprecated; should the ID generator be changed for these tests? if so, to which generator?):
-
-* org/hibernate/test/propertyref/basic/PropertyRefTest.java
-* org/hibernate/test/subselect/SubselectTest.java
-* org/hibernate/test/idgen/enhanced/table/BasicTableTest.java
-* org/hibernate/test/idgen/enhanced/table/HiLoTableTest.java
-
 #### virtual id attribute 
 
 * org.hibernate.test.legacy.MasterDetailTest
