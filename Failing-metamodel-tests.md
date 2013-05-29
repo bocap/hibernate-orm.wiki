@@ -131,7 +131,6 @@
 ### Named SQLQuery with return-join-element fails
 * org/hibernate/test/extralazy/ExtraLazyTest.java
 * org/hibernate/test/joinfetch/JoinFetchTest.java
-* org/hibernate/test/resulttransformer/ResultTransformerTest.java
 
 ### Named SQLQuery
 * org/hibernate/test/annotations/query/QueryAndSQLTest
