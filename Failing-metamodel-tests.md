@@ -7,6 +7,8 @@
 ##### Index column value is not initialized, resulting in NPE:
 
 * org/hibernate/test/annotations/enumerated/mapkey/MapKeyEnumeratedTest.java
+* org/hibernate/test/joinfetch/JoinFetchTest.java
+* org/hibernate/test/extralazy/ExtraLazyTest.java
 
 # list does not have index type bound; causes NPE
 
@@ -127,10 +129,6 @@
 * org/hibernate/test/legacy/OneToOneCacheTest.java
 
 ### NAMED QUERIES
-
-### Named SQLQuery with return-join-element fails
-* org/hibernate/test/extralazy/ExtraLazyTest.java
-* org/hibernate/test/joinfetch/JoinFetchTest.java
 
 ### Named SQLQuery
 * org/hibernate/test/annotations/query/QueryAndSQLTest
@@ -269,5 +267,4 @@ for Ann, the _@CollectionType_ is not bindded at all.
 	But in the new metamodel, we don't have such concept, so when creating unique constraint, it can't find the column and then have no choice but creating new one, which caused duplicated columns.
 
 	It seems incorrect to use attribute path here, according to the JPA SPEC, but hard to tell if we should "correct" this, since we don't know if it will cause imcompatibility issue, I'd like to get this fixed and make migration easier.
-
 
