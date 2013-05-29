@@ -165,7 +165,7 @@
 * org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
 * org/hibernate/test/annotations/inheritance/joined/JoinedSubclassTest.java
 * org/hibernate/test/annotations/inheritance/mixed/SubclassTest.java
-* org/hibernate/test/annotations/inheritance/SubclassTest.java
+
 
 * org/hibernate/test/annotations/JoinedSubclassTest.java
 
