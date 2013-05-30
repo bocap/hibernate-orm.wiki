@@ -8,7 +8,6 @@
 
 * org/hibernate/test/annotations/enumerated/mapkey/MapKeyEnumeratedTest.java
 * org/hibernate/test/joinfetch/JoinFetchTest.java
-* org/hibernate/test/extralazy/ExtraLazyTest.java
 
 # list does not have index type bound; causes NPE
 
