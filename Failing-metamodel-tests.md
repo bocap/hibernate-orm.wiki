@@ -6,7 +6,6 @@
 
 ##### Index column value is not initialized, resulting in NPE:
 
-* org/hibernate/test/annotations/enumerated/mapkey/MapKeyEnumeratedTest.java
 * org/hibernate/test/joinfetch/JoinFetchTest.java
 
 # list does not have index type bound; causes NPE
@@ -34,13 +33,6 @@
 * org.hibernate.test.annotations.collectionelement.indexedCollection.IndexedCollectionOfElementsTest
 * org/hibernate/test/annotations/identifiercollection/IdentifierCollectionTest.java
 
-### ELEMENT COLLECTIONS
-
-#### Element collection is not supported using annotations (Wrong attribute nature for toOne attribute: ELEMENT_COLLECTION_BASIC):
-
-* org/hibernate/test/annotations/collectionelement/CollectionElementTest
-* org/hibernate/test/annotations/override/AssociationOverrideTest
-
 ### Default columns for HBM basic collections are not correct
 
 ### Maps using annotations is not working
@@ -54,10 +46,15 @@
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testDottedProperty
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testEmbeddedSuperclass
 
-### @AttributeOverride / @AssociationOverride is not used 
+### Attribute override bugs
+
+#### @AttributeOverride / @AssociationOverride is not used 
 
 * org.hibernate.test.annotations.override.AssociationOverrideSchemaTest
 
+#### @AttributeOverrides_ on _@ElementCollection_ is not working when the element type is embeddable
+* org/hibernate/test/annotations/override/AttributeOverrideTest.java
+* org/hibernate/test/annotations/collectionelement/CollectionElementTest.testCompositeElement
 
 ### Derived (formula) values
 
@@ -226,9 +223,6 @@ for Ann, the _@CollectionType_ is not bindded at all.
 
 * org/hibernate/test/annotations/indexcoll/IndexedCollectionTest.java
 * org/hibernate/test/annotations/manytoonewithformula/ManyToOneWithFormulaTest.java
-* org/hibernate/test/annotations/override/AttributeOverrideTest.java
-	
-	_@AttributeOverrides_ on _@ElementCollection_ is not working when the element type is embeddable
 
 * org/hibernate/test/annotations/quote/resultsetmappings/ExplicitSqlResultSetMappingTest.java
 * org/hibernate/test/annotations/referencedcolumnname/ReferencedColumnNameTest.java
