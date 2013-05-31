@@ -2,14 +2,6 @@
 
 * org/hibernate/test/legacy/CustomSQLTest.java  (HHH-7925)
 
-### NPE DUE TO UNINITIALIZED STUFF IN COLLECTIONS
-
-##### Index column value is not initialized, resulting in NPE:
-
-* org/hibernate/test/joinfetch/JoinFetchTest.java
-
-# list does not have index type bound; causes NPE
-
 ### HBM "index-many-to-many" NOT SUPPORTED
 * org/hibernate/test/hql/ClassicTranslatorTest
 * org/hibernate/test/hql/CriteriaClassicAggregationReturnTest
@@ -115,6 +107,9 @@
 
 * org/hibernate/test/collection/original/CollectionTest.testExtraLazy
 * org/hibernate/test/legacy/OneToOneCacheTest.java
+* org.hibernate.test.joinfetch.JoinFetchTest.testCollectionFilter
+* org.hibernate.test.joinfetch.JoinFetchTest.testJoinFetch
+* org.hibernate.test.joinfetch.JoinFetchTest.testJoinFetchManyToMany
 
 ### NAMED QUERIES
 
