@@ -13,6 +13,16 @@
 ### HBM "map-key-many-to-many" NOT SUPPORTED
 * org/hibernate/test/ternary/TernaryTest
 
+### @MapKey not supported
+* org.hibernate.test.annotations.indexcoll.MapKeyTest
+
+### @MapKeyJoinColumn/@MapKeyJoinColumns not supported
+* org.hibernate.test.annotations.indexcoll.IndexedCollectionTest
+* org.hibernate.test.collection.map.hhh7557.EntityMapTest
+
+### @MapKeyClass not supported
+* org.hibernate.test.annotations.target.TargetTest
+
 ### referenced join columns do not correspond with columns bound for an attribute binding
 * org.hibernate.test.annotations.cid.CompositeIdTest
 * org.hibernate.test.annotations.manytoone.referencedcolumnname.ManyToOneReferencedColumnNameTest
@@ -26,10 +36,6 @@
 * org/hibernate/test/annotations/identifiercollection/IdentifierCollectionTest.java
 
 ### Default columns for HBM basic collections are not correct
-
-### Maps using annotations is not working
-
-* org/hibernate/test/collection/map/hhh7557/EntityMapTest.java
 
 #### Misc bugs with embeddables (HHH-7919):
 * org.hibernate.test.legacy.ComponentNotNullTest (HBM "nested-composite-element" is not supported)
@@ -133,7 +139,6 @@
 #### many-to-many
 
 * org/hibernate/test/annotations/quote/QuoteGlobalTest.java
-* org/hibernate/test/annotations/target/TargetTest.java
 
 ### INHERITANCE
 
@@ -212,11 +217,6 @@ for Ann, the _@CollectionType_ is not bindded at all.
 
 ### TBD
 
-
-
-* org/hibernate/test/annotations/indexcoll/MapKeyTest.java
-
-* org/hibernate/test/annotations/indexcoll/IndexedCollectionTest.java
 * org/hibernate/test/annotations/manytoonewithformula/ManyToOneWithFormulaTest.java
 
 * org/hibernate/test/annotations/quote/resultsetmappings/ExplicitSqlResultSetMappingTest.java
