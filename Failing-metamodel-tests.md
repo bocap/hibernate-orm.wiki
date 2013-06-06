@@ -25,20 +25,22 @@
 * org.hibernate.test.annotations.collectionelement.indexedCollection.IndexedCollectionOfElementsTest
 * org/hibernate/test/annotations/identifiercollection/IdentifierCollectionTest.java
 
-#### Misc bugs with embeddables (HHH-7919):
+## Embeddables
+
+### Misc bugs with embeddables (HHH-7919):
 * org.hibernate.test.legacy.ComponentNotNullTest (HBM "nested-composite-element" is not supported)
 * org/hibernate/test/hql/EJBQLTest
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testDefaultCollectionTable
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testDottedProperty
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testEmbeddedSuperclass
 
-### Attribute override bugs
+## Attribute override bugs
 
-#### @AttributeOverride / @AssociationOverride is not used 
+### @AttributeOverride / @AssociationOverride is not used 
 
 * org.hibernate.test.annotations.override.AssociationOverrideSchemaTest
 
-#### @AttributeOverrides_ on _@ElementCollection_ is not working when the element type is embeddable
+### @AttributeOverrides_ on _@ElementCollection_ is not working when the element type is embeddable
 * org/hibernate/test/annotations/override/AttributeOverrideTest.java
 * org/hibernate/test/annotations/collectionelement/CollectionElementTest.testCompositeElement
 
