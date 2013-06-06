@@ -11,6 +11,17 @@
 ### HBM "map-key-many-to-many" NOT SUPPORTED
 * org/hibernate/test/ternary/TernaryTest
 
+### index constarint creation (HHH-8262)
+
+* org.hibernate.test.legacy.ABCTest#testHigherLevelIndexDefinition
+
+#### key-many-to-one bugs
+
+* org/hibernate/test/annotations/idclassgeneratedvalue/IdClassGeneratedValueTest.java
+* org/hibernate/test/annotations/idmanytoone/alphabetical/AlphabeticalIdManyToOneTest.java
+
+* org/hibernate/test/annotations/id/sequences/HibernateSequenceTest.java
+
 ### @MapKey not supported
 * org.hibernate.test.annotations.indexcoll.MapKeyTest
 * org/hibernate/test/map/MapIndexFormulaTest
@@ -21,10 +32,7 @@
 ### @MapKeyClass not supported
 * org.hibernate.test.annotations.target.TargetTest
 
-### referenced join columns do not correspond with columns bound for an attribute binding
-* org.hibernate.test.annotations.cid.CompositeIdTest
-* org.hibernate.test.annotations.manytoone.referencedcolumnname.ManyToOneReferencedColumnNameTest
-* org.hibernate.test.annotations.onetomany.OrderByTest
+
 
 ### "idbag" is not supported yet:
 
@@ -33,7 +41,7 @@
 * org.hibernate.test.annotations.collectionelement.indexedCollection.IndexedCollectionOfElementsTest
 * org/hibernate/test/annotations/identifiercollection/IdentifierCollectionTest.java
 
-### Default columns for HBM basic collections are not correct
+### ID
 
 #### Misc bugs with embeddables (HHH-7919):
 * org.hibernate.test.legacy.ComponentNotNullTest (HBM "nested-composite-element" is not supported)
@@ -52,6 +60,10 @@
 * org/hibernate/test/annotations/override/AttributeOverrideTest.java
 * org/hibernate/test/annotations/collectionelement/CollectionElementTest.testCompositeElement
 
+### referenced join columns do not correspond with columns bound for an attribute binding
+* org.hibernate.test.annotations.cid.CompositeIdTest
+* org.hibernate.test.annotations.manytoone.referencedcolumnname.ManyToOneReferencedColumnNameTest
+* org.hibernate.test.annotations.onetomany.OrderByTest
 
 ### IDs
 #### virtual id attribute 
@@ -60,12 +72,7 @@
 
     see [HHH-7858](https://hibernate.onjira.com/browse/HHH-7858)    
 
-#### key-many-to-one bugs
 
-* org/hibernate/test/annotations/idclassgeneratedvalue/IdClassGeneratedValueTest.java
-* org/hibernate/test/annotations/idmanytoone/alphabetical/AlphabeticalIdManyToOneTest.java
-
-* org/hibernate/test/annotations/id/sequences/HibernateSequenceTest.java
 
 #### Derived IDs are not supported:
 
@@ -95,18 +102,18 @@
 * org/hibernate/test/propertyref/inheritence/joined/JoinedSubclassPropertyRefTest
 
 
-### laziness is not correctly set
 
-* org/hibernate/test/collection/original/CollectionTest.testExtraLazy
-* org/hibernate/test/legacy/OneToOneCacheTest.java
-* org.hibernate.test.joinfetch.JoinFetchTest.testCollectionFilter
-* org.hibernate.test.joinfetch.JoinFetchTest.testJoinFetch
-* org.hibernate.test.joinfetch.JoinFetchTest.testJoinFetchManyToMany
 
-### NAMED QUERIES
+## NAMED QUERIES
 
 ### Named SQLQuery
 * org/hibernate/test/annotations/query/QueryAndSQLTest
+
+### Named query binding
+
+* org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
+* org/hibernate/test/annotations/inheritance/joined/JoinedSubclassTest.java
+
 
 ### ASSOCIATIONS
 
@@ -134,15 +141,9 @@
 * org/hibernate/test/hql/BulkManipulationTest
 * org/hibernate/test/hql/WithClauseTest
 
-### index constarint creation (HHH-8262)
-
-* org.hibernate.test.legacy.ABCTest#testHigherLevelIndexDefinition
 
 
-### Named query binding
 
-* org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
-* org/hibernate/test/annotations/inheritance/joined/JoinedSubclassTest.java
 
 
 ### Non-JPA:
@@ -182,6 +183,11 @@ see _org.hibernate.metamodel.internal.source.hbm.AbstractPluralAttributeSourceIm
 
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyTest.java
 * org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyTest.java
+* org/hibernate/test/collection/original/CollectionTest.testExtraLazy
+* org/hibernate/test/legacy/OneToOneCacheTest.java
+* org.hibernate.test.joinfetch.JoinFetchTest.testCollectionFilter
+* org.hibernate.test.joinfetch.JoinFetchTest.testJoinFetch
+* org.hibernate.test.joinfetch.JoinFetchTest.testJoinFetchManyToMany
 
 ### Custom Collection Type is not working
 
