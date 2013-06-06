@@ -56,8 +56,6 @@
 
 ### Derived (formula) values
 
-#### Derived values are not supported when creating a foreign key that targets columns:
-* org/hibernate/test/unconstrained/UnconstrainedTest
 
 #### Derived value as collection index is not supported yet:
 * org/hibernate/test/map/MapIndexFormulaTest
@@ -175,6 +173,8 @@
 * org/hibernate/test/annotations/notfound/NotFoundTest.java 
 * org.hibernate.test.unconstrained.UnconstrainedTest
 * org.hibernate.test.collection.original.CollectionTest
+* org/hibernate/test/unconstrained/UnconstrainedTest
+
 
 ### Generic Collection 
 
