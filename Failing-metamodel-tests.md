@@ -88,7 +88,6 @@
 * org/hibernate/test/annotations/derivedidentities/e2/b/DerivedIdentityIdClassParentEmbeddedIdDepTest.java
 * org/hibernate/test/annotations/derivedidentities/e3/a/DerivedIdentityEmbeddedIdParentIdClassTest.java
 * org/hibernate/test/annotations/derivedidentities/e3/b/DerivedIdentityEmbeddedIdParentEmbeddedIdDepTest.java
-* org/hibernate/test/annotations/derivedidentities/e4/a/DerivedIdentitySimpleParentSimpleDepTest.java
 * org/hibernate/test/annotations/derivedidentities/e4/b/DerivedIdentitySimpleParentSimpleDepMapsIdTest.java
 * org/hibernate/test/annotations/derivedidentities/e5/a/DerivedIdentityIdClassParentSameIdTypeIdClassDepTest.java
 * org/hibernate/test/annotations/derivedidentities/e5/b/DerivedIdentityIdClassParentSameIdTypeEmbeddedIdDepTest.java
@@ -104,9 +103,6 @@
 * org/hibernate/test/cuk/CompositePropertyRefTest
 * org/hibernate/test/propertyref/inheritence/joined/JoinedSubclassPropertyRefTest
 
-#### Property-ref to attribute in super-EntityBinding:
-
-* org/hibernate/test/propertyref/inheritence/discrim/SubclassPropertyRefTest.java
 
 ### laziness is not correctly set
 
@@ -159,7 +155,7 @@
 
 * org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
 * org/hibernate/test/annotations/inheritance/joined/JoinedSubclassTest.java
-* org/hibernate/test/annotations/JoinedSubclassTest.java
+
 
 ### Non-JPA:
 * org/hibernate/test/hql/ASTParserLoadingTest (uses many-to-any)
