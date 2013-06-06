@@ -1,6 +1,4 @@
-### XML PROCESSING
-
-* org/hibernate/test/legacy/CustomSQLTest.java  (HHH-7925)
+## Collection
 
 ### HBM "index-many-to-many" NOT SUPPORTED
 * org/hibernate/test/hql/ClassicTranslatorTest
@@ -207,6 +205,9 @@ for Ann, the _@CollectionType_ is not bindded at all.
 
 	this is actually a custom user type issue, it uses a custom _UserType_ as a composite attribute's type, where runs into _org.hibernate.metamodel.internal.HibernateTypeHelper#bindJdbcDataType_ and this method checks only if the type is an instance of _CompositeType_, doesn't check _CompositeUserType_ nor _UserType_ at all.
 
+### XML PROCESSING
+
+* org/hibernate/test/legacy/CustomSQLTest.java  (HHH-7925)
 ### TBD
 
 * org/hibernate/test/annotations/manytoonewithformula/ManyToOneWithFormulaTest.java
@@ -231,4 +232,3 @@ for Ann, the _@CollectionType_ is not bindded at all.
 	But in the new metamodel, we don't have such concept, so when creating unique constraint, it can't find the column and then have no choice but creating new one, which caused duplicated columns.
 
 	It seems incorrect to use attribute path here, according to the JPA SPEC, but hard to tell if we should "correct" this, since we don't know if it will cause imcompatibility issue, I'd like to get this fixed and make migration easier.
-
