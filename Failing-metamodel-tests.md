@@ -1,4 +1,4 @@
-## Collection
+## Indexed Collection
 
 ### HBM "index-many-to-many" NOT SUPPORTED
 * org/hibernate/test/hql/ClassicTranslatorTest
