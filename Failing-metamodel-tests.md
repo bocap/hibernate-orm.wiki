@@ -13,7 +13,7 @@
 
 ### @MapKey not supported
 * org.hibernate.test.annotations.indexcoll.MapKeyTest
-
+* org/hibernate/test/map/MapIndexFormulaTest
 ### @MapKeyJoinColumn/@MapKeyJoinColumns not supported
 * org.hibernate.test.annotations.indexcoll.IndexedCollectionTest
 * org.hibernate.test.collection.map.hhh7557.EntityMapTest
@@ -52,11 +52,6 @@
 * org/hibernate/test/annotations/override/AttributeOverrideTest.java
 * org/hibernate/test/annotations/collectionelement/CollectionElementTest.testCompositeElement
 
-### Derived (formula) values
-
-
-#### Derived value as collection index is not supported yet:
-* org/hibernate/test/map/MapIndexFormulaTest
 
 ### IDs
 #### virtual id attribute 
