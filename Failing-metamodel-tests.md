@@ -131,9 +131,6 @@
 * org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest
 * org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java
 
-#### many-to-many
-
-* org/hibernate/test/annotations/quote/QuoteGlobalTest.java
 
 ### INHERITANCE
 
