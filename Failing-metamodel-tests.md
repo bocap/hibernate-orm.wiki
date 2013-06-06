@@ -1,38 +1,22 @@
 ## Indexed Collection
 
-### HBM "index-many-to-many" NOT SUPPORTED
-* org/hibernate/test/hql/ClassicTranslatorTest
-* org/hibernate/test/hql/CriteriaClassicAggregationReturnTest
-* org/hibernate/test/hql/HQLTest
-* org/hibernate/test/legacy/FooBarTest
-* org/hibernate/test/legacy/FumTest
-* org/hibernate/test/legacy/ParentChildTest
+### Map key that is an entity is not supported
+* org/hibernate/test/hql/ClassicTranslatorTest (hbm: index-many-to-many)
+* org/hibernate/test/hql/CriteriaClassicAggregationReturnTest (hbm: index-many-to-many)
+* org/hibernate/test/hql/HQLTest (hbm: index-many-to-many)
+* org/hibernate/test/legacy/FooBarTest (hbm: index-many-to-many)
+* org/hibernate/test/legacy/FumTest (hbm: index-many-to-many)
+* org/hibernate/test/legacy/ParentChildTest (hbm: index-many-to-many)
+* org/hibernate/test/ternary/TernaryTest (hbm: map-key-many-to-many)
+* org.hibernate.test.annotations.indexcoll.MapKeyTest (annotations: @MapKey)
+* org.hibernate.test.annotations.indexcoll.IndexedCollectionTest (annotations: @MapKeyJoinColumn/@MapKeyJoinColumns)
+* org.hibernate.test.collection.map.hhh7557.EntityMapTest (annotations: @MapKeyJoinColumn/@MapKeyJoinColumns)
 
-### HBM "map-key-many-to-many" NOT SUPPORTED
-* org/hibernate/test/ternary/TernaryTest
-
-### index constarint creation (HHH-8262)
-
-* org.hibernate.test.legacy.ABCTest#testHigherLevelIndexDefinition
-
-#### key-many-to-one bugs
-
-* org/hibernate/test/annotations/idclassgeneratedvalue/IdClassGeneratedValueTest.java
-* org/hibernate/test/annotations/idmanytoone/alphabetical/AlphabeticalIdManyToOneTest.java
-
-* org/hibernate/test/annotations/id/sequences/HibernateSequenceTest.java
-
-### @MapKey not supported
-* org.hibernate.test.annotations.indexcoll.MapKeyTest
-* org/hibernate/test/map/MapIndexFormulaTest
-### @MapKeyJoinColumn/@MapKeyJoinColumns not supported
-* org.hibernate.test.annotations.indexcoll.IndexedCollectionTest
-* org.hibernate.test.collection.map.hhh7557.EntityMapTest
-
-### @MapKeyClass not supported
+### @MapKeyClass not supported (annotations)
 * org.hibernate.test.annotations.target.TargetTest
 
-
+### Map key that is a formula is not supported
+* org/hibernate/test/map/MapIndexFormulaTest (hbm: @MapKey)
 
 ### "idbag" is not supported yet:
 
@@ -40,8 +24,6 @@
 * org/hibernate/test/collection/idbag/PersistentIdBagTest.java
 * org.hibernate.test.annotations.collectionelement.indexedCollection.IndexedCollectionOfElementsTest
 * org/hibernate/test/annotations/identifiercollection/IdentifierCollectionTest.java
-
-### ID
 
 #### Misc bugs with embeddables (HHH-7919):
 * org.hibernate.test.legacy.ComponentNotNullTest (HBM "nested-composite-element" is not supported)
@@ -72,7 +54,10 @@
 
     see [HHH-7858](https://hibernate.onjira.com/browse/HHH-7858)    
 
-
+#### ID with many-to-one supported
+* org/hibernate/test/annotations/idclassgeneratedvalue/IdClassGeneratedValueTest (annotations)
+* org/hibernate/test/annotations/idmanytoone/alphabetical/AlphabeticalIdManyToOneTest  (annotations)
+* org/hibernate/test/annotations/id/sequences/HibernateSequenceTest (annotations)
 
 #### Derived IDs are not supported:
 
@@ -93,16 +78,12 @@
 * org/hibernate/test/annotations/derivedidentities/e6/a/DerivedIdentityEmbeddedIdParentSameIdTypeIdClassDepTest.java
 * org/hibernate/test/annotations/derivedidentities/e6/b/DerivedIdentityEmbeddedIdParentSameIdTypeEmbeddedIdDepTest.java
 
-
 #### HBM "properties" is not supported yet
 * org/hibernate/test/abstractembeddedcomponents/propertyref/AbstractComponentPropertyRefTest
 * org/hibernate/test/bidi/AuctionTest
 * org/hibernate/test/formulajoin/FormulaJoinTest
 * org/hibernate/test/cuk/CompositePropertyRefTest
 * org/hibernate/test/propertyref/inheritence/joined/JoinedSubclassPropertyRefTest
-
-
-
 
 ## NAMED QUERIES
 
@@ -113,7 +94,6 @@
 
 * org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
 * org/hibernate/test/annotations/inheritance/joined/JoinedSubclassTest.java
-
 
 ### ASSOCIATIONS
 
@@ -141,10 +121,8 @@
 * org/hibernate/test/hql/BulkManipulationTest
 * org/hibernate/test/hql/WithClauseTest
 
-
-
-
-
+### index constraint creation (HHH-8262)
+* org.hibernate.test.legacy.ABCTest#testHigherLevelIndexDefinition
 
 ### Non-JPA:
 * org/hibernate/test/hql/ASTParserLoadingTest (uses many-to-any)
