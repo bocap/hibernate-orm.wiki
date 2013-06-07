@@ -27,7 +27,7 @@
 
 ## Embeddables
 
-### Misc bugs with embeddables (HHH-7919):
+### Misc bugs with embeddables (HHH-7919) (investigate):
 * org.hibernate.test.legacy.ComponentNotNullTest (HBM "nested-composite-element" is not supported)
 * org/hibernate/test/hql/EJBQLTest
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testDefaultCollectionTable
@@ -61,7 +61,7 @@
 * org/hibernate/test/annotations/idmanytoone/alphabetical/AlphabeticalIdManyToOneTest  (annotations)
 * org/hibernate/test/annotations/id/sequences/HibernateSequenceTest (annotations)
 
-#### Derived IDs are not supported:
+#### Derived IDs are not supported (related to ID with many-to-one not supported):
 
 * org.hibernate.test.annotations.derivedidentities.e1.a.DerivedIdentitySimpleParentIdClassDepTest
 * org/hibernate/test/annotations/derivedidentities/e1/b2/IdClassGeneratedValueManyToOneTest.java
@@ -89,10 +89,10 @@
 
 ## NAMED QUERIES
 
-### Named SQLQuery
+### Named SQLQuery (investigate; probably not a bug with named queries)
 * org/hibernate/test/annotations/query/QueryAndSQLTest
 
-### Named query binding
+### Named query binding (investigate; probably not a bug with named queries)
 
 * org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
 * org/hibernate/test/annotations/inheritance/joined/JoinedSubclassTest.java
@@ -114,10 +114,10 @@
 
 ### INHERITANCE
 
-#### Joined-subclass is not supported yet
+#### Joined-subclass is not supported yet (investigate)
 * org/hibernate/test/legacy/MultiTableTest.java
 
-##### JoinedSubclassEntityPersister.tableKeyColumns is null
+##### JoinedSubclassEntityPersister.tableKeyColumns is null (investigate)
 * org.hibernate.test.criteria.CriteriaQueryTest#testCriteriaCollectionOfValue
 * org/hibernate/test/hql/ASTParserLoadingOrderByTest
 * org/hibernate/test/hql/BulkManipulationTest
@@ -133,14 +133,14 @@
 * org/hibernate/test/entitymode/map/subclass/SubclassDynamicMapTest.java
 * org/hibernate/test/onetoone/nopojo/DynamicMapOneToOneTest.java
 
-#### A mapped superclass cannot extend an entity:
+#### A mapped superclass cannot extend an entity (should this be supported???):
 	
 *	org/hibernate/test/annotations/entitynonentity/EntityNonEntityTest.java
 *	org/hibernate/test/annotations/mappedsuperclass/intermediate/IntermediateMappedSuperclassTest.java 
 
 #### The annotation property [XXX] of annotation [@YYY] is not of type ZZZ
 
-*	org/hibernate/test/annotations/onetomany/OneToManyTest.java
+*	org/hibernate/test/annotations/onetomany/OneToManyTest.java (investigate)
 
 ### NotFound.IGNORE (HHH-7916)
 
