@@ -1,3 +1,19 @@
+### Following will be fixed by my next push (Gail)
+
+* org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
+* org/hibernate/test/annotations/inheritance/joined/JoinedSubclassTest.java
+* org/hibernate/test/annotations/manytoone/ManyToOneJoinTest.java
+* org/hibernate/test/annotations/naturalid/ImmutableNaturalKeyLookupTest.java
+* org/hibernate/test/annotations/onetoone/OneToOneTest.java
+* org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest
+* org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java
+* org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyTest
+* org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyTest
+* org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyTest
+* org.hibernate.test.joinfetch.JoinFetchTest.testCollectionFilter
+* org.hibernate.test.joinfetch.JoinFetchTest.testJoinFetch
+* org.hibernate.test.joinfetch.JoinFetchTest.testJoinFetchManyToMany
+
 ## Indexed Collection
 
 ### Map key that is an entity is not supported
@@ -92,25 +108,14 @@
 ### Named SQLQuery (investigate; probably not a bug with named queries)
 * org/hibernate/test/annotations/query/QueryAndSQLTest
 
-### Named query binding (investigate; probably not a bug with named queries)
-
-* org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
-* org/hibernate/test/annotations/inheritance/joined/JoinedSubclassTest.java
-
 ### ASSOCIATIONS
 
-#### @OneToOne with mappedBy specified
+#### @OneToOne with mappedBy specified (after my next push, these will fail for other reasons)
 * org.hibernate.test.annotations.derivedidentities.bidirectional.OneToOneWithDerivedIdentityTest 
-* org/hibernate/test/annotations/manytoone/ManyToOneJoinTest.java
 * org/hibernate/test/annotations/manytoone/ManyToOneTest.java
 * org/hibernate/test/annotations/entity/BasicHibernateAnnotationsTest.java
-* org/hibernate/test/annotations/naturalid/ImmutableNaturalKeyLookupTest.java
 * org/hibernate/test/annotations/onetoone/hhh4851/HHH4851Test.java
 * org/hibernate/test/annotations/onetoone/primarykey/NullablePrimaryKeyTest
-* org/hibernate/test/annotations/onetoone/OneToOneTest.java
-* org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest
-* org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java
-
 
 ### INHERITANCE
 
@@ -161,13 +166,8 @@ the collection attribute with generic is not handled well, esp when it is a comp
 
 see _org.hibernate.metamodel.internal.source.hbm.AbstractPluralAttributeSourceImpl#getFetchTiming_ and  _org.hibernate.cfg.HbmBinder#initOuterJoinFetchSetting_
 
-* org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyTest.java
-* org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyTest.java
 * org/hibernate/test/collection/original/CollectionTest.testExtraLazy
 * org/hibernate/test/legacy/OneToOneCacheTest.java
-* org.hibernate.test.joinfetch.JoinFetchTest.testCollectionFilter
-* org.hibernate.test.joinfetch.JoinFetchTest.testJoinFetch
-* org.hibernate.test.joinfetch.JoinFetchTest.testJoinFetchManyToMany
 
 ### Custom Collection Type is not working
 
@@ -199,8 +199,6 @@ for Ann, the _@CollectionType_ is not bindded at all.
 * org/hibernate/test/annotations/xml/ejb3/Ejb3XmlTest.java
 * org/hibernate/test/annotations/xml/ejb3/OrmVersion1SupportedTest.java
 
-
-* org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyTest.java
 * org/hibernate/test/legacy/MapTest.java
 
 * org/hibernate/test/manytomanyassociationclass/surrogateid/generated/ManyToManyAssociationClassGeneratedIdTest.java
