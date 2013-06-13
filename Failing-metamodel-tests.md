@@ -25,6 +25,7 @@
 * org/hibernate/test/legacy/ParentChildTest (hbm: index-many-to-many)
 * org/hibernate/test/ternary/TernaryTest (hbm: map-key-many-to-many)
 * org.hibernate.test.annotations.indexcoll.MapKeyTest (annotations: @MapKey)
+* org/hibernate/test/annotations/genericsinheritance/GenericsInheritanceTest (@MapKey)
 * org.hibernate.test.annotations.indexcoll.IndexedCollectionTest (annotations: @MapKeyJoinColumn/@MapKeyJoinColumns)
 * org.hibernate.test.collection.map.hhh7557.EntityMapTest (annotations: @MapKeyJoinColumn/@MapKeyJoinColumns)
 
@@ -55,6 +56,7 @@
 ### @AttributeOverride / @AssociationOverride is not used 
 
 * org.hibernate.test.annotations.override.AssociationOverrideSchemaTest
+* org/hibernate/test/annotations/override/AssociationOverrideTest
 
 ### @AttributeOverrides_ on _@ElementCollection_ is not working when the element type is embeddable
 * org/hibernate/test/annotations/override/AttributeOverrideTest.java
@@ -64,6 +66,10 @@
 * org.hibernate.test.annotations.cid.CompositeIdTest
 * org.hibernate.test.annotations.manytoone.referencedcolumnname.ManyToOneReferencedColumnNameTest
 * org.hibernate.test.annotations.onetomany.OrderByTest
+* org/hibernate/test/annotations/manytomany/compositepk/ManyToManyCompositePkTest.java
+* org/hibernate/test/annotations/manytomany/joinedsubclass/ManyToManyJoinedSubclassTest.java
+* org/hibernate/test/annotations/JoinedSubclassTest.java
+
 
 ### IDs
 #### virtual id attribute 
@@ -137,6 +143,7 @@
 * org/hibernate/test/entitymode/map/basic/DynamicClassTest.java
 * org/hibernate/test/entitymode/map/subclass/SubclassDynamicMapTest.java
 * org/hibernate/test/onetoone/nopojo/DynamicMapOneToOneTest.java
+* org/hibernate/test/legacy/MapTest.java
 
 #### A mapped superclass cannot extend an entity (should this be supported???):
 	
@@ -191,9 +198,26 @@ for Ann, the _@CollectionType_ is not bindded at all.
 * org/hibernate/test/legacy/CustomSQLTest.java  (HHH-7925)
 ### TBD
 
+* org/hibernate/test/annotations/uniqueconstraint/UniqueConstraintValidationTest.java : AssertionError
+* org/hibernate/test/annotations/index/jpa/OrmXmlIndexTest.java : AssertionError
+* org/hibernate/test/annotations/index/jpa/IndexTest.java : AssertionError
+* org/hibernate/test/typedmanytoone/TypedManyToOneTest.java : AssertionError
+* org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java : AssertionError: expected:<2> but was:<3>
+* org/hibernate/test/annotations/xml/ejb3/NonExistentOrmVersionTest.java : AssertionError: Expecting failure due to unsupported xsd version
+
+* org/hibernate/test/legacy/SQLLoaderTest.java : JdbcSQLException: Column "ident0_11_0_" not found
+
 * org/hibernate/test/annotations/manytoonewithformula/ManyToOneWithFormulaTest.java
 
 * org/hibernate/test/annotations/quote/resultsetmappings/ExplicitSqlResultSetMappingTest.java
+* org/hibernate/loader/EncapsulatedCompositeAttributeResultSetProcessorTest.java : AssertionError: expected:<2> but was:<1>
+* org/hibernate/loader/EntityWithNonLazyOneToManyListResultSetProcessorTest.java : AssertionError: expected:<2> but was:<1>
+* org/hibernate/loader/EntityWithNonLazyOneToManySetResultSetProcessorTest.java : AssertionError: expected:<2> but was:<1>
+* org/hibernate/loader/EntityWithNonLazyCollectionResultSetProcessorTest.java : NullPointerException
+* org/hibernate/loader/EncapsulatedCompositeIdResultSetProcessorTest.java : java.lang.NumberFormatException: For input string: "ace-of-spades" 
+
+
+
 * org/hibernate/test/annotations/referencedcolumnname/ReferencedColumnNameTest.java
 
 * org/hibernate/test/annotations/xml/ejb3/Ejb3XmlTest.java
