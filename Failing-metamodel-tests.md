@@ -161,14 +161,6 @@
 * org.hibernate.test.collection.original.CollectionTest
 * org/hibernate/test/unconstrained/UnconstrainedTest
 
-
-### Generic Collection 
-
-the collection attribute with generic is not handled well, esp when it is a composited collection with generic @Embeddable
-
-* org/hibernate/test/annotations/generics/EmbeddedGenericsTest.java
-* org/hibernate/test/annotations/generics/GenericsTest.java
-
 ### Plural Attribute Laziness 
 
 see _org.hibernate.metamodel.internal.source.hbm.AbstractPluralAttributeSourceImpl#getFetchTiming_ and  _org.hibernate.cfg.HbmBinder#initOuterJoinFetchSetting_
