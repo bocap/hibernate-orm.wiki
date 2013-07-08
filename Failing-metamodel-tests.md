@@ -7,12 +7,6 @@
 * org/hibernate/test/annotations/onetoone/OneToOneTest.java
 * org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest
 * org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java
-* org/hibernate/test/immutable/entitywithmutablecollection/inverse/EntityWithInverseOneToManyTest
-* org/hibernate/test/immutable/entitywithmutablecollection/inverse/VersionedEntityWithInverseOneToManyTest
-* org/hibernate/test/immutable/entitywithmutablecollection/noninverse/VersionedEntityWithNonInverseOneToManyTest
-* org.hibernate.test.joinfetch.JoinFetchTest.testCollectionFilter
-* org.hibernate.test.joinfetch.JoinFetchTest.testJoinFetch
-* org.hibernate.test.joinfetch.JoinFetchTest.testJoinFetchManyToMany
 
 ## Indexed Collection
 
