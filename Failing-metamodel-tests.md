@@ -128,7 +128,6 @@
 
 ##### JoinedSubclassEntityPersister.tableKeyColumns is null (investigate)
 * org.hibernate.test.criteria.CriteriaQueryTest#testCriteriaCollectionOfValue
-* org/hibernate/test/hql/ASTParserLoadingOrderByTest
 * org/hibernate/test/hql/BulkManipulationTest
 * org/hibernate/test/hql/WithClauseTest
 
