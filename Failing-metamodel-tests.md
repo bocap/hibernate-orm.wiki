@@ -53,7 +53,7 @@
 
 ## Attribute override bugs
 
-### @AttributeOverride / @AssociationOverride is not used 
+### @AssociationOverride is not used 
 
 * org.hibernate.test.annotations.override.AssociationOverrideSchemaTest
 * org/hibernate/test/annotations/override/AssociationOverrideTest
@@ -125,8 +125,6 @@
 
 ### INHERITANCE
 
-#### Joined-subclass is not supported yet (investigate)
-* org/hibernate/test/legacy/MultiTableTest.java
 
 ##### JoinedSubclassEntityPersister.tableKeyColumns is null (investigate)
 * org.hibernate.test.criteria.CriteriaQueryTest#testCriteriaCollectionOfValue
@@ -165,8 +163,11 @@
 
 see _org.hibernate.metamodel.internal.source.hbm.AbstractPluralAttributeSourceImpl#getFetchTiming_ and  _org.hibernate.cfg.HbmBinder#initOuterJoinFetchSetting_
 
+and the joined sub-class laziness
+
 * org/hibernate/test/collection/original/CollectionTest.testExtraLazy
 * org/hibernate/test/legacy/OneToOneCacheTest.java
+* org/hibernate/test/legacy/MultiTableTest.java
 
 ### Custom Collection Type is not working
 
