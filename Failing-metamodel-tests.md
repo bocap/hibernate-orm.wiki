@@ -159,8 +159,7 @@ see _org.hibernate.metamodel.internal.source.hbm.AbstractPluralAttributeSourceIm
 and the joined sub-class laziness
 
 * org/hibernate/test/collection/original/CollectionTest.testExtraLazy
-* org/hibernate/test/legacy/OneToOneCacheTest.java
-* org/hibernate/test/legacy/MultiTableTest.java
+
 
 ### Custom Collection Type is not working
 
