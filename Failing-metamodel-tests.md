@@ -125,9 +125,6 @@
 * org/hibernate/test/hql/BulkManipulationTest
 * org/hibernate/test/hql/WithClauseTest
 
-### index constraint creation (HHH-8262)
-* org.hibernate.test.legacy.ABCTest#testHigherLevelIndexDefinition
-
 ### Non-JPA:
 * org/hibernate/test/hql/ASTParserLoadingTest (uses many-to-any)
 * org/hibernate/test/annotations/any/AnyTest.java
@@ -184,7 +181,6 @@ for Ann, the _@CollectionType_ is not bindded at all.
 ### TBD
 
 * org/hibernate/test/annotations/uniqueconstraint/UniqueConstraintValidationTest.java : AssertionError
-* org/hibernate/test/annotations/index/jpa/OrmXmlIndexTest.java : AssertionError
 * org/hibernate/test/annotations/index/jpa/IndexTest.java : AssertionError
 * org/hibernate/test/typedmanytoone/TypedManyToOneTest.java : AssertionError
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java : AssertionError: expected:<2> but was:<3>
