@@ -78,7 +78,7 @@
 * org/hibernate/test/annotations/id/sequences/HibernateSequenceTest (annotations)
 
 #### Derived IDs are not supported (related to ID with many-to-one not supported):
-
+* org/hibernate/test/annotations/query/QueryAndSQLTest
 * org.hibernate.test.annotations.derivedidentities.e1.a.DerivedIdentitySimpleParentIdClassDepTest
 * org/hibernate/test/annotations/derivedidentities/e1/b2/IdClassGeneratedValueManyToOneTest.java
 * org/hibernate/test/annotations/derivedidentities/e1/b/DerivedIdentitySimpleParentEmbeddedIdDepTest.java
@@ -102,11 +102,6 @@
 * org/hibernate/test/formulajoin/FormulaJoinTest
 * org/hibernate/test/cuk/CompositePropertyRefTest
 * org/hibernate/test/propertyref/inheritence/joined/JoinedSubclassPropertyRefTest
-
-## NAMED QUERIES
-
-### Named SQLQuery (investigate; probably not a bug with named queries)
-* org/hibernate/test/annotations/query/QueryAndSQLTest
 
 ### ASSOCIATIONS
 
