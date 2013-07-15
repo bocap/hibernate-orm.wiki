@@ -25,6 +25,7 @@
 
 ### @MapKeyClass not supported (annotations)
 * org.hibernate.test.annotations.target.TargetTest
+* org/hibernate/test/annotations/xml/ejb3/Ejb3XmlTest.java
 
 ### Map key that is a formula is not supported
 * org/hibernate/test/map/MapIndexFormulaTest (hbm: @MapKey)
@@ -199,7 +200,7 @@ for Ann, the _@CollectionType_ is not bindded at all.
 
 * org/hibernate/test/annotations/referencedcolumnname/ReferencedColumnNameTest.java
 
-* org/hibernate/test/annotations/xml/ejb3/Ejb3XmlTest.java
+
 * org/hibernate/test/annotations/xml/ejb3/OrmVersion1SupportedTest.java
 
 * org/hibernate/test/legacy/MapTest.java
