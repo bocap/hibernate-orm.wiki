@@ -80,6 +80,7 @@
 
 #### Derived IDs are not supported (related to ID with many-to-one not supported):
 * org/hibernate/test/annotations/query/QueryAndSQLTest
+* org/hibernate/test/typedmanytoone/TypedManyToOneTest.java
 * org.hibernate.test.annotations.derivedidentities.e1.a.DerivedIdentitySimpleParentIdClassDepTest
 * org/hibernate/test/annotations/derivedidentities/e1/b2/IdClassGeneratedValueManyToOneTest.java
 * org/hibernate/test/annotations/derivedidentities/e1/b/DerivedIdentitySimpleParentEmbeddedIdDepTest.java
@@ -180,8 +181,6 @@ for Ann, the _@CollectionType_ is not bindded at all.
 ### TBD
 
 * org/hibernate/test/annotations/uniqueconstraint/UniqueConstraintValidationTest.java : AssertionError
-* org/hibernate/test/annotations/index/jpa/IndexTest.java : AssertionError
-* org/hibernate/test/typedmanytoone/TypedManyToOneTest.java : AssertionError
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java : AssertionError: expected:<2> but was:<3>
 * org/hibernate/test/annotations/xml/ejb3/NonExistentOrmVersionTest.java : AssertionError: Expecting failure due to unsupported xsd version
 * org/hibernate/test/annotations/manytoonewithformula/ManyToOneWithFormulaTest.java
