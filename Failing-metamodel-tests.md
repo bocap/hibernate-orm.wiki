@@ -185,8 +185,6 @@ for Ann, the _@CollectionType_ is not bindded at all.
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java : AssertionError: expected:<2> but was:<3>
 * org/hibernate/test/annotations/xml/ejb3/NonExistentOrmVersionTest.java : AssertionError: Expecting failure due to unsupported xsd version
 * org/hibernate/test/annotations/manytoonewithformula/ManyToOneWithFormulaTest.java
-
-* org/hibernate/test/annotations/quote/resultsetmappings/ExplicitSqlResultSetMappingTest.java
 * org/hibernate/loader/EncapsulatedCompositeAttributeResultSetProcessorTest.java : AssertionError: expected:<2> but was:<1>
 * org/hibernate/loader/EntityWithNonLazyOneToManyListResultSetProcessorTest.java : AssertionError: expected:<2> but was:<1>
 * org/hibernate/loader/EntityWithNonLazyOneToManySetResultSetProcessorTest.java : AssertionError: expected:<2> but was:<1>
