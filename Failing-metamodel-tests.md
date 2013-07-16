@@ -184,9 +184,6 @@ for Ann, the _@CollectionType_ is not bindded at all.
 * org/hibernate/test/typedmanytoone/TypedManyToOneTest.java : AssertionError
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java : AssertionError: expected:<2> but was:<3>
 * org/hibernate/test/annotations/xml/ejb3/NonExistentOrmVersionTest.java : AssertionError: Expecting failure due to unsupported xsd version
-
-* org/hibernate/test/legacy/SQLLoaderTest.java : JdbcSQLException: Column "ident0_11_0_" not found
-
 * org/hibernate/test/annotations/manytoonewithformula/ManyToOneWithFormulaTest.java
 
 * org/hibernate/test/annotations/quote/resultsetmappings/ExplicitSqlResultSetMappingTest.java
