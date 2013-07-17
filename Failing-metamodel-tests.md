@@ -119,9 +119,13 @@
 * org/hibernate/test/hql/BulkManipulationTest
 * org/hibernate/test/hql/WithClauseTest
 
-### Non-JPA:
+### Any Type:
+
 * org/hibernate/test/hql/ASTParserLoadingTest (uses many-to-any)
 * org/hibernate/test/annotations/any/AnyTest.java
+
+### Dynamic Map:
+
 * org/hibernate/test/entitymode/map/basic/DynamicClassTest.java
 
     caused by trying to resolve attribute's java type from a non-pojo entity mode, we need to rewrite the whole _HibernateTypeHelper_, I think.
