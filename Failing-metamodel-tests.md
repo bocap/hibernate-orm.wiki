@@ -145,7 +145,6 @@
 * org/hibernate/test/annotations/notfound/NotFoundTest.java 
 * org.hibernate.test.unconstrained.UnconstrainedTest
 * org.hibernate.test.collection.original.CollectionTest
-* org/hibernate/test/unconstrained/UnconstrainedTest
 
 ### Plural Attribute Laziness 
 
