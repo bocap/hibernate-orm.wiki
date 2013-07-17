@@ -114,11 +114,8 @@
 * org/hibernate/test/annotations/onetoone/hhh4851/HHH4851Test.java
 * org/hibernate/test/annotations/onetoone/primarykey/NullablePrimaryKeyTest
 
-### INHERITANCE
+### NamingStrategy
 
-
-##### JoinedSubclassEntityPersister.tableKeyColumns is null (investigate)
-* org.hibernate.test.criteria.CriteriaQueryTest#testCriteriaCollectionOfValue
 * org/hibernate/test/hql/BulkManipulationTest
 * org/hibernate/test/hql/WithClauseTest
 
