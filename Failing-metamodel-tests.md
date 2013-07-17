@@ -46,6 +46,8 @@
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testDottedProperty
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testEmbeddedSuperclass
 
+    @Embeddable class has a super class with @MappedSuperclass
+
 ## Attribute override bugs
 
 ### @AssociationOverride is not used 
