@@ -7,6 +7,7 @@
 * org/hibernate/test/annotations/onetoone/OneToOneTest.java
 * org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest
 * org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java
+*	org/hibernate/test/annotations/onetomany/OneToManyTest.java
 
 ## Indexed Collection
 
@@ -138,10 +139,6 @@
 	
 *	org/hibernate/test/annotations/entitynonentity/EntityNonEntityTest.java
 *	org/hibernate/test/annotations/mappedsuperclass/intermediate/IntermediateMappedSuperclassTest.java 
-
-#### The annotation property [XXX] of annotation [@YYY] is not of type ZZZ
-
-*	org/hibernate/test/annotations/onetomany/OneToManyTest.java (investigate)
 
 ### NotFound.IGNORE (HHH-7916)
 
