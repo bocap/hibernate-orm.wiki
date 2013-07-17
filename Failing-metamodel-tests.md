@@ -38,10 +38,6 @@
 * org/hibernate/test/annotations/identifiercollection/IdentifierCollectionTest.java
 
 ## Embeddables
-
-### Misc bugs with embeddables (HHH-7919) (investigate):
-* org.hibernate.test.legacy.ComponentNotNullTest (HBM "nested-composite-element" is not supported)
-* org/hibernate/test/hql/EJBQLTest
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testDefaultCollectionTable
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testDottedProperty
 * org.hibernate.test.annotations.embedded.EmbeddedTest.testEmbeddedSuperclass
@@ -81,6 +77,8 @@
 * org/hibernate/test/annotations/id/sequences/HibernateSequenceTest (annotations)
 
 #### Derived IDs are not supported (related to ID with many-to-one not supported):
+* org.hibernate.test.legacy.ComponentNotNullTest (HBM "nested-composite-element" is not supported)
+* org/hibernate/test/hql/EJBQLTest
 * org/hibernate/test/annotations/query/QueryAndSQLTest
 * org/hibernate/test/typedmanytoone/TypedManyToOneTest.java
 * org.hibernate.test.annotations.derivedidentities.e1.a.DerivedIdentitySimpleParentIdClassDepTest
