@@ -203,3 +203,15 @@ for Ann, the _@CollectionType_ is not bindded at all.
 	But in the new metamodel, we don't have such concept, so when creating unique constraint, it can't find the column and then have no choice but creating new one, which caused duplicated columns.
 
 	It seems incorrect to use attribute path here, according to the JPA SPEC, but hard to tell if we should "correct" this, since we don't know if it will cause imcompatibility issue, I'd like to get this fixed and make migration easier.
+
+
+## new failing tests ( these were only test w/ configuration, so they didn't fail )
+* org.hibernate.test.annotations.access.jpa.AccessMappingTest
+* org.hibernate.test.annotations.namingstrategy.NamingStrategyTest#testWithEJB3NamingStrategy
+* org.hibernate.test.annotations.onetoone.OneToOneErrorTest
+* org.hibernate.test.annotations.access.xml.XmlAccessTest
+* org.hibernate.test.type.AttributeConverterTest
+* org.hibernate.test.cfg.cache.CacheConfigurationTest
+* org.hibernate.test.schemavalidation.SynonymValidationTest
+* org.hibernate.test.naturalid.inheritance.spread.SpreadNaturalIdTest
+* org.hibernate.test.nationalized.SimpleNationalizedTest   @Nationalized is not processed
