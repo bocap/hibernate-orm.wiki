@@ -37,7 +37,6 @@
 ### @Embeddable not detected on class when it is actually present
 * org.hibernate.test.annotations.onetoone.OneToOneTest
 * org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
-* org/hibernate/test/annotations/onetoone/OneToOneTest.java
 
 ## Attribute override bugs
 
