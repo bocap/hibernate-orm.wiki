@@ -1,14 +1,3 @@
-### Following will be fixed by my next push (Gail)
-
-* org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
-* org/hibernate/test/annotations/inheritance/joined/JoinedSubclassTest.java
-* org/hibernate/test/annotations/manytoone/ManyToOneJoinTest.java
-* org/hibernate/test/annotations/naturalid/ImmutableNaturalKeyLookupTest.java
-* org/hibernate/test/annotations/onetoone/OneToOneTest.java
-* org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest
-* org/hibernate/test/annotations/onetoone/OptionalOneToOnePKJCTest.java
-*	org/hibernate/test/annotations/onetomany/OneToManyTest.java
-
 ## Indexed Collection
 
 ### Map key that is an entity is not supported
@@ -45,6 +34,11 @@
 
     @Embeddable class has a super class with @MappedSuperclass
 
+### @Embeddable not detected on class when it is actually present
+* org.hibernate.test.annotations.onetoone.OneToOneTest
+* org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
+* org/hibernate/test/annotations/onetoone/OneToOneTest.java
+
 ## Attribute override bugs
 
 ### @AssociationOverride is not used 
@@ -59,11 +53,11 @@
 ### referenced join columns do not correspond with columns bound for an attribute binding
 * org.hibernate.test.annotations.cid.CompositeIdTest
 * org.hibernate.test.annotations.manytoone.referencedcolumnname.ManyToOneReferencedColumnNameTest
+* org/hibernate/test/annotations/onetomany/OneToManyTest.java
 * org.hibernate.test.annotations.onetomany.OrderByTest
 * org/hibernate/test/annotations/manytomany/compositepk/ManyToManyCompositePkTest.java
 * org/hibernate/test/annotations/manytomany/joinedsubclass/ManyToManyJoinedSubclassTest.java
 * org/hibernate/test/annotations/JoinedSubclassTest.java
-
 
 ### IDs
 #### virtual id attribute 
@@ -71,6 +65,8 @@
 * org.hibernate.test.legacy.MasterDetailTest
 
     see [HHH-7858](https://hibernate.onjira.com/browse/HHH-7858)    
+#### mappedBy one-to-one with foreign generator
+* org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest.testBidirForeignIdGenerator
 
 #### ID with many-to-one supported
 * org/hibernate/test/annotations/idclassgeneratedvalue/IdClassGeneratedValueTest (annotations)
@@ -111,8 +107,6 @@
 #### @OneToOne with mappedBy specified (after my next push, these will fail for other reasons)
 * org.hibernate.test.annotations.derivedidentities.bidirectional.OneToOneWithDerivedIdentityTest 
 * org/hibernate/test/annotations/manytoone/ManyToOneTest.java
-* org/hibernate/test/annotations/entity/BasicHibernateAnnotationsTest.java
-* org/hibernate/test/annotations/onetoone/hhh4851/HHH4851Test.java
 * org/hibernate/test/annotations/onetoone/primarykey/NullablePrimaryKeyTest
 
 ### NamingStrategy
@@ -187,7 +181,10 @@ for Ann, the _@CollectionType_ is not bindded at all.
 * org/hibernate/loader/EntityWithNonLazyCollectionResultSetProcessorTest.java : NullPointerException
 * org/hibernate/loader/EncapsulatedCompositeIdResultSetProcessorTest.java : java.lang.NumberFormatException: For input string: "ace-of-spades" 
 
-
+* org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testVersioning
+* org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testCascadedDeleteOfChildEntitiesBug2
+* org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testCascadedDeleteOfChildOneToOne
+* org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testInheritFiltersFromMappedSuperclass
 
 * org/hibernate/test/annotations/referencedcolumnname/ReferencedColumnNameTest.java
 
