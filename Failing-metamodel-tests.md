@@ -64,6 +64,7 @@
 * org.hibernate.test.legacy.MasterDetailTest
 
     see [HHH-7858](https://hibernate.onjira.com/browse/HHH-7858)    
+
 #### mappedBy one-to-one with foreign generator
 * org/hibernate/test/annotations/onetoone/OptionalOneToOneMappedByTest.testBidirForeignIdGenerator
 
