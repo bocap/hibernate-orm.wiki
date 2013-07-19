@@ -14,7 +14,6 @@
 * org.hibernate.test.collection.map.hhh7557.EntityMapTest (annotations: @MapKeyJoinColumn/@MapKeyJoinColumns)
 
 ### @MapKeyClass not supported (annotations)
-* org.hibernate.test.annotations.target.TargetTest
 * org/hibernate/test/annotations/xml/ejb3/Ejb3XmlTest.java
 
 ### Map key that is a formula is not supported
@@ -36,14 +35,22 @@
 
 ### @Embeddable not detected on class when it is actually present
 * org.hibernate.test.annotations.onetoone.OneToOneTest
-* org/hibernate/test/annotations/inheritance/joined/JoinedSubclassAndSecondaryTable.java
+* org.hibernate.test.annotations.inheritance.joined.JoinedSubclassAndSecondaryTable
+* org.hibernate.test.annotations.cid.CompositeIdTest
+* org.hibernate.test.annotations.embedded.NestedEmbeddableAttributeOverrideTest
+* org.hibernate.test.annotations.manytoone.ManyToOneTest
+* org.hibernate.test.annotations.referencedcolumnname.ReferencedColumnNameTest
+* org.hibernate.test.annotations.strategy.StrategyTest
+* org.hibernate.test.annotations.manytomany.compositepk.ManyToManyCompositePkTest (after this is fixed, it will fail because referenced join columns do not correspond with columns bound for an attribute binding)
+* org.hibernate.test.annotations.target.TargetTest (after this is fixed, it will fail because @MapKeyClass is not supported)
+* org.hibernate.test.annotations.override.AssociationOverrideTest (after this is fixed, it will fail because @AssociationOverride is not used)
+* failures from tests on derived identities that use an embedded ID (see "Derived IDs are not supported")
 
 ## Attribute override bugs
 
 ### @AssociationOverride is not used 
 
 * org.hibernate.test.annotations.override.AssociationOverrideSchemaTest
-* org/hibernate/test/annotations/override/AssociationOverrideTest
 
 ### @AttributeOverrides_ on _@ElementCollection_ is not working when the element type is embeddable
 * org/hibernate/test/annotations/override/AttributeOverrideTest.java
@@ -54,7 +61,6 @@
 * org.hibernate.test.annotations.manytoone.referencedcolumnname.ManyToOneReferencedColumnNameTest
 * org/hibernate/test/annotations/onetomany/OneToManyTest.java
 * org.hibernate.test.annotations.onetomany.OrderByTest
-* org/hibernate/test/annotations/manytomany/compositepk/ManyToManyCompositePkTest.java
 * org/hibernate/test/annotations/manytomany/joinedsubclass/ManyToManyJoinedSubclassTest.java
 * org/hibernate/test/annotations/JoinedSubclassTest.java
 
@@ -101,13 +107,6 @@
 * org/hibernate/test/formulajoin/FormulaJoinTest
 * org/hibernate/test/cuk/CompositePropertyRefTest
 * org/hibernate/test/propertyref/inheritence/joined/JoinedSubclassPropertyRefTest
-
-### ASSOCIATIONS
-
-#### @OneToOne with mappedBy specified (after my next push, these will fail for other reasons)
-* org.hibernate.test.annotations.derivedidentities.bidirectional.OneToOneWithDerivedIdentityTest 
-* org/hibernate/test/annotations/manytoone/ManyToOneTest.java
-* org/hibernate/test/annotations/onetoone/primarykey/NullablePrimaryKeyTest
 
 ### NamingStrategy
 
@@ -186,17 +185,12 @@ for Ann, the _@CollectionType_ is not bindded at all.
 * org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testCascadedDeleteOfChildOneToOne
 * org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testInheritFiltersFromMappedSuperclass
 
-* org/hibernate/test/annotations/referencedcolumnname/ReferencedColumnNameTest.java
-
-
 * org/hibernate/test/annotations/xml/ejb3/OrmVersion1SupportedTest.java
 
 * org/hibernate/test/legacy/MapTest.java
 
 * org/hibernate/test/manytomanyassociationclass/surrogateid/generated/ManyToManyAssociationClassGeneratedIdTest.java
 * org/hibernate/test/propertyref/DoesNotWorkWithHbmTest.java
-
-* org/hibernate/test/annotations/strategy/StrategyTest.java
 
 	The entity used in this test has the follow unique constraint `@Table(uniqueConstraints = {@UniqueConstraint(columnNames = {"start.country", "start.city"})})` , it uses a attribute path ( aka, logical column name in the old metamodel ) to define the constraint column name, it used to work fine, we have _org.hibernate.cfg.Configuration.MappingsImpl.TableColumnNameBinding_ that maintaining the logical column name and physical column name mapping.
 
