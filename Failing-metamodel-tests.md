@@ -181,8 +181,6 @@ for Ann, the _@CollectionType_ is not bindded at all.
 * org/hibernate/loader/EncapsulatedCompositeIdResultSetProcessorTest.java : java.lang.NumberFormatException: For input string: "ace-of-spades" 
 
 * org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testVersioning
-* org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testCascadedDeleteOfChildEntitiesBug2
-* org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testCascadedDeleteOfChildOneToOne
 * org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testInheritFiltersFromMappedSuperclass
 
 * org/hibernate/test/annotations/xml/ejb3/OrmVersion1SupportedTest.java
