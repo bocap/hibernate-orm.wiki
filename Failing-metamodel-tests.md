@@ -55,7 +55,6 @@
 * org/hibernate/test/annotations/onetomany/OneToManyTest.java
 * org.hibernate.test.annotations.onetomany.OrderByTest
 * org/hibernate/test/annotations/manytomany/joinedsubclass/ManyToManyJoinedSubclassTest.java
-* org/hibernate/test/annotations/JoinedSubclassTest.java
 
 ### IDs
 #### virtual id attribute 
