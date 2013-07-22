@@ -36,10 +36,9 @@
 ### @Embeddable not detected on class when it is actually present
 
 * org.hibernate.test.annotations.embedded.NestedEmbeddableAttributeOverrideTest
-* org.hibernate.test.annotations.manytoone.ManyToOneTest
+
 * org.hibernate.test.annotations.referencedcolumnname.ReferencedColumnNameTest
 * org.hibernate.test.annotations.strategy.StrategyTest
-* org.hibernate.test.annotations.manytomany.compositepk.ManyToManyCompositePkTest (after this is fixed, it will fail because referenced join columns do not correspond with columns bound for an attribute binding)
 * org.hibernate.test.annotations.target.TargetTest (after this is fixed, it will fail because @MapKeyClass is not supported)
 * org.hibernate.test.annotations.override.AssociationOverrideTest (after this is fixed, it will fail because @AssociationOverride is not used)
 * failures from tests on derived identities that use an embedded ID (see "Derived IDs are not supported")
@@ -55,6 +54,8 @@
 * org/hibernate/test/annotations/collectionelement/CollectionElementTest.testCompositeElement
 
 ### referenced join columns do not correspond with columns bound for an attribute binding
+* org.hibernate.test.annotations.manytomany.compositepk.ManyToManyCompositePkTest
+* org.hibernate.test.annotations.manytoone.ManyToOneTest
 * org.hibernate.test.annotations.cid.CompositeIdTest
 * org.hibernate.test.annotations.manytoone.referencedcolumnname.ManyToOneReferencedColumnNameTest
 * org/hibernate/test/annotations/onetomany/OneToManyTest.java
