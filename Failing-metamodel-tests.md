@@ -43,9 +43,6 @@
 * org.hibernate.test.annotations.override.AssociationOverrideSchemaTest
 * org.hibernate.test.annotations.override.AssociationOverrideTest
 
-### @AttributeOverrides_ on _@ElementCollection_ is not working when the element type is embeddable
-
-* org/hibernate/test/annotations/collectionelement/CollectionElementTest.testCompositeElement
 
 ### referenced join columns do not correspond with columns bound for an attribute binding
 * org.hibernate.test.annotations.referencedcolumnname.ReferencedColumnNameTest
