@@ -12,6 +12,7 @@
 * org/hibernate/test/annotations/genericsinheritance/GenericsInheritanceTest (@MapKey)
 * org.hibernate.test.annotations.indexcoll.IndexedCollectionTest (annotations: @MapKeyJoinColumn/@MapKeyJoinColumns)
 * org.hibernate.test.collection.map.hhh7557.EntityMapTest (annotations: @MapKeyJoinColumn/@MapKeyJoinColumns)
+* org/hibernate/test/annotations/override/AttributeOverrideTest.java ( Embeddable and entity keys are not supported yet.)
 
 ### @MapKeyClass not supported (annotations)
 * org/hibernate/test/annotations/xml/ejb3/Ejb3XmlTest.java
@@ -43,7 +44,7 @@
 * org.hibernate.test.annotations.override.AssociationOverrideTest
 
 ### @AttributeOverrides_ on _@ElementCollection_ is not working when the element type is embeddable
-* org/hibernate/test/annotations/override/AttributeOverrideTest.java
+
 * org/hibernate/test/annotations/collectionelement/CollectionElementTest.testCompositeElement
 
 ### referenced join columns do not correspond with columns bound for an attribute binding
