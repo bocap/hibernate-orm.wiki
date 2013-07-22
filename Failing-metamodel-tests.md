@@ -34,9 +34,7 @@
     @Embeddable class has a super class with @MappedSuperclass
 
 ### @Embeddable not detected on class when it is actually present
-* org.hibernate.test.annotations.onetoone.OneToOneTest
-* org.hibernate.test.annotations.inheritance.joined.JoinedSubclassAndSecondaryTable
-* org.hibernate.test.annotations.cid.CompositeIdTest
+
 * org.hibernate.test.annotations.embedded.NestedEmbeddableAttributeOverrideTest
 * org.hibernate.test.annotations.manytoone.ManyToOneTest
 * org.hibernate.test.annotations.referencedcolumnname.ReferencedColumnNameTest
@@ -80,6 +78,7 @@
 * org/hibernate/test/annotations/id/sequences/HibernateSequenceTest (annotations)
 
 #### Derived IDs are not supported (related to ID with many-to-one not supported):
+* org.hibernate.test.annotations.cid.CompositeIdTest
 * org.hibernate.test.legacy.ComponentNotNullTest (HBM "nested-composite-element" is not supported)
 * org/hibernate/test/hql/EJBQLTest
 * org/hibernate/test/annotations/query/QueryAndSQLTest
