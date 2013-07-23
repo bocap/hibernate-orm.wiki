@@ -19,9 +19,13 @@ List of things to consider in implementing:
 * I really like the idea of org.hibernate.loader.spi.AbstractResultProcessor.SubSelectFetchHandler for handling "follow on" stuff.  The general idea is a delegate which exposes 2 callbacks: one called as we process each row, and a second called after we are all done.  This pattern fits for both subselect fetching and follow-on locking.  _For that to work fully, would need to expand the current API there a bit to allow correlation during first callback between entity/collection and its corresponding return/fetch._
 * Part of the process here is replacing the JoinWalkers with a true "visitor" approach.  A potential improvement building off of that in terms of start up performance would be to simultaneously perform the multiple walkings of an entity tree in the same call (by passing multiple visitation strategies).  If workable, could be a big perf win.
 
+## Development
 
-Proof-of-concept work is housed at https://github.com/sebersole/hibernate-loader-redesign
+See https://hibernate.onjira.com/browse/HHH-7841 and related Jiras.
 
-Jira is at https://hibernate.onjira.com/browse/HHH-7841
+Initial proof-of-concept work is housed at https://github.com/sebersole/hibernate-loader-redesign.  However, work has now moved beyond that initial proposal.  In fact this proposal has really become a few distinct proposals:
 
-More to come...
+* As discussed above, part of the design here is to replace JoinWalkers, which are responsible for walking the associations (joins) starting from an entity or collection persister.  They are a delegate used by the Loader to generate SQL and to collect information about visited persisters and associations to process the eventual ResultSet.  This has spawned a new proposal for [better encapsulation of persister-level metadata](https://github.com/hibernate/hibernate-orm/wiki/Proposal---encapsulated-persister-level-metadata).
+* This **better encapsulation of persister-level metadata** is used to build LoadPlans.  [LoadPlans ](https://github.com/hibernate/hibernate-orm/wiki/Proposal---LoadPlans) generically describe persister references and returns/fetches.
+* SQL Generation - function of LoadPlan.  This is still the original [SQL Generation proposal](https://github.com/hibernate/hibernate-orm/wiki/Proposal---SQL-generation), but the idea would be to consider LoadPlans in that design.
+
