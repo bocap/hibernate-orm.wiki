@@ -1,0 +1,8 @@
+The idea here is to create documention/help content that is topical - focused on a particular topic or area.
+
+Here is a working list of proposed topical guides:
+* Persistence Contexts - Session, EntityManagers and Transactions
+* Value Mappings - Types, AttributeConverts and the BasicTypeRegistry
+* Services and Registries (see Strong's work at https://gist.github.com/stliu/6920562)
+* Database Portability
+* Bytecode Enhancement Feature-set
