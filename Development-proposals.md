@@ -9,6 +9,7 @@ Proposals which are still in the discussion/design phase.
 * [JdbcSession](Proposal---JdbcSession)
 * Merge Session/EntityManager
 * [SQL generation](Proposal---SQL-generation)
+* [Topical Docs](Proposal---TopicalDocs)
 
 
 ## In development
