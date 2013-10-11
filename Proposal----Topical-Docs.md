@@ -6,3 +6,4 @@ Here is a working list of proposed topical guides:
 * Services and Registries (see Strong's work at https://gist.github.com/stliu/6920562)
 * Database Portability
 * Bytecode Enhancement Feature-set
+* Examples and usage for each extension point contract
