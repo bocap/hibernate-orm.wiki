@@ -5,3 +5,41 @@ One decision that will need to be made is whether to use the JDBC API here (Stat
 As I said initially, this JdbcSession object models a connection/transaction (maybe multiple sequential transactions).  This would also be the place to hold any state with that scope such as Statement->ResultSet mappings, ongoing batches, etc.
 
 In terms of transactions, we need both an inflow and outflow component.  Inflow in that we need to be able to receive notifications of "transaction events" from the drivers of those events (org.hibernate.Transaction instances, javax.persistence.EntityTransaction instances, registered JTA sync).  Outflow in that we need to be able to deal with auto-commit and Connection#commit/rollback calls.
+
+Some proposed psuedo contracts:
+
+[source,java]
+----
+interface JdbcSession implements TransactionEventInflow {
+    public JdbcPhysicalTransaction makePhysicalTransaction();
+
+    public TransactionContext getTransactionContext();
+    public JdbcContext getJdbcContext();
+}
+
+// the "transaction inflow"
+interface TransactionEventInflow {
+    public void startingTransactionCompletion();
+    public void transactionCompleted(boolean wasSucessful);
+}
+
+// the "transaction outflow", used from JdbcTransaction(Factory)
+interface JdbcPhysicalTransaction {
+    public void begin();
+    public void commit();
+    public void rollback();
+}
+
+interface JdbcContext {
+    public StatementPreparer getStatementPreparer();
+    pubic ResultSetExtracter getResultSetExtracter(); // currently called ResultSetReturn
+    // expose some form of access to "batching"
+}
+
+interface TransactionContext {
+    public TransactionImplementor getTransaction();
+    public SynchronizationRegistry getSynchronizationRegistry();
+
+    public void pulse();
+}
+----
