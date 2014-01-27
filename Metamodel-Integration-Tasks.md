@@ -12,6 +12,13 @@ In order to minimize the impact of diverging functionality in master/metamodel b
 This allows new/diverging functionality from the metamodel branch (outside of org.hibernate.metamodel) to be merged by the person must knowledgeable about that new/diverging functionality.
 
 I did merge some functionality from metamodel branch that was required by org.hibernate.metamodel. In these cases, I made my best guess. It would be good for someone more familiar with the code to ensure that I did the right thing.
-* 
+* TBD
+
+The following test failures probably require functionality to be merged from metamodel branch:
+
+
+The following test failures probably require updates in metamodel functionality, due to new functionality in master branch:
+
+
 
 
