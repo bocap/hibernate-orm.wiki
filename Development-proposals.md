@@ -9,7 +9,6 @@ Proposals which are still in the discussion/design phase.
 * [JdbcSession](Proposal---JdbcSession)
 * Merge Session/EntityManager
 * [SQL generation](Proposal---SQL-generation)
-* [Topical Docs](Proposal----Topical-Docs)
 
 
 ## In development
@@ -19,7 +18,7 @@ Proposals which have fully incubated (or at least incubated enough to start proo
 * [Loader redesign](Proposal---Loader-redesign)
     * [Association walking SPI](Proposal---encapsulated-persister-level-metadata)
     * [LoadPlans](Proposal---LoadPlans)
-
+* [Topical Docs](Proposal----Topical-Docs)
 
 ## Complete
 
