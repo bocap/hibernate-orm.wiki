@@ -16,15 +16,28 @@ This allows new/diverging functionality from the metamodel branch (outside of or
 
 I did merge some functionality from metamodel branch that was required by org.hibernate.metamodel. In these cases, I made my best guess. It would be good for someone more familiar with the code to ensure that I did the right thing.
 * merged org.hibernate.id (why does IncrementGenerator still use o.h.mapping.Table???)
+* ReflectHelper.classForName() is still used in DefaultIdentifierGeneratorFactory.getIdentifierGeneratorClass() and add it to UUIDGenerator.configure(). Is that OK?
+
 
 Still need to merge the following from metamodel (not a complete list):
 * session and entity manager factory building
-* remove obsolete dialects
-* remove obsolete TypeFactory methods
 * make CacheRegion a service
+* new tests added metamodel (not in master)
 
-In order to work, @Embeddable classes need to be added to tests using BaseCoreFunctionalTestCase.getAnnotatedClasses(). Is that expected???
-
+Misc. TODOs:
+* @Embeddable classes need to be added to tests using BaseCoreFunctionalTestCase.getAnnotatedClasses(). Is that expected??? 
+* check duplication between org/hibernate/engine/jdbc/connections/spi/JdbcConnectionAccess and org/hibernate/engine/jdbc/spi/JdbcConnectionAccess
+* check duplication between hibernate-core/src/main/java/org/hibernate/jpa/metamodel/internal/ and hibernate-entitymanager/src/main/java/org/hibernate/jpa/internal/metamodel
+* MultiTableBulkIdStrategy is not supported because Mappings is not implemented for new metamodel
+* Add support for new property generation.
+* Add SingularAttributebinding.isLob (needed by AbstractEntityPersister)
+* Add DerivedValue.getText( Dialect )
+* Remove Configuration and MetadataImplementor from collection persister args
+* Remove AbstractCollectionPersister.nodeName, elementNodeName, indexNodeName
+* Remove obsolete dialects (old postgresql and oracle dialects)
+* Remove obsolete TypeFactory methods and Type constructors
+* Get rid of CollectionType.getElementClass(); should be able to get it from domain. Problem is that ClassLoaderService cannot handle primitive classes. Should it? I've temporarily added a map of primitive class names -> Class to MetadataImpl to deal with primitive arrays.
+ 
 The following test failures probably require functionality to be merged from metamodel branch:
 
 BeanValidation is not working (Hardy?):
@@ -48,7 +61,7 @@ key-many-to-one on-delete="..." not supported (need to rebuild xsd) (introduced 
 - org.hibernate.test.loadplans.walking.KeyManyToOneWalkingTest
 - org.hibernate.test.onetoone.formula.OneToOneFormulaTest
 
-Discriminators for joined subclasses has wrong type sometimes (Strong or Gail):
+Discriminators for joined subclasses has wrong type sometimes (related to addition of AvailableSettings.IMPLICIT_DISCRIMINATOR_COLUMNS_FOR_JOINED_SUBCLASS???)  (Strong or Gail):
 - org.hibernate.test.joinedsubclass.JoinedSubclassWithImplicitDiscriminatorTest.metadataAssertions()
 - org.hibernate.test.joinedsubclass.JoinedSubclassWithExplicitDiscriminatorTest.metadataAssertions()
 - org.hibernate.test.collection.lazynocascade.LazyAssociationNoCascadeTest
@@ -80,8 +93,9 @@ Tests that extend BaseUnitTestCase (and not BaseCoreFunctionalTestCase) that exp
 - org.hibernate.test.type.AttributeConverterTest
 - org.hibernate.serialization.SessionFactorySerializationTest
 
-Tests that don't support new metamodel yet:
+Tests that don't support new metamodel yet (only use configuration()):
 - org.hibernate.test.constraint.ConstraintTest
+- other tests in envers and infinispan 
 
 Don't know why the following are passing with new metamodel (they are marked @FailureExpected in both metamodel and master branches):
 - org.hibernate.test.collection.set.PersistentSetNonLazyTest.testLoadChildCheckParentContainsChildCache
