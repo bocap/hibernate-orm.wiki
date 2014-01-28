@@ -6,7 +6,6 @@ Taking a page from the Gradle development team, I want to take a look at moving 
 
 Proposals which are still in the discussion/design phase.
 
-* [JdbcSession](Proposal---JdbcSession)
 * Merge Session/EntityManager
 * [SQL generation](Proposal---SQL-generation)
 
@@ -19,6 +18,7 @@ Proposals which have fully incubated (or at least incubated enough to start proo
     * [Association walking SPI](Proposal---encapsulated-persister-level-metadata)
     * [LoadPlans](Proposal---LoadPlans)
 * [Topical Docs](Proposal----Topical-Docs)
+* [JdbcSession](Proposal---JdbcSession)
 
 ## Complete
 
