@@ -14,7 +14,7 @@ In order to minimize the impact of diverging functionality in master/metamodel b
 
 This allows new/diverging functionality from the metamodel branch (outside of org.hibernate.metamodel) to be merged by the person most knowledgeable about that new/diverging functionality.
 
-I did merge some functionality from metamodel branch that was required by org.hibernate.metamodel. In these cases, I made my best guess. It would be good for someone more familiar with the code to ensure that I did the right thing.
+I did merge some functionality from metamodel branch that was required by org.hibernate.metamodel for compiling. In these cases, I made a guess and in some cases only merged some of the code for particular JIRA issues. It would be good for someone more familiar with the code to ensure that I did the right thing and in those cases where only parts were merged, to finish merging.
 * [HHH-6054: Support for discriminator-based multi-tenancy](https://hibernate.atlassian.net/browse/HHH-6054) (Steve)
 * [HHH-6159 : Create EntityManagerFactoryBuilder](https://hibernate.atlassian.net/browse/HHH-6159) (Steve)
 * [HHH-7164 - Finish out SessionFactoryBuilder api](https://hibernate.atlassian.net/browse/HHH-7164) (Steve)
@@ -30,6 +30,9 @@ I did merge some functionality from metamodel branch that was required by org.hi
 * [HHH-7002 : SchemaExport ERROR when using in-memory database (H2) - drop constraint issue HHH000389](https://hibernate.atlassian.net/browse/HHH-7002) (Brett)
 * [HHH-7556 : Clean up packages] (https://hibernate.atlassian.net/browse/HHH-7556) (Steve)
 * [HHH-8118 : Create one OSGiClassLoader per persistence unit](https://hibernate.atlassian.net/browse/HHH-8118) (Brett)
+* [HHH-7491 : fix test failures caused by natural id cache access strategy is not exposed to the persister](https://hibernate.atlassian.net/browse/HHH-7491) (Strong/Gail)
+* [HHH-6287 : Bind @UniqueConstraint](https://hibernate.atlassian.net/browse/HHH-6287) (Brett)
+* [HHH-7523 : Support for composite IDs](https://hibernate.atlassian.net/browse/HHH-7523) (Gail)
 
 * merged org.hibernate.id (why does IncrementGenerator still use o.h.mapping.Table???)
 * ReflectHelper.classForName() is still used in DefaultIdentifierGeneratorFactory.getIdentifierGeneratorClass() and add it to UUIDGenerator.configure(). Is that OK?
