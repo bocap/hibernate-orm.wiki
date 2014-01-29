@@ -25,7 +25,11 @@ I did merge some functionality from metamodel branch that was required by org.hi
 * [HHH-7709 : change org.hibernate.type.ForeignKeyDirection to enum](https://hibernate.atlassian.net/browse/HHH-7709) (Strong/Gail)
 * [HHH-7904 : uniform how to use NamingStrategy](https://hibernate.atlassian.net/browse/HHH-7904) (Strong/Gail)
 * [HHH-7736 : join subclass support](https://hibernate.atlassian.net/browse/HHH-7736) (Strong/Gail)
-* [HHH-6446 : Integrate new metamodel into SchemaValidator](https://hibernate.atlassian.net/browse/HHH-6446)
+* [HHH-6446 : Integrate new metamodel into SchemaValidator](https://hibernate.atlassian.net/browse/HHH-6446) (Brett)
+* [HHH-7797 : Inconsistent logic by uses of Dialect#supportsNotNullUnique](https://hibernate.atlassian.net/browse/HHH-7797) (Brett)
+* [HHH-7002 : SchemaExport ERROR when using in-memory database (H2) - drop constraint issue HHH000389](https://hibernate.atlassian.net/browse/HHH-7002) (Brett)
+* [HHH-7556 : Clean up packages] (https://hibernate.atlassian.net/browse/HHH-7556) (Steve)
+* [HHH-8118 : Create one OSGiClassLoader per persistence unit](https://hibernate.atlassian.net/browse/HHH-8118) (Brett)
 
 * merged org.hibernate.id (why does IncrementGenerator still use o.h.mapping.Table???)
 * ReflectHelper.classForName() is still used in DefaultIdentifierGeneratorFactory.getIdentifierGeneratorClass() and add it to UUIDGenerator.configure(). Is that OK?
