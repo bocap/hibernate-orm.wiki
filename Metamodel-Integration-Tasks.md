@@ -15,6 +15,13 @@ In order to minimize the impact of diverging functionality in master/metamodel b
 This allows new/diverging functionality from the metamodel branch (outside of org.hibernate.metamodel) to be merged by the person most knowledgeable about that new/diverging functionality.
 
 I did merge some functionality from metamodel branch that was required by org.hibernate.metamodel. In these cases, I made my best guess. It would be good for someone more familiar with the code to ensure that I did the right thing.
+* [HHH-6054: Support for discriminator-based multi-tenancy](https://hibernate.atlassian.net/browse/HHH-6054) (Steve)
+* [HHH-6159 : Create EntityManagerFactoryBuilder](https://hibernate.atlassian.net/browse/HHH-6159) (Steve)
+* [HHH-7164 - Finish out SessionFactoryBuilder api](https://hibernate.atlassian.net/browse/HHH-7164) (Steve)
+* [HHH-6159 - Create EntityManagerFactoryBuilder : integrate EntityManagerFactoryBuilder with metamodel codebase](https://hibernate.atlassian.net/browse/HHH-6159) (Steve)
+* [HHH-7472 : Introduce a "schema management" service](https://hibernate.atlassian.net/browse/HHH-7472) (Steve/Brett)
+* [HHH-7803 : Introduce settings to ease some JPA 2.1 restrictions](https://hibernate.atlassian.net/browse/HHH-7803) (Brett)
+* [HHH-8224 : Add implicit constraint names to NamingStrategy](https://hibernate.atlassian.net/browse/HHH-8224) (Brett)
 * merged org.hibernate.id (why does IncrementGenerator still use o.h.mapping.Table???)
 * ReflectHelper.classForName() is still used in DefaultIdentifierGeneratorFactory.getIdentifierGeneratorClass() and add it to UUIDGenerator.configure(). Is that OK?
 
