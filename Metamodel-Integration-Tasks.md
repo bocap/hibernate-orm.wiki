@@ -4,7 +4,9 @@ Tests that are known to fail on current metamodel branch are listed [here](https
 
 Integration JIRA issue: [HHH-8897](https://hibernate.atlassian.net/browse/HHH-8897)
 
-Repository: https://github.com/gbadner/hibernate-core (branch: HHH-8897-replace-metamodel)
+Repository: https://github.com/hibernate/hibernate-orm (branch: master)
+
+Commit before integration: 1a87adca088c7b55f05726d25c9d6847dd5bb4e4
 
 In order to minimize the impact of diverging functionality in master/metamodel branches, I took the following approach:
 * create a branch of master (HHH-8897-replace-metamodel);
@@ -225,13 +227,8 @@ org.hibernate.test.annotations.onetoone.OneToOneTest > classMethod FAILED
     org.hibernate.testing.junit4.CallbackException
         Caused by: org.hibernate.cfg.NotYetImplementedException
 
-org.hibernate.test.annotations.polymorphism.PolymorphismTest > testNonPkInheritedFk FAILED
-    org.hibernate.exception.SQLGrammarException at PolymorphismTest.java:82
-        Caused by: org.h2.jdbc.JdbcSQLException at PolymorphismTest.java:82
-
 org.hibernate.test.annotations.polymorphism.PolymorphismTest > testPolymorphism FAILED
-    org.hibernate.exception.SQLGrammarException at PolymorphismTest.java:51
-        Caused by: org.h2.jdbc.JdbcSQLException at PolymorphismTest.java:51
+    java.lang.AssertionError at PolymorphismTest.java:53
 
 org.hibernate.test.annotations.cascade.CascadeToEmbeddedManyToOneTest > classMethod FAILED
     org.hibernate.testing.junit4.CallbackException
