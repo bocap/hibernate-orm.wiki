@@ -134,6 +134,7 @@ EntityNotFoundException is not thrown when it should be:
 
 The number of primary key column sources provided for a secondary table is not equal to the number of columns in the primary key:
 - org.hibernate.test.annotations.JoinedSubclassTest
+- org.hibernate.test.annotations.join.JoinTest
 
 Embeddable type is not resolved when building EntityMetamodel:
 - org.hibernate.test.annotations.embedded.many2one.EmbeddableWithMany2OneTest
@@ -153,9 +154,6 @@ Attributes of org.hibernate.annotations.Entity annotation not processed:
 (persister not processed using @org.hibernate.annotations.Entity( persister = "org.hibernate.persister.entity.SingleTableEntityPersister" ) )
 - org.hibernate.test.annotations.polymorphism.PolymorphismTest.testPolymorphism
 (@org.hibernate.annotations.Entity(polymorphism = PolymorphismType.EXPLICIT) not processed)
-
-The number of primary key column sources provided for a secondary table is not equal to the number of columns in the primary key:
-- org.hibernate.test.annotations.join.JoinTest
 
 @MapKeyClass is not supported yet.
 - org.hibernate.test.annotations.target.TargetTest
