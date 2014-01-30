@@ -104,6 +104,137 @@ New metamodel does not support a registered default tuplizer (IIRC, that should 
 Default index type when @MapKeyColumn is used:
 - org.hibernate.test.collection.map.PersistentMapTest
 
+Calling org.hibernate.type.EntityType.determineAssociatedEntityClass() too soon (Gail):
+- org.hibernate.test.typedonetoone.TypedOneToOneTest
+- org.hibernate.test.onetoone.singletable.DiscrimSubclassOneToOneTest
+- org.hibernate.test.onetoone.joined.JoinedSubclassOneToOneTest
+- org.hibernate.test.typedmanytoone.TypedManyToOneTest
+- org.hibernate.test.entityname.EntityNameFromSubClassTest
+Caused by: org.hibernate.HibernateException: SessionFactory for type scoping not yet known
+	at org.hibernate.type.TypeFactory$TypeScopeImpl.resolveFactory(TypeFactory.java:79)
+	at org.hibernate.type.EntityType.determineAssociatedEntityClass(EntityType.java:278)
+
+NamingStrategy is not working:
+- org.hibernate.test.namingstrategy.NamingStrategyTest.testDatabaseColumnNames
+- org.hibernate.test.namingstrategy.NamingStrategyTest.testDatabaseTableNames 
+
+Stored procedures not working (not exported?):
+- org.hibernate.test.sql.storedproc.StoredProcedureTest.testGetResultListTuple
+- org.hibernate.test.sql.storedproc.StoredProcedureTest.testGetSingleResultTuple
+- org.hibernate.test.sql.storedproc.StoredProcedureTest.testInParametersByName 
+- org.hibernate.test.sql.storedproc.StoredProcedureTest.testInParametersByPosition
+
+Generated values are broken (not inserted and are non-nullable):
+- org.hibernate.test.generated.DefaultGeneratedValueTest.testGeneration
+- org.hibernate.test.generated.DefaultGeneratedValueTest > testUpdateTimestampGeneration
+
+EntityNotFoundException is not thrown when it should be:
+- org.hibernate.test.jpa.proxy.JPAProxyTest.testEjb3ProxyUsage
+- org.hibernate.test.jpa.proxy.JPAProxyTest.testGetSemantics
+
+The number of primary key column sources provided for a secondary table is not equal to the number of columns in the primary key:
+- org.hibernate.test.annotations.JoinedSubclassTest
+
+Embeddable type is not resolved when building EntityMetamodel:
+- org.hibernate.test.annotations.embedded.many2one.EmbeddableWithMany2OneTest
+
+Fail because of a Lob?
+- org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testPolymorphism
+
+Side affect due to BasicHibernateAnnotationsTest.testPolymorphism failure?
+- org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testSerialized org.hibernate.exception.ConstraintViolationException Caused by: org.h2.jdbc.JdbcSQLException
+Caused by: org.h2.jdbc.JdbcSQLException: Referential integrity constraint violation: "FK_HF69MJ4YDYXUR8BHA09E6YUK4: PUBLIC.FOREST_NEAR FOREIGN KEY(FOREST_ID) REFERENCES PUBLIC.FOREST(ID)"; SQL statement:
+delete from Forest [23003-145]
+
+Attributes of org.hibernate.annotations.Entity annotation not processed:
+- org.hibernate.test.annotations.entity.NewCustomEntityMappingAnnotationsTest.testSameMappingValues
+(dynamic insert is not detected using @org.hibernate.annotations.Entity(dynamicInsert = true))
+- org.hibernate.test.annotations.persister.PersisterTest
+(persister not processed using @org.hibernate.annotations.Entity( persister = "org.hibernate.persister.entity.SingleTableEntityPersister" ) )
+- org.hibernate.test.annotations.polymorphism.PolymorphismTest.testPolymorphism
+(@org.hibernate.annotations.Entity(polymorphism = PolymorphismType.EXPLICIT) not processed)
+
+The number of primary key column sources provided for a secondary table is not equal to the number of columns in the primary key:
+- org.hibernate.test.annotations.join.JoinTest
+
+@MapKeyClass is not supported yet.
+- org.hibernate.test.annotations.target.TargetTest
+
+SQL strings added more than once:
+- org.hibernate.test.annotations.manytoonewithformula.ManyToOneWithFormulaTest (product.UK_product_idnf)
+
+No support yet for referenced join columns unless they correspond with columns bound for an attribute binding.
+- org.hibernate.test.annotations.onetoone.OneToOneTest
+
+org.hibernate.test.annotations.derivedidentities.bidirectional.OneToOneWithDerivedIdentityTest > testCase FAILED org.hibernate.test.annotations.derivedidentities.bidirectional.OneToOneWithDerivedIdentityTest > testSelectWithDerivedId FAILEDjava.lang.NullPointerException at OneToOneWithDerivedIdentityTest.java:107
+
+org.hibernate.test.annotations.derivedidentities.bidirectional.OneToOneWithDerivedIdentityTest > testInsertFooAndBarWithDerivedId FAILED java.lang.StackOverflowError
+
+Schema name is wrong:
+- org.hibernate.test.annotations.id.sequences.HibernateSequenceTest.testHibernateSequenceSchema
+Expected :OTHER_SCHEMA.hibernate_sequence
+Actual   :hibernate_sequence
+
+org.hibernate.test.annotations.lob.SerializableToBlobTypeTest.testTypeDefinition (Gail):
+Expected :org.hibernate.test.annotations.lob.ExplicitSerializableType
+Actual   :org.hibernate.test.annotations.lob.ExplicitSerializable
+
+org.hibernate.test.annotations.manytomany.ManyToManyMaxFetchDepth0Test > classMethod FAILED org.hibernate.testing.junit4.CallbackException Caused by: org.hibernate.cfg.NotYetImplementedException
+
+org.hibernate.test.annotations.manytomany.ManyToManyTest > classMethod FAILED org.hibernate.testing.junit4.CallbackException Caused by: org.hibernate.cfg.NotYetImplementedException
+
+Property accessor comparison of "field" with locale does not match, so tries to resolve a custom accessor:
+- org.hibernate.test.locale.LocaleTest.testMetadataWithLocale
+
+org.hibernate.test.any.AnyTypeTest.testJoinFetchOfAnAnyTypeAttribute FAILED java.lang.Exception Caused by: org.hibernate.QueryException at AnyTypeTest.java:81 Caused by: org.hibernate.QueryException at AnyTypeTest.java:81
+Caused by: org.hibernate.QueryException: could not resolve property: data of: org.hibernate.test.any.Person [select p from org.hibernate.test.any.Person p join fetch p.data]
+
+org.hibernate.test.events.CallbackTest > testCallbacks FAILED java.lang.AssertionError at CallbackTest.java:104
+java.lang.AssertionError: observer not notified of creation 
+
+No 2nd-level cache for collection (i.e., CollectionPersister.hasCache() is false, but it should be true):
+- org.hibernate.test.filter.DynamicFilterTest.testSecondLevelCachedCollectionsFiltering
+
+org.hibernate.test.constraint.ConstraintTest > classMethod FAILED org.hibernate.testing.junit4.CallbackException Caused by: java.lang.IllegalArgumentException
+String collection element type is not resolved
+
+Not-null property references a null or transient value: 
+org.hibernate.test.cascade.circle.CascadeMergeToChildBeforeParentTest.testMergeData3Nodes 
+org.hibernate.test.cascade.circle.CascadeMergeToChildBeforeParentTest.testMergeTransientChildBeforeTransientParent 
+(org.hibernate.test.cascade.circle.Transport._org.hibernate.test.cascade.circle.Vehicle.transportsBackRef)
+
+Table "HIBERNATE_UNIQUE_KEY" not found (Brett):
+- org.hibernate.test.legacy.IJ2Test.testUnionSubclass 
+- org.hibernate.test.legacy.SQLFunctionsTest.testBlobClob
+- org.hibernate.test.subselect.SubselectTest.testCustomColumnReadAndWrite
+- org.hibernate.test.subselect.SubselectTest.testEntitySubselect
+- org.hibernate.test.subclassfilter.UnionSubclassFilterTest.testFiltersWithUnionSubclass
+- org.hibernate.test.propertyref.inheritence.union.UnionSubclassPropertyRefTest.testOneToOnePropertyRef
+- org.hibernate.test.propertyref.inheritence.discrim.SubclassPropertyRefTest.testOneToOnePropertyRef
+- org.hibernate.test.propertyref.basic.PropertyRefTest.testJoinFetchPropertyRef
+- org.hibernate.test.propertyref.basic.PropertyRefTest.testNonLazyBagKeyPropertyRef
+- org.hibernate.test.propertyref.basic.PropertyRefTest.testOneToOnePropertyRef
+
+org.hibernate.test.querycache.QueryCacheTest > testQueryCacheInvalidation FAILED java.lang.AssertionError at QueryCacheTest.java:219
+
+org.hibernate.test.propertyref.basic.BasicPropertiesTest > testProperties FAILED java.lang.AssertionError at BasicPropertiesTest.java:67
+java.lang.AssertionError: 
+Expected :null
+Actual   :foo1
+
+Something is initialized when it shouldn't be (Gail):
+- org.hibernate.test.propertyref.component.partial.PartialComponentPropertyRefTest.testComponentPropertyRef 
+- org.hibernate.test.propertyref.component.complete.CompleteComponentPropertyRefTest.testComponentPropertyRef
+
+org.hibernate.test.ops.SaveOrUpdateTest > testSaveOrUpdateGotWithMutableProp FAILED java.lang.AssertionError at SaveOrUpdateTest.java:537
+	there is a comment that if there is no 2nd-level cache, it will fail; is that why?
+
+SecondLevelCacheStatistics is null:
+- org.hibernate.test.cache.ehcache.EhCacheRegionTest
+
+Entity mappings in hibernate.cfg.xml not found:
+- org.hibernate.test.cache.HibernateCacheTest
+
 Tests that extend BaseUnitTestCase (and not BaseCoreFunctionalTestCase) that explicitly build Configuration (requires merging changes to testing code from metamodel branch). For now, they throw NotYetImplementedException:
 - org.hibernate.test.annotations.access.xml.XmlAccessTest
 - org.hibernate.test.annotations.id.JoinColumnOverrideTest
@@ -127,231 +258,4 @@ Don't know why the following are passing after integration into master (they are
 - org.hibernate.test.instrument.runtime.JavassistInstrumentationTest.testLazyManyToOne
 - org.hibernate.test.instrument.runtime.JavassistInstrumentationTest.testManyToOneProxy
 - org.hibernate.test.instrument.runtime.JavassistInstrumentationTest.testSharedPKOneToOne
-
-Still need to figure out why the following are failing:
-
-org.hibernate.test.ops.SaveOrUpdateTest > testSaveOrUpdateGotWithMutableProp FAILED
-    java.lang.AssertionError at SaveOrUpdateTest.java:537
-
-org.hibernate.test.typedonetoone.TypedOneToOneTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.HibernateException
-
-org.hibernate.test.loadplans.process.EncapsulatedCompositeIdResultSetProcessorTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.AnnotationException
-
-org.hibernate.test.namingstrategy.NamingStrategyTest > testDatabaseColumnNames FAILED
-    org.junit.ComparisonFailure at NamingStrategyTest.java:83
-
-org.hibernate.test.namingstrategy.NamingStrategyTest > testDatabaseTableNames FAILED
-    org.junit.ComparisonFailure at NamingStrategyTest.java:107
-
-org.hibernate.test.service.ServiceBootstrappingTest > testBasicBuild FAILED
-    java.lang.AssertionError at ServiceBootstrappingTest.java:58
-
-org.hibernate.test.sql.storedproc.StoredProcedureTest > testGetResultListTuple FAILED
-    org.hibernate.exception.GenericJDBCException at StoredProcedureTest.java:209
-        Caused by: org.h2.jdbc.JdbcSQLException at StoredProcedureTest.java:209
-
-org.hibernate.test.sql.storedproc.StoredProcedureTest > testGetSingleResultTuple FAILED
-    org.hibernate.exception.GenericJDBCException at StoredProcedureTest.java:190
-        Caused by: org.h2.jdbc.JdbcSQLException at StoredProcedureTest.java:190
-
-org.hibernate.test.sql.storedproc.StoredProcedureTest > testInParametersByName FAILED
-    org.hibernate.exception.GenericJDBCException at StoredProcedureTest.java:247
-        Caused by: org.h2.jdbc.JdbcSQLException at StoredProcedureTest.java:247
-
-org.hibernate.test.sql.storedproc.StoredProcedureTest > testInParametersByPosition FAILED
-    org.hibernate.exception.GenericJDBCException at StoredProcedureTest.java:272
-        Caused by: org.h2.jdbc.JdbcSQLException at StoredProcedureTest.java:272
-
-org.hibernate.test.onetoone.singletable.DiscrimSubclassOneToOneTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.HibernateException
-
-org.hibernate.test.onetoone.joined.JoinedSubclassOneToOneTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.HibernateException
-
-org.hibernate.test.generated.DefaultGeneratedValueTest > testGeneration FAILED
-    org.hibernate.exception.ConstraintViolationException at DefaultGeneratedValueTest.java:84
-        Caused by: org.h2.jdbc.JdbcSQLException at DefaultGeneratedValueTest.java:84
-
-org.hibernate.test.generated.DefaultGeneratedValueTest > testUpdateTimestampGeneration FAILED
-    org.hibernate.exception.ConstraintViolationException at DefaultGeneratedValueTest.java:119
-        Caused by: org.h2.jdbc.JdbcSQLException at DefaultGeneratedValueTest.java:119
-
-org.hibernate.test.jpa.proxy.JPAProxyTest > testEjb3ProxyUsage FAILED
-    java.lang.AssertionError at JPAProxyTest.java:63
-
-org.hibernate.test.jpa.proxy.JPAProxyTest > testGetSemantics FAILED
-    java.lang.AssertionError at JPAProxyTest.java:116
-
-org.hibernate.test.annotations.JoinedSubclassTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.metamodel.spi.source.MappingException
-
-org.hibernate.test.annotations.embedded.many2one.EmbeddableWithMany2OneTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.MappingException
-            Caused by: java.lang.NullPointerException
-
-org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest > testPolymorphism FAILED
-    java.lang.AssertionError at BasicHibernateAnnotationsTest.java:164
-
-org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest > testSerialized FAILED
-    org.hibernate.exception.ConstraintViolationException
-        Caused by: org.h2.jdbc.JdbcSQLException
-
-org.hibernate.test.annotations.entity.NewCustomEntityMappingAnnotationsTest > testSameMappingValues FAILED
-    java.lang.AssertionError at NewCustomEntityMappingAnnotationsTest.java:54
-
-org.hibernate.test.annotations.join.JoinTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.metamodel.spi.source.MappingException
-
-org.hibernate.test.annotations.target.TargetTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.cfg.NotYetImplementedException
-
-org.hibernate.test.annotations.persister.PersisterTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.MappingException
-            Caused by: java.lang.NoSuchMethodException
-
-org.hibernate.test.annotations.manytoonewithformula.ManyToOneWithFormulaTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.tool.schema.spi.SchemaManagementException
-
-org.hibernate.test.annotations.onetoone.OneToOneTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.cfg.NotYetImplementedException
-
-org.hibernate.test.annotations.polymorphism.PolymorphismTest > testPolymorphism FAILED
-    java.lang.AssertionError at PolymorphismTest.java:53
-
-org.hibernate.test.annotations.cascade.CascadeToEmbeddedManyToOneTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.metamodel.spi.source.MappingException
-
-org.hibernate.test.annotations.derivedidentities.bidirectional.OneToOneWithDerivedIdentityTest > testCase FAILED
-    java.lang.NullPointerException at OneToOneWithDerivedIdentityTest.java:107
-
-org.hibernate.test.annotations.derivedidentities.bidirectional.OneToOneWithDerivedIdentityTest > testInsertFooAndBarWithDerivedId FAILED
-    java.lang.StackOverflowError
-
-org.hibernate.test.annotations.derivedidentities.bidirectional.OneToOneWithDerivedIdentityTest > testSelectWithDerivedId FAILED
-    java.lang.NullPointerException at OneToOneWithDerivedIdentityTest.java:79
-
-org.hibernate.test.annotations.id.sequences.HibernateSequenceTest > testHibernateSequenceSchema FAILED
-    org.junit.ComparisonFailure at HibernateSequenceTest.java:52
-
-org.hibernate.test.annotations.lob.SerializableToBlobTypeTest > testTypeDefinition FAILED
-    org.junit.ComparisonFailure at SerializableToBlobTypeTest.java:38
-
-org.hibernate.test.annotations.collectionelement.embeddables.withcustomenumdef.TestBasicOps > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: java.lang.IllegalArgumentException
-
-org.hibernate.test.annotations.collectionelement.ordered.ElementCollectionSortingTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: java.lang.IllegalArgumentException
-
-org.hibernate.test.annotations.manytomany.ManyToManyMaxFetchDepth0Test > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.cfg.NotYetImplementedException
-
-org.hibernate.test.annotations.manytomany.ManyToManyTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.cfg.NotYetImplementedException
-
-org.hibernate.test.locale.LocaleTest > testMetadataWithLocale FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.MappingException
-            Caused by: java.lang.ClassNotFoundException
-
-org.hibernate.test.any.AnyTypeTest > testJoinFetchOfAnAnyTypeAttribute FAILED
-    java.lang.Exception
-        Caused by: org.hibernate.QueryException at AnyTypeTest.java:81
-            Caused by: org.hibernate.QueryException at AnyTypeTest.java:81
-
-org.hibernate.test.events.CallbackTest > testCallbacks FAILED
-    java.lang.AssertionError at CallbackTest.java:104
-
-org.hibernate.test.filter.DynamicFilterTest > testSecondLevelCachedCollectionsFiltering FAILED
-    java.lang.AssertionError at DynamicFilterTest.java:118
-
-org.hibernate.test.constraint.ConstraintTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: java.lang.IllegalArgumentException
-
-org.hibernate.test.cascade.circle.CascadeMergeToChildBeforeParentTest > testMergeData3Nodes FAILED
-    org.hibernate.PropertyValueException at CascadeMergeToChildBeforeParentTest.java:279
-
-org.hibernate.test.cascade.circle.CascadeMergeToChildBeforeParentTest > testMergeTransientChildBeforeTransientParent FAILED
-    org.hibernate.PropertyValueException at CascadeMergeToChildBeforeParentTest.java:192
-
-org.hibernate.test.legacy.IJ2Test > testUnionSubclass FAILED
-    org.hibernate.exception.SQLGrammarException at IJ2Test.java:55
-        Caused by: org.h2.jdbc.JdbcSQLException at IJ2Test.java:55
-
-org.hibernate.test.legacy.SQLFunctionsTest > testBlobClob FAILED
-    org.hibernate.exception.SQLGrammarException at SQLFunctionsTest.java:561
-        Caused by: org.h2.jdbc.JdbcSQLException at SQLFunctionsTest.java:561
-
-org.hibernate.test.querycache.QueryCacheTest > testQueryCacheInvalidation FAILED
-    java.lang.AssertionError at QueryCacheTest.java:219
-
-org.hibernate.test.collection.set.PersistentSetNonLazyTest > testLoadChildCheckParentContainsChildCache FAILED
-    org.hibernate.testing.junit4.FailureExpectedHandler$FailureExpectedTestPassedException
-
-org.hibernate.test.subselect.SubselectTest > testCustomColumnReadAndWrite FAILED
-    org.hibernate.exception.SQLGrammarException at SubselectTest.java:106
-        Caused by: org.h2.jdbc.JdbcSQLException at SubselectTest.java:106
-
-org.hibernate.test.subselect.SubselectTest > testEntitySubselect FAILED
-    org.hibernate.exception.SQLGrammarException at SubselectTest.java:60
-        Caused by: org.h2.jdbc.JdbcSQLException at SubselectTest.java:60
-
-org.hibernate.test.subclassfilter.UnionSubclassFilterTest > testFiltersWithUnionSubclass FAILED
-    org.hibernate.exception.SQLGrammarException at UnionSubclassFilterTest.java:141
-        Caused by: org.h2.jdbc.JdbcSQLException at UnionSubclassFilterTest.java:141
-
-org.hibernate.test.propertyref.inheritence.union.UnionSubclassPropertyRefTest > testOneToOnePropertyRef FAILED
-    org.hibernate.exception.SQLGrammarException at UnionSubclassPropertyRefTest.java:58
-        Caused by: org.h2.jdbc.JdbcSQLException at UnionSubclassPropertyRefTest.java:58
-
-org.hibernate.test.propertyref.inheritence.discrim.SubclassPropertyRefTest > testOneToOnePropertyRef FAILED
-    org.hibernate.exception.SQLGrammarException at SubclassPropertyRefTest.java:58
-        Caused by: org.h2.jdbc.JdbcSQLException at SubclassPropertyRefTest.java:58
-
-org.hibernate.test.propertyref.basic.PropertyRefTest > testJoinFetchPropertyRef FAILED
-    org.hibernate.exception.SQLGrammarException at PropertyRefTest.java:243
-        Caused by: org.h2.jdbc.JdbcSQLException at PropertyRefTest.java:243
-
-org.hibernate.test.propertyref.basic.PropertyRefTest > testNonLazyBagKeyPropertyRef FAILED
-    org.hibernate.exception.SQLGrammarException at PropertyRefTest.java:82
-        Caused by: org.h2.jdbc.JdbcSQLException at PropertyRefTest.java:82
-
-org.hibernate.test.propertyref.basic.PropertyRefTest > testOneToOnePropertyRef FAILED
-    org.hibernate.exception.SQLGrammarException at PropertyRefTest.java:160
-        Caused by: org.h2.jdbc.JdbcSQLException at PropertyRefTest.java:160
-
-org.hibernate.test.propertyref.basic.BasicPropertiesTest > testProperties FAILED
-    java.lang.AssertionError at BasicPropertiesTest.java:67
-
-org.hibernate.test.propertyref.component.partial.PartialComponentPropertyRefTest > testComponentPropertyRef FAILED
-    java.lang.AssertionError at PartialComponentPropertyRefTest.java:76
-
-org.hibernate.test.propertyref.component.complete.CompleteComponentPropertyRefTest > testComponentPropertyRef FAILED
-    java.lang.AssertionError at CompleteComponentPropertyRefTest.java:77
-
-org.hibernate.test.typedmanytoone.TypedManyToOneTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.HibernateException
-
-org.hibernate.test.entityname.EntityNameFromSubClassTest > classMethod FAILED
-    org.hibernate.testing.junit4.CallbackException
-        Caused by: org.hibernate.HibernateException
 
