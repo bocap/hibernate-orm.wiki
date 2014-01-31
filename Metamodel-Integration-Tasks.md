@@ -265,3 +265,4 @@ Notes (Steve)
 * org.hibernate.test.multitenancy.schema.SchemaBasedMultiTenancyTest (and subclasses) are completely commented out atm.
 * org.hibernate.test.stats.StatsTest#testCollectionFetchVsLoad
 * org.hibernate.test.annotations.access.jpa.AccessMappingTest#testAccessOnClassAndId illustrates what i think is a problem in the binding code.  The code in question is org.hibernate.metamodel.internal.source.annotations.entity.ConfiguredClass#checkExplicitJpaAttributeAccessAnnotationPlacedCorrectly; it errors if @Access(AccessType.PROPERTY) is places on a getter on a class which also states @Access(AccessType.PROPERTY) (and vice versa).  Seems to me this should just warn the user.
+* I saw a few failures because metamodel does not seem to be able to find @Embeddables for @Embedded
