@@ -257,3 +257,8 @@ Don't know why the following are passing after integration into master (they are
 - org.hibernate.test.instrument.runtime.JavassistInstrumentationTest.testManyToOneProxy
 - org.hibernate.test.instrument.runtime.JavassistInstrumentationTest.testSharedPKOneToOne
 
+
+***
+
+Notes (Steve) 
+* parts of PluralAttributeBinding (elements, key, etc) need to expose org.hibernate.metamodel.spi.source.MetaAttributeContext; see org.hibernate.test.legacy.NonReflectiveBinderTest.  Maybe good idea to introduce a contract for things that are or have a MetaAttributeContext
