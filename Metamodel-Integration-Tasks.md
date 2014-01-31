@@ -257,7 +257,10 @@ Don't know why the following are passing after integration into master (they are
 - org.hibernate.test.instrument.runtime.JavassistInstrumentationTest.testManyToOneProxy
 - org.hibernate.test.instrument.runtime.JavassistInstrumentationTest.testSharedPKOneToOne
 
-
+Envers integration tests are failing:
+org.hibernate.envers.test.integration.merge.AddDelTest
+org/hibernate.envers.test.integration.tools.SchemaExportTest
+org/hibernate.envers.test.integration.proxy.QueryingWithProxyObjectTest
 ***
 
 Notes (Steve) 
