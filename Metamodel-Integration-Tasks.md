@@ -221,7 +221,8 @@ SecondLevelCacheStatistics is null:
 Entity mappings in hibernate.cfg.xml not found:
 - org.hibernate.test.cache.HibernateCacheTest
 
-Tests that extend BaseUnitTestCase (and not BaseCoreFunctionalTestCase) that explicitly build Configuration (requires merging changes to testing code from metamodel branch). For now, they throw NotYetImplementedException:
+~~Tests that extend BaseUnitTestCase (and not BaseCoreFunctionalTestCase) that explicitly build Configuration (requires merging changes to testing code from metamodel branch). For now, they throw NotYetImplementedException:~~
+Configuration now wraps metamodel, so these need re-investigated.
 - org.hibernate.test.annotations.access.xml.XmlAccessTest
 - org.hibernate.test.annotations.id.JoinColumnOverrideTest
 - org.hibernate.test.annotations.id.sequences.JoinColumnOverrideTest
@@ -230,7 +231,6 @@ Tests that extend BaseUnitTestCase (and not BaseCoreFunctionalTestCase) that exp
 - org.hibernate.test.nationalized.SimpleNationalizedTest
 - org.hibernate.test.naturalid.inheritance.spread.SpreadNaturalIdTest
 - org.hibernate.test.type.AttributeConverterTest
-- org.hibernate.serialization.SessionFactorySerializationTest
 
 Tests that don't support new metamodel yet (only use configuration()):
 - org.hibernate.test.constraint.ConstraintTest
