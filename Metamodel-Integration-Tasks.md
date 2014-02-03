@@ -104,16 +104,6 @@ New metamodel does not support a registered default tuplizer (IIRC, that should 
 Default index type when @MapKeyColumn is used:
 - org.hibernate.test.collection.map.PersistentMapTest
 
-Calling org.hibernate.type.EntityType.determineAssociatedEntityClass() too soon (Gail):
-- org.hibernate.test.typedonetoone.TypedOneToOneTest
-- org.hibernate.test.onetoone.singletable.DiscrimSubclassOneToOneTest
-- org.hibernate.test.onetoone.joined.JoinedSubclassOneToOneTest
-- org.hibernate.test.typedmanytoone.TypedManyToOneTest
-- org.hibernate.test.entityname.EntityNameFromSubClassTest
-Caused by: org.hibernate.HibernateException: SessionFactory for type scoping not yet known
-	at org.hibernate.type.TypeFactory$TypeScopeImpl.resolveFactory(TypeFactory.java:79)
-	at org.hibernate.type.EntityType.determineAssociatedEntityClass(EntityType.java:278)
-
 NamingStrategy is not working:
 - org.hibernate.test.namingstrategy.NamingStrategyTest.testDatabaseColumnNames
 - org.hibernate.test.namingstrategy.NamingStrategyTest.testDatabaseTableNames 
