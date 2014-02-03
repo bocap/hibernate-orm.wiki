@@ -189,7 +189,7 @@ org.hibernate.test.cascade.circle.CascadeMergeToChildBeforeParentTest.testMergeD
 org.hibernate.test.cascade.circle.CascadeMergeToChildBeforeParentTest.testMergeTransientChildBeforeTransientParent 
 (org.hibernate.test.cascade.circle.Transport._org.hibernate.test.cascade.circle.Vehicle.transportsBackRef)
 
-Table "HIBERNATE_UNIQUE_KEY" not found (Brett):
+Table "HIBERNATE_UNIQUE_KEY" not found:
 - org.hibernate.test.legacy.IJ2Test.testUnionSubclass 
 - org.hibernate.test.legacy.SQLFunctionsTest.testBlobClob
 - org.hibernate.test.subselect.SubselectTest.testCustomColumnReadAndWrite
