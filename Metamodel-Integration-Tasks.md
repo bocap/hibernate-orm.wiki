@@ -68,7 +68,7 @@ BeanValidation is not working (Hardy?):
 - org.hibernate.test.annotations.beanvalidation.HibernateTraversableResolverTest
 - org.hibernate.test.c3p0.StatementCacheTest
 
-key-many-to-one on-delete="..." not supported (need to rebuild xsd) (introduced by HHH-7807) (Steve or Brett?):
+key-many-to-one on-delete="..." not supported (need to rebuild xsd) (introduced by HHH-7807) (Gail):
 - org.hibernate.test.hql.BulkManipulationTest
 - org.hibernate.test.idprops.IdentifierPropertyReferencesTest
 - org.hibernate.test.immutable.ImmutableTest
