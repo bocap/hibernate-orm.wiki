@@ -68,18 +68,10 @@ BeanValidation is not working (Hardy?):
 - org.hibernate.test.annotations.beanvalidation.HibernateTraversableResolverTest
 - org.hibernate.test.c3p0.StatementCacheTest
 
-key-many-to-one on-delete="..." not supported (need to rebuild xsd) (introduced by HHH-7807) (Gail):
-- org.hibernate.test.hql.BulkManipulationTest
-- org.hibernate.test.idprops.IdentifierPropertyReferencesTest
-- org.hibernate.test.immutable.ImmutableTest
-- org.hibernate.test.keymanytoone.bidir.component.EagerKeyManyToOneTest
-- org.hibernate.test.keymanytoone.bidir.component.LazyKeyManyToOneTest
-- org.hibernate.test.keymanytoone.bidir.embedded.KeyManyToOneTest
-- org.hibernate.test.keymanytoone.bidir.ondelete.KeyManyToOneCascadeDeleteTest
-- org.hibernate.test.keymanytoone.unidir.ondelete.KeyManyToOneCascadeDeleteTest
-- org.hibernate.test.loadplans.process.NonEncapsulatedCompositeIdResultSetProcessorTest
-- org.hibernate.test.loadplans.walking.KeyManyToOneWalkingTest
-- org.hibernate.test.onetoone.formula.OneToOneFormulaTest
+Map key column is non-nullable; inserting null:
+- org.hibernate.test.hql.BulkManipulationTest.testManyToManyBulkDeleteMultiTable
+Caused by: org.h2.jdbc.JdbcSQLException: NULL not allowed for column "RELATIONSHIP"; SQL statement:
+insert into Human_Human (human1, human2) values (?, ?) [90006-145]
 
 Discriminators for joined subclasses has wrong type sometimes (related to addition of AvailableSettings.IMPLICIT_DISCRIMINATOR_COLUMNS_FOR_JOINED_SUBCLASS???)  (Strong or Gail):
 - org.hibernate.test.joinedsubclass.JoinedSubclassWithImplicitDiscriminatorTest.metadataAssertions()
@@ -211,6 +203,11 @@ Actual   :foo1
 Something is initialized when it shouldn't be (Gail):
 - org.hibernate.test.propertyref.component.partial.PartialComponentPropertyRefTest.testComponentPropertyRef 
 - org.hibernate.test.propertyref.component.complete.CompleteComponentPropertyRefTest.testComponentPropertyRef
+- org.hibernate.test.onetoone.formula.OneToOneFormulaTest.testOneToOneEmbeddedCompositeKey
+
+An entity should be a HibernateProxy, but it is not:
+- org.hibernate.test.immutable.ImmutableTest.testChangeImmutableEntityProxyToModifiable
+- org.hibernate.test.immutable.ImmutableTest.testChangeImmutableEntityToModifiable
 
 org.hibernate.test.ops.SaveOrUpdateTest > testSaveOrUpdateGotWithMutableProp FAILED java.lang.AssertionError at SaveOrUpdateTest.java:537
 	there is a comment that if there is no 2nd-level cache, it will fail; is that why?
