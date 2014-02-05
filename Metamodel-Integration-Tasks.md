@@ -200,6 +200,9 @@ java.lang.AssertionError:
 Expected :null
 Actual   :foo1
 
+SessionFactoryRegistry.INSTANCE still has a registration after removing the session factory and closing it (happens when running tests at the command line; does not happen when running test in Intellij):
+- org.hibernate.serialization.SessionFactorySerializationTest
+
 Something is initialized when it shouldn't be (Gail):
 - org.hibernate.test.propertyref.component.partial.PartialComponentPropertyRefTest.testComponentPropertyRef 
 - org.hibernate.test.propertyref.component.complete.CompleteComponentPropertyRefTest.testComponentPropertyRef
