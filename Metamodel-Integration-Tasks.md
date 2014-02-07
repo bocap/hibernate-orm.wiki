@@ -78,9 +78,6 @@ Discriminators for joined subclasses has wrong type sometimes (related to additi
 - org.hibernate.test.joinedsubclass.JoinedSubclassWithExplicitDiscriminatorTest.metadataAssertions()
 - org.hibernate.test.collection.lazynocascade.LazyAssociationNoCascadeTest
 
-EntityMode.MAP not working:
-- org.hibernate.test.legacy.MapTest
-
 Fewer entity loads than expected in concurrent transactions:
 - org.hibernate.test.tm.CMTTest.testConcurrent()
 java.lang.AssertionError: 
