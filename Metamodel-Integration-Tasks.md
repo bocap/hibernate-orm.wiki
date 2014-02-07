@@ -79,11 +79,15 @@ Discriminators for joined subclasses has wrong type sometimes (related to additi
 - org.hibernate.test.collection.lazynocascade.LazyAssociationNoCascadeTest
 
 EntityMode.MAP not working:
-- org.hibernate.test.entitymode.map.basic.DynamicClassTest
-- org.hibernate.test.entitymode.map.subclass.SubclassDynamicMapTest
 - org.hibernate.test.legacy.MapTest
-- org.hibernate.test.onetoone.nopojo.DynamicMapOneToOneTest
-- org.hibernate.test.tm.CMTTest
+
+Fewer entity loads than expected in concurrent transactions:
+- org.hibernate.test.tm.CMTTest.testConcurrent()
+java.lang.AssertionError: 
+Expected :7
+Actual   :3
+
+
 
 org.hibernate.test.cid.CompositeIdWithGeneratorTest fails in master because new metamodel cannot handle an IdentityGenerator w/ more than one column. (was changed to IdentifierGenerator on metamodel branch).
 org.hibernate.test.propertyref.basic.BasicPropertiesTest fails on master; not in metamodel branch.
@@ -192,6 +196,8 @@ Table "HIBERNATE_UNIQUE_KEY" not found:
 - org.hibernate.test.propertyref.basic.PropertyRefTest.testJoinFetchPropertyRef
 - org.hibernate.test.propertyref.basic.PropertyRefTest.testNonLazyBagKeyPropertyRef
 - org.hibernate.test.propertyref.basic.PropertyRefTest.testOneToOnePropertyRef
+- org.hibernate.test.legacy.MapTest.testMap()
+- org.hibernate.test.legacy.MapTest.testMapOneToOne()
 
 org.hibernate.test.querycache.QueryCacheTest > testQueryCacheInvalidation FAILED java.lang.AssertionError at QueryCacheTest.java:219
 
