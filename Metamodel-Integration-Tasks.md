@@ -207,8 +207,6 @@ SessionFactoryRegistry.INSTANCE still has a registration after removing the sess
 - org.hibernate.serialization.SessionFactorySerializationTest
 
 Something is initialized when it shouldn't be (Gail):
-- org.hibernate.test.propertyref.component.partial.PartialComponentPropertyRefTest.testComponentPropertyRef 
-- org.hibernate.test.propertyref.component.complete.CompleteComponentPropertyRefTest.testComponentPropertyRef
 - org.hibernate.test.onetoone.formula.OneToOneFormulaTest.testOneToOneEmbeddedCompositeKey
 
 An entity should be a HibernateProxy, but it is not:
