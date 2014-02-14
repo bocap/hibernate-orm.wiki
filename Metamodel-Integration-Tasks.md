@@ -172,9 +172,6 @@ java.lang.AssertionError: observer not notified of creation
 No 2nd-level cache for collection (i.e., CollectionPersister.hasCache() is false, but it should be true):
 - org.hibernate.test.filter.DynamicFilterTest.testSecondLevelCachedCollectionsFiltering
 
-org.hibernate.test.constraint.ConstraintTest > classMethod FAILED org.hibernate.testing.junit4.CallbackException Caused by: java.lang.IllegalArgumentException
-String collection element type is not resolved
-
 Not-null property references a null or transient value: 
 org.hibernate.test.cascade.circle.CascadeMergeToChildBeforeParentTest.testMergeData3Nodes 
 org.hibernate.test.cascade.circle.CascadeMergeToChildBeforeParentTest.testMergeTransientChildBeforeTransientParent 
