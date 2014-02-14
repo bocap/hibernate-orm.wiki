@@ -90,9 +90,6 @@ org.hibernate.test.propertyref.basic.BasicPropertiesTest fails on master; not in
 New metamodel does not support a registered default tuplizer (IIRC, that should be added as a service):
 -  org.hibernate.test.dynamicentity.tuplizer2.ImprovedTuplizerDynamicEntityTest
 
-Default index type when @MapKeyColumn is used:
-- org.hibernate.test.collection.map.PersistentMapTest
-
 NamingStrategy is not working:
 - org.hibernate.test.namingstrategy.NamingStrategyTest.testDatabaseColumnNames
 - org.hibernate.test.namingstrategy.NamingStrategyTest.testDatabaseTableNames 
