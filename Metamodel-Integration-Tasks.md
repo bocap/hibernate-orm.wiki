@@ -231,7 +231,6 @@ Configuration now wraps metamodel, so these need re-investigated.
 - org.hibernate.test.type.AttributeConverterTest
 
 Tests that don't support new metamodel yet (only use configuration()):
-- org.hibernate.test.constraint.ConstraintTest
 - other tests in envers and infinispan 
 
 Don't know why the following are passing with new metamodel (they are marked @FailureExpected in both metamodel and master branches):
