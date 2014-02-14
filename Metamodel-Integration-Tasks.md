@@ -30,8 +30,6 @@ I did merge some functionality from metamodel branch that was required by org.hi
 * [HHH-6446 : Integrate new metamodel into SchemaValidator](https://hibernate.atlassian.net/browse/HHH-6446) (Brett)
 * [HHH-7556 : Clean up packages] (https://hibernate.atlassian.net/browse/HHH-7556) (Steve)
 * [HHH-7491 : fix test failures caused by natural id cache access strategy is not exposed to the persister](https://hibernate.atlassian.net/browse/HHH-7491) (Strong/Gail)
-* [HHH-8737 : Improve the creation of constraints and indices](https://hibernate.atlassian.net/browse/HHH-8737) (Brett)
-* [HHH-6287 : Bind @UniqueConstraint](https://hibernate.atlassian.net/browse/HHH-6287) (Brett)
 * [HHH-7523 : Support for composite IDs](https://hibernate.atlassian.net/browse/HHH-7523) (Gail)
 
 * merged org.hibernate.id (why does IncrementGenerator still use o.h.mapping.Table???)
