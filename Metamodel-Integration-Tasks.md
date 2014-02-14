@@ -115,21 +115,10 @@ The number of primary key column sources provided for a secondary table is not e
 Embeddable type is not resolved when building EntityMetamodel:
 - org.hibernate.test.annotations.embedded.many2one.EmbeddableWithMany2OneTest
 
-Fail because of a Lob?
-- org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testPolymorphism
-
 Side affect due to BasicHibernateAnnotationsTest.testPolymorphism failure?
 - org.hibernate.test.annotations.entity.BasicHibernateAnnotationsTest.testSerialized org.hibernate.exception.ConstraintViolationException Caused by: org.h2.jdbc.JdbcSQLException
 Caused by: org.h2.jdbc.JdbcSQLException: Referential integrity constraint violation: "FK_HF69MJ4YDYXUR8BHA09E6YUK4: PUBLIC.FOREST_NEAR FOREIGN KEY(FOREST_ID) REFERENCES PUBLIC.FOREST(ID)"; SQL statement:
 delete from Forest [23003-145]
-
-Attributes of org.hibernate.annotations.Entity annotation not processed:
-- org.hibernate.test.annotations.entity.NewCustomEntityMappingAnnotationsTest.testSameMappingValues
-(dynamic insert is not detected using @org.hibernate.annotations.Entity(dynamicInsert = true))
-- org.hibernate.test.annotations.persister.PersisterTest
-(persister not processed using @org.hibernate.annotations.Entity( persister = "org.hibernate.persister.entity.SingleTableEntityPersister" ) )
-- org.hibernate.test.annotations.polymorphism.PolymorphismTest.testPolymorphism
-(@org.hibernate.annotations.Entity(polymorphism = PolymorphismType.EXPLICIT) not processed)
 
 @MapKeyClass is not supported yet.
 - org.hibernate.test.annotations.target.TargetTest
