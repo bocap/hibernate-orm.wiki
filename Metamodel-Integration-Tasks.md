@@ -208,7 +208,6 @@ Configuration now wraps metamodel, so these need re-investigated.
 - org.hibernate.test.annotations.access.xml.XmlAccessTest
 - org.hibernate.test.annotations.id.JoinColumnOverrideTest
 - org.hibernate.test.annotations.id.sequences.JoinColumnOverrideTest
-- org.hibernate.test.annotations.uniqueconstraint.UniqueConstraintValidationTest
 - org.hibernate.test.nationalized.SimpleNationalizedTest
 - org.hibernate.test.naturalid.inheritance.spread.SpreadNaturalIdTest
 - org.hibernate.test.type.AttributeConverterTest
