@@ -25,7 +25,6 @@ I did merge some functionality from metamodel branch that was required by org.hi
 * [HHH-7803 : Introduce settings to ease some JPA 2.1 restrictions](https://hibernate.atlassian.net/browse/HHH-7803) (Brett)
 * [HHH-8224 : Add implicit constraint names to NamingStrategy](https://hibernate.atlassian.net/browse/HHH-8224) (Brett)
 * [HHH-7709 : change org.hibernate.type.ForeignKeyDirection to enum](https://hibernate.atlassian.net/browse/HHH-7709) (Strong/Gail)
-* [HHH-7904 : uniform how to use NamingStrategy](https://hibernate.atlassian.net/browse/HHH-7904) (Strong/Gail)
 * [HHH-7736 : join subclass support](https://hibernate.atlassian.net/browse/HHH-7736) (Strong/Gail)
 * [HHH-6446 : Integrate new metamodel into SchemaValidator](https://hibernate.atlassian.net/browse/HHH-6446) (Brett)
 * [HHH-7556 : Clean up packages] (https://hibernate.atlassian.net/browse/HHH-7556) (Steve)
