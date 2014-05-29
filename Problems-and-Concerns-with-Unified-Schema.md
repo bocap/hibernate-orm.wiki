@@ -30,16 +30,6 @@ org.hibernate.test.jpa.fetch.FetchingTest#testJoinedOneToOne()
 
     > Open question as to how we want to expose this for mapping.  I am not a fan of existing approach where this is essentially a "new" fetch mode.  IMO, the fetch timing is delayed and the fetch strategy (how) is still open (SELECT, BATCH, SUBSELECT, etc).  This concept of extra laziness is really an additional hint with regard to laziness and that we should be protective of initializing the entire collection.  Therefore IMO this really should be a separate value.
 
-* \<timestamp.../\>
-org.hibernate.metamodel.spi.binding.UnsavedValueHbmTests
-org.hibernate.test.component.basic.ComponentTest
-org.hibernate.test.legacy.SQLFunctionsTest
-org.hibernate.test.ops.CreateTest
-org.hibernate.test.ops.DeleteTest
-org.hibernate.test.ops.MergeTest
-org.hibernate.test.stateless.StatelessSessionTest
-org.hibernate.test.timestamp.TimestampTest
-
     > Again, the schema should support this already.  `<timestamp/>` is exactly the same as `@Version @Temporal(..)` which in xml is `<version ...>...<temporal .../></version>`
 
 * \<...proxy=""\>
@@ -177,3 +167,5 @@ org.hibernate.test.mappingexception.MappingExceptionTest#testNotFound()
 org.hibernate.test.ondelete.OnDeleteTest
 org.hibernate.test.typeparameters.TypeParameterTest#testSave
 org.hibernate.test.version.VersionTest#testCollectionVersion()
+org.hibernate.test.component.basic.ComponentTest#testComponentQueries()
+org.hibernate.test.legacy.SQLFunctionsTest
