@@ -30,8 +30,6 @@ org.hibernate.test.jpa.fetch.FetchingTest#testJoinedOneToOne()
 
     > Open question as to how we want to expose this for mapping.  I am not a fan of existing approach where this is essentially a "new" fetch mode.  IMO, the fetch timing is delayed and the fetch strategy (how) is still open (SELECT, BATCH, SUBSELECT, etc).  This concept of extra laziness is really an additional hint with regard to laziness and that we should be protective of initializing the entire collection.  Therefore IMO this really should be a separate value.
 
-    > Again, the schema should support this already.  `<timestamp/>` is exactly the same as `@Version @Temporal(..)` which in xml is `<version ...>...<temporal .../></version>`
-
 * \<...proxy=""\>
 org.hibernate.test.annotations.xml.hbm.HbmWithIdentityTest
 org.hibernate.test.interfaceproxy.InterfaceProxyTest#testInterfaceProxies()
