@@ -18,7 +18,7 @@ org.hibernate.metamodel.spi.binding.basiccollections.HbmBasicCollectionBindingTe
 org.hibernate.metamodel.spi.binding.onetomany.HbmUnidirectionalOneToManyBindingTests
 org.hibernate.test.jpa.fetch.FetchingTest#testJoinedOneToOne()
 
-* <timestamp.../>
+* \<timestamp.../\>
 org.hibernate.metamodel.spi.binding.UnsavedValueHbmTests
 org.hibernate.test.component.basic.ComponentTest
 org.hibernate.test.legacy.SQLFunctionsTest
@@ -28,7 +28,7 @@ org.hibernate.test.ops.MergeTest
 org.hibernate.test.stateless.StatelessSessionTest
 org.hibernate.test.timestamp.TimestampTest
 
-* <...proxy="">
+* \<...proxy=""\>
 org.hibernate.test.annotations.xml.hbm.HbmWithIdentityTest
 org.hibernate.test.interfaceproxy.InterfaceProxyTest#testInterfaceProxies()
 
@@ -67,7 +67,7 @@ org.hibernate.test.tm.CMTTest
 * appears using component.field as the association path is failing
 org.hibernate.test.fetchprofiles.join.JoinFetchProfileTest
 
-* <filter> within a collection
+* \<filter\> within a collection
 org.hibernate.test.filter.DynamicFilterTest
 org.hibernate.test.subclassfilter.DiscrimSubclassFilterTest
 
@@ -125,7 +125,7 @@ org.hibernate.test.readonly.ReadOnlyVersionedNodesTest#*
 * named query return-join
 org.hibernate.test.resulttransformer.ResultTransformerTest
 
-* <import> (not sure what that would translate to)
+* \<import\> (not sure what that would translate to)
 org.hibernate.test.stats.StatsTest
 
 * no support for JaxbInheritanceType.UNION_SUBCLASS
