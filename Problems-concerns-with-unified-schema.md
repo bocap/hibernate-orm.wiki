@@ -1,0 +1,1 @@
+* Mismatch in that hbm.xml did not require "mapped superclass" to be explicit.  See tests in ehcache related to Item/VersionedItem as an example.
