@@ -12,6 +12,8 @@
 
 * OSGi tests temporarily disabled under HHH-9173.  Will re-evaluate once core and entitymanager are in a better place.
 
+    > Hard to say, as you don't mention any specific problems
+
 * multiple mappings of the same class, using different entity names (HBM's concept of "entity name" in general isn't really supported by JPA)
 org.hibernate.test.idgen.enhanced.sequence.BasicSequenceTest#testSequencePerEntity()
 org.hibernate.test.loadplans.plans.LoadPlanStructureAssertionTest
