@@ -20,6 +20,8 @@ org.hibernate.test.loadplans.plans.LoadPlanStructureAssertionTest
 org.hibernate.test.mixed.MixedTest
 org.hibernate.test.optlock.OptimisticLockTest
 
+    > But the schema should support this.  I made the `/entity@class` attribute optional in the unified schema (in JPA orm.xml xsd it is required).  The XSD also has `/entity@name` attribute; the open question there being whether we can use this as the HBM entity name, or do we need a separate `/entity@entity-name` attribute?
+
 * extra laziness
 org.hibernate.metamodel.spi.binding.UnidirectionalManyToManyBindingTests
 org.hibernate.metamodel.spi.binding.basiccollections.HbmBasicCollectionBindingTests
