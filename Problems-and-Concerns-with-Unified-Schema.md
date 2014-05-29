@@ -8,6 +8,8 @@
 
 * Envers tests temporarily disabled under HHH-7490.  See EnversJaxbRootProducer#addDocument and https://github.com/hibernate/hibernate-orm/commit/51d09c53cb2840bce4810657e33b6eea87bccddc#diff-5c01302b0d7f69715938704aa13e895cR162.  There was still some ongoing discussion about what exactly Envers should provide.  It's own jaxb bindings?
 
+    > Well the "problem" here is that Gail wanted to do this as an intermediate step where envers would produce HBM (either as DOM or as JAXB is really largely irrelevant).  Ultimately I think envers should produce bindings as in `org.hibernate.metamodel.spi.binding`
+
 * OSGi tests temporarily disabled under HHH-9173.  Will re-evaluate once core and entitymanager are in a better place.
 
 * multiple mappings of the same class, using different entity names (HBM's concept of "entity name" in general isn't really supported by JPA)
