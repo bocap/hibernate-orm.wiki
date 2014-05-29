@@ -149,6 +149,12 @@ org.hibernate.test.unionsubclass2.UnionSubclassTest
 
     > Yep, we'll need to add that (somehow)
 
+* unsaved-value on id (included in the schema) and version (not currently on the schema) -- not sure what that gets mapped to on annotations
+org.hibernate.metamodel.spi.binding.UnsavedValueHbmTests#testAssignedSimpleIdNonDefaultUnsavedValue
+org.hibernate.metamodel.spi.binding.UnsavedValueHbmTests#testIncrementSimpleIdNonDefaultUnsavedValue
+org.hibernate.metamodel.spi.binding.UnsavedValueHbmTests#testNonDefaultUnsavedVersion
+org.hibernate.metamodel.spi.binding.UnsavedValueHbmTests#testNonDefaultUnsavedTimestamp
+
 * UNINVESTIGATED
 org.hibernate.jpa.test.jee.OrmVersionTest
 org.hibernate.jpa.test.ops.GetLoadTest
