@@ -80,7 +80,7 @@ org.hibernate.test.filter.hql.JoinedFilteredBulkManipulationTest#testFilteredJoi
 * joined subclass not receiving filters defined by superclass
 org.hibernate.test.subclassfilter.JoinedSubclassFilterTest
 
-* hbm <join>
+* hbm \<join\>
 org.hibernate.test.hql.ASTParserLoadingOrderByTest
 org.hibernate.test.hql.CriteriaHQLAlignmentTest
 org.hibernate.test.hql.ScrollableCollectionFetchingTest
