@@ -1,6 +1,6 @@
-* Mismatch in that hbm.xml did not require "mapped superclass" to be explicit.  See tests in ehcache related to Item/VersionedItem as an example.  This is an issue when we transform hbm mappings that map whose field/methods are on the superclass.  One solution is to create the `<mapped-superclass/>` in these cases.
+* Mismatch in that hbm.xml did not require "mapped superclass" to be explicit.  See tests in ehcache related to Item/VersionedItem as an example.  This is an issue when we transform hbm mappings that map whose field/methods are on the superclass.  _One solution is to create the `<mapped-superclass/>` in these cases._
 
-* Not many unit tests directly use the new schema.  Nearly all are still HBM and rely on the transformer.  New tests need developed.
+* Not many unit tests directly use the new schema.  Nearly all are still HBM and rely on the transformer.  New tests need developed.  _The plan in my head is to complete the transformer, and then to code the build-time tasks and use it to transform all the existing HMB mappings; from there we would develop tests for specific problems with the tranformer._
 
 * Envers tests temporarily disabled under HHH-7490.  See EnversJaxbRootProducer#addDocument and https://github.com/hibernate/hibernate-orm/commit/51d09c53cb2840bce4810657e33b6eea87bccddc#diff-5c01302b0d7f69715938704aa13e895cR162.  There was still some ongoing discussion about what exactly Envers should provide.  It's own jaxb bindings?
 
