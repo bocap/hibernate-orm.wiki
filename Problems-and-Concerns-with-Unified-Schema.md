@@ -28,7 +28,7 @@ org.hibernate.metamodel.spi.binding.basiccollections.HbmBasicCollectionBindingTe
 org.hibernate.metamodel.spi.binding.onetomany.HbmUnidirectionalOneToManyBindingTests
 org.hibernate.test.jpa.fetch.FetchingTest#testJoinedOneToOne()
 
-    > That should be the `hbm-fetch-mode` attribute.  I saw it on some of the collection mappings; did I miss it one others?
+    > Open question as to how we want to expose this for mapping.  I am not a fan of existing approach where this is essentially a "new" fetch mode.  IMO, the fetch timing is delayed and the fetch strategy (how) is still open (SELECT, BATCH, SUBSELECT, etc).  This concept of extra laziness is really an additional hint with regard to laziness and that we should be protective of initializing the entire collection.  Therefore IMO this really should be a separate value.
 
 * \<timestamp.../\>
 org.hibernate.metamodel.spi.binding.UnsavedValueHbmTests
