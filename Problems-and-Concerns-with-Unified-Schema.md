@@ -1,6 +1,6 @@
 * Mismatch in that hbm.xml did not require "mapped superclass" to be explicit.  See tests in ehcache related to Item/VersionedItem as an example.  This is an issue when we transform hbm mappings that map whose field/methods are on the superclass.  
 
-    _One solution is to create the `<mapped-superclass/>` in these cases.
+    <font color='blue'>One solution is to create the `<mapped-superclass/>` in these cases.</font>
 
 * Not many unit tests directly use the new schema.  Nearly all are still HBM and rely on the transformer.  New tests need developed.  
 
