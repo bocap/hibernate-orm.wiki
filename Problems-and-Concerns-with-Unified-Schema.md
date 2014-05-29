@@ -28,6 +28,8 @@ org.hibernate.metamodel.spi.binding.basiccollections.HbmBasicCollectionBindingTe
 org.hibernate.metamodel.spi.binding.onetomany.HbmUnidirectionalOneToManyBindingTests
 org.hibernate.test.jpa.fetch.FetchingTest#testJoinedOneToOne()
 
+    > That should be the `hbm-fetch-mode` attribute.  I saw it on some of the collection mappings; did I miss it one others?
+
 * \<timestamp.../\>
 org.hibernate.metamodel.spi.binding.UnsavedValueHbmTests
 org.hibernate.test.component.basic.ComponentTest
@@ -38,9 +40,13 @@ org.hibernate.test.ops.MergeTest
 org.hibernate.test.stateless.StatelessSessionTest
 org.hibernate.test.timestamp.TimestampTest
 
+    > Again, the schema should support this already.  `<timestamp/>` is exactly the same as `@Version @Temporal(..)` which in xml is `<version ...>...<temporal .../></version>`
+
 * \<...proxy=""\>
 org.hibernate.test.annotations.xml.hbm.HbmWithIdentityTest
 org.hibernate.test.interfaceproxy.InterfaceProxyTest#testInterfaceProxies()
+
+    > Again, schema has this already... `/entity@lazy` \+ `/entity@proxy`
 
 * New schema only defines batch-size at the class level, not collections.
 org.hibernate.test.batchfetch.BatchFetchTest
@@ -103,6 +109,8 @@ org.hibernate.test.join.OptionalJoinTest
 org.hibernate.test.onetomany.OneToManyTest
 org.hibernate.test.onetoone.link.OneToOneLinkTest
 
+    > `<join/>` is equivalent to `<secondary-table/>`.  What specifically is the problem here?
+
 * The following all use variations of the same mapping, but it seems *really* off.  Ex: Many of the classes have an inverse <one-to-many class="Info"/> w/ a <key column="col_plan"/> but the Info class has no associations, Contract#parties should probably be inverse, etc.  Re-evaluate the whole mapping.
 org.hibernate.test.immutable.entitywithmutablecollection.inverse.EntityWithInverseManyToManyTest
 org.hibernate.test.immutable.entitywithmutablecollection.inverse.VersionedEntityWithInverseManyToManyTest
@@ -120,6 +128,8 @@ org.hibernate.test.interceptor.InterceptorTest#testPrepareStatementIntercept()
 org.hibernate.test.interceptor.InterceptorTest#testPropertyIntercept()
 org.hibernate.test.interceptor.InterceptorTest#testPropertyIntercept2()
 
+    > Its there... `/entity/select-before-update`
+
 * metamodel doesn't appear to be able to handle the composite-id key-many-to-one's on-delete (translated to @OnDelete)
 org.hibernate.test.keymanytoone.unidir.ondelete.KeyManyToOneCascadeDeleteTest
 
@@ -129,19 +139,27 @@ org.hibernate.test.orphan.one2one.fk.composite.DeleteOneToOneOrphansTest
 org.hibernate.test.orphan.one2one.fk.reversed.unidirectional.DeleteOneToOneOrphansTest#testOrphanedWhileManaged()
 org.hibernate.test.orphan.one2one.fk.reversed.unidirectional.DeleteOneToOneOrphansTest#testReplacedWhileManaged()
 
+    > Probably many-to* here is a misnomer.  Not all many-to-* support orphan removal; only collections and one-to-one.
+
 * for some reason, the SF statistics are off -- not sure if it's due to insertable/updatable, cascading, etc., all of which are working elsewhere
 org.hibernate.test.readonly.ReadOnlyVersionedNodesTest#*
 
 * named query return-join
 org.hibernate.test.resulttransformer.ResultTransformerTest
 
+    > Yeah, this is missing; JPA does not support this in result-set-mapping.  We'll need to add
+
 * \<import\> (not sure what that would translate to)
 org.hibernate.test.stats.StatsTest
+
+    > It's there... `/entity-mappings/import`
 
 * no support for JaxbInheritanceType.UNION_SUBCLASS
 org.hibernate.test.unionsubclass.UnionSubclassTest
 org.hibernate.test.unionsubclass.alias.SellCarTest
 org.hibernate.test.unionsubclass2.UnionSubclassTest
+
+    > Yep, we'll need to add that (somehow)
 
 * UNINVESTIGATED
 org.hibernate.jpa.test.jee.OrmVersionTest
