@@ -118,6 +118,7 @@ org.hibernate.test.resulttransformer.ResultTransformerTest
 
 * \<import\> is in the schema, but not mocked -- how to handle within annotations?
 org.hibernate.test.stats.StatsTest
+org.hibernate.test.mapcompelem.MapCompositeElementTest#testQueryMapCompositeElement
 
 * no support for JaxbInheritanceType.UNION_SUBCLASS
 org.hibernate.test.unionsubclass.UnionSubclassTest
