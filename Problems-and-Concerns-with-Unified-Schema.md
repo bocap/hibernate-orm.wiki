@@ -36,15 +36,21 @@ org.hibernate.test.manytomany.batchload.BatchedManyToManyTest
 org.hibernate.test.version.db.DbVersionTest
 org.hibernate.test.where.WhereTest
 
+    > Yes it needs to be added to collections as well.
+
 * MultipleBagFetchException (bags appear to be transformed and mocked properly, so a bit confused about the cause)
 org.hibernate.test.cid.CompositeIdTest#testCompositeIds()
 org.hibernate.test.cid.CompositeIdTest#testMultipleCollectionFetch()
+
+    > That would indicate to me that they actually aren't bound properly, or maybe that Binder does not handle them properly.
 
 * formulas as map keys
 org.hibernate.test.collection.map.PersistentMapTest
 org.hibernate.test.extralazy.ExtraLazyTest
 org.hibernate.test.joinfetch.JoinFetchTest
 org.hibernate.test.map.MapIndexFormulaTest
+
+    > Yes we need to add support for this.  Its missing in the schema.  Is it supported in annotations?
 
 * association formulas
 org.hibernate.test.jpa.fetch.FetchingTest#testSpecialOneToOne()
@@ -56,14 +62,20 @@ org.hibernate.test.onetoone.formula.OneToOneFormulaTest
 org.hibernate.test.typedmanytoone.TypedManyToOneTest
 org.hibernate.test.unconstrained.UnconstrainedTest
 
+    > Need to think through this one..
+
 * EntityMode.MAP
 org.hibernate.test.entitymode.map.basic.DynamicClassTest
 org.hibernate.test.legacy.MapTest
 org.hibernate.test.onetoone.nopojo.DynamicMapOneToOneTest
 org.hibernate.test.tm.CMTTest
 
+    > This needs to work, and mostly should work.  I'll need to look through the failures to see where it breaks down.  Do you map them to "annotations"?  That part is much the same as the deal above wrt entity-name.
+
 * appears using component.field as the association path is failing
 org.hibernate.test.fetchprofiles.join.JoinFetchProfileTest
+
+    > Need to look at failure...
 
 * \<filter\> within a collection
 org.hibernate.test.filter.DynamicFilterTest
