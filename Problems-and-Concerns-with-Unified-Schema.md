@@ -120,6 +120,8 @@ org.hibernate.test.resulttransformer.ResultTransformerTest
 org.hibernate.test.stats.StatsTest
 org.hibernate.test.mapcompelem.MapCompositeElementTest#testQueryMapCompositeElement
 
+    > This is similar design question to other "PU-scoped" metadata.  Essentially, imports is a big `Map` across the entire `Metadata`/`SessionFactory`.  So annotation-wise, there is nothing to mock.  The way Strong initially handle this kind of information was to create psuedo-annotations and bind those up in the mocker.  Not at all a fan of that.  IMO the mocker ought to create a OO view of the "PU-scoped" metadata (`<persistence-unit-metadata/>` + select settings) in addition to augmenting the annotations. 
+
 * no support for JaxbInheritanceType.UNION_SUBCLASS
 org.hibernate.test.unionsubclass.UnionSubclassTest
 org.hibernate.test.unionsubclass.alias.SellCarTest
