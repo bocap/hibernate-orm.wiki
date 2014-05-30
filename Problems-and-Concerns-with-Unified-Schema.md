@@ -81,7 +81,7 @@ org.hibernate.test.subclassfilter.JoinedSubclassFilterTest
 * null rows attempted on secondary table, even though optional <join> is handled in EntityMocker
 org.hibernate.test.onetoone.link.OneToOneLinkTest
 
-* <join> with optional=true.  If it's a simple @SecondaryTable, that's easy enough -- Hibernate @Table w/ optional=true and appliesTo.  But something like this is also possible: https://gist.github.com/brmeyer/afac86cfaa6fac3232bf.  If the <join> is optional, but the table's owning side is *not* a @SecondaryTable (<set> with a typical join table, and therefore no optional attribute), I'm not sure of the best way to resolve that.  Ie, if the inverse use of the secondary table is optional, but the owning side doesn't have it set, how to handle?
+* <join> with optional=true.  If it's a simple @SecondaryTable, that's easy enough -- Hibernate @Table w/ optional=true and appliesTo.  But something like this is also possible: https://gist.github.com/brmeyer/afac86cfaa6fac3232bf.  If the <join> is optional, but the table's owning side is *not* a @SecondaryTable (<set> with a typical join table, and therefore no optional attribute), I'm not sure of the best way to resolve that.  Ie, if the inverse use of the secondary table is optional, but the owning side doesn't have it set, how to handle?  Note that I added an optional attribute to the schema's secondary-table, but not sure if that was correct.
 org.hibernate.test.immutable.entitywithmutablecollection.noninverse.EntityWithNonInverseOneToManyJoinTest
 org.hibernate.test.immutable.entitywithmutablecollection.inverse.VersionedEntityWithInverseOneToManyJoinFailureExpectedTest
 org.hibernate.test.immutable.entitywithmutablecollection.noninverse.VersionedEntityWithNonInverseOneToManyJoinTest
