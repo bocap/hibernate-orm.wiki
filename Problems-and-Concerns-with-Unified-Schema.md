@@ -63,6 +63,10 @@ org.hibernate.test.typedmanytoone.TypedManyToOneTest
 org.hibernate.test.unconstrained.UnconstrainedTest
 
     > Need to think through this one..
+    
+    > BRETT (from old notes):
+    > (02:51:13 PM) sebersole: brmeyer1: i think this is one of the "extension points" that needs done. aka, a @PrimaryKeyJoinColumnsOrFormulas
+    > (02:51:45 PM) sebersole: similar to our @JoinColumnsOrFormulas
 
 * EntityMode.MAP
 org.hibernate.test.entitymode.map.basic.DynamicClassTest
