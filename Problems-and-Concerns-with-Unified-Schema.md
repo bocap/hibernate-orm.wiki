@@ -116,10 +116,8 @@ org.hibernate.test.resulttransformer.ResultTransformerTest
 
     > Yeah, this is missing; JPA does not support this in result-set-mapping.  We'll need to add
 
-* \<import\> (not sure what that would translate to)
+* \<import\> is in the schema, but not mocked -- how to handle within annotations?
 org.hibernate.test.stats.StatsTest
-
-    > It's there... `/entity-mappings/import`
 
 * no support for JaxbInheritanceType.UNION_SUBCLASS
 org.hibernate.test.unionsubclass.UnionSubclassTest
