@@ -79,7 +79,6 @@ org.hibernate.test.filter.hql.JoinedFilteredBulkManipulationTest#testFilteredJoi
 org.hibernate.test.subclassfilter.JoinedSubclassFilterTest
 
 * hbm \<join\>
-org.hibernate.test.hql.ASTParserLoadingOrderByTest
 org.hibernate.test.hql.CriteriaHQLAlignmentTest
 org.hibernate.test.hql.ScrollableCollectionFetchingTest
 org.hibernate.test.hql.WithClauseTest
@@ -88,10 +87,9 @@ org.hibernate.test.immutable.entitywithmutablecollection.noninverse.EntityWithNo
 org.hibernate.test.immutable.entitywithmutablecollection.noninverse.VersionedEntityWithNonInverseOneToManyJoinTest
 org.hibernate.test.join.JoinTest
 org.hibernate.test.join.OptionalJoinTest
-org.hibernate.test.onetomany.OneToManyTest
-org.hibernate.test.onetoone.link.OneToOneLinkTest
 
-    > `<join/>` is equivalent to `<secondary-table/>`.  What specifically is the problem here?
+* null rows attempted on secondary table, even though optional <join> is handled in EntityMocker
+org.hibernate.test.onetoone.link.OneToOneLinkTest
 
 * The following all use variations of the same mapping, but it seems *really* off.  Ex: Many of the classes have an inverse <one-to-many class="Info"/> w/ a <key column="col_plan"/> but the Info class has no associations, Contract#parties should probably be inverse, etc.  Re-evaluate the whole mapping.
 org.hibernate.test.immutable.entitywithmutablecollection.inverse.EntityWithInverseManyToManyTest
@@ -170,3 +168,4 @@ org.hibernate.test.typeparameters.TypeParameterTest#testSave
 org.hibernate.test.version.VersionTest#testCollectionVersion()
 org.hibernate.test.component.basic.ComponentTest#testComponentQueries()
 org.hibernate.test.legacy.SQLFunctionsTest
+org.hibernate.test.onetomany.OneToManyTest
