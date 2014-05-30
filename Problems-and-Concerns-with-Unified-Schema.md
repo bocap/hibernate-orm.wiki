@@ -97,14 +97,6 @@ org.hibernate.test.immutable.entitywithmutablecollection.noninverse.VersionedEnt
 * mapping looks off: Membership and subclass have Serializable id, but mapping uses type=long
 org.hibernate.test.manytomanyassociationclass.surrogateid.generated.ManyToManyAssociationClassGeneratedIdTest
 
-* select-before-update
-org.hibernate.test.interceptor.InterceptorTest#testInitiateIntercept()
-org.hibernate.test.interceptor.InterceptorTest#testPrepareStatementIntercept()
-org.hibernate.test.interceptor.InterceptorTest#testPropertyIntercept()
-org.hibernate.test.interceptor.InterceptorTest#testPropertyIntercept2()
-
-    > Its there... `/entity/select-before-update`
-
 * metamodel doesn't appear to be able to handle the composite-id key-many-to-one's on-delete (translated to @OnDelete)
 org.hibernate.test.keymanytoone.unidir.ondelete.KeyManyToOneCascadeDeleteTest
 
