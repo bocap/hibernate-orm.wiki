@@ -30,3 +30,13 @@ _The use of package names for this is unfortunately not granular enough oftentim
 In terms of compatibility considerations, the SPI categorization is unfortunately too broad.  We have been working on defining it in a more granular fashion.  A good high level break down (good enough for this discussion anyway) is:
 * The contract itself.  E.g., the interfaces a "cache provider" would implement to provide caching services as an integration.
 * Inputs and outputs defined as part of those SPI contracts.
+
+## The "rules"
+
+With the understanding of versioning philosophy and categorizations, we can now discuss the expectations users  should have in terms of backwards compatibility (forward compatibility is not discussed here).
+
+First and foremost, API contracts should be considered stable across all releases in a family.  For example, if you develop an application initially using Hibernate version 4.0.0 and the application only uses Hibernate's API contracts the expectation is that you can drop in any newer Hibernate 4.x version and it will JustWork.  Newer releases within a family might **add to** an API, but they should alter or remove.
+
+SPI contracts should be considered stable within a release family, not necessarily across different release families.  We do strive to maintain backwards compatibility for SPI contracts across families, it is just not guaranteed.
+
+Users should have no expectations of any kind for compatibility when it comes to "internal" code.
