@@ -2,14 +2,31 @@ Compatibility refers to the ability of one version of a software component to wo
 
 In an ideal world, this backwards compatibility would be maintained indefinitely.  In the real world, as software is developed over time and evolves it is sometimes necessary to change signatures of methods and constructors or to refactor the code in ways (e.g. package changes) that might be disruptive to this backwards compatibility.  Here we will discuss the considerations and guidelines followed by the Hibernate team in regards to this.
 
-The first thing to understand is that we conceptually divide the classes of the codebase into 3 broad categorizations: API, SPI, and internal (or private, or implementation, or...).  To quickly define these:
+There are 2 topics related discussions when discussing .
 
+
+## Versioning Philosophy
+
+The first topic when discussing our view on compatibility is how we name versions and the semantics of that.  For the most part we follow the guidelines as defined by [JBoss Project Versioning Guidelines](https://community.jboss.org/wiki/JBossProjectVersioning), so that is a good background material.  
+
+Hibernate, however, applies some additional semantics.  As mentioned in the project page the first number is the major version; the second number is the minor version.  Hibernate considers the {major}.{minor} combination a release "family".  We will discuss the implication of release families on compatibility below.
+
+OSGi/JBoss refer to the next number in the version as the "micro".  For Hibernate, this correlates to maintenance/bugfix releases within a release family.  Again, we will discuss the implications of this below.
+
+
+## Code Categorizations
+
+We conceptually divide the classes of the codebase into 3 broad categorizations:
 * The API is the set of contracts exposed to the application.  For example, Session#save.  It represents the intended means for the application to interact with Hibernate.  Specifically speaking, this is code that we fully expect to be directly linked to (by the compiler) as part of your application bytecode.
-* An SPI represents an "integration point" with Hibernate and the contracts needed to perform those integrations.  
+* An SPI represents an "integration point" with Hibernate and the contracts needed to perform those integrations. 
 * The internals are classes and code meant only for Hibernate usage internally.
+
+For the most part we try to denote these distinctions through the placement of classes into packages.  Classes in packages with _internal_ in the name are part of that internals categorization.  Classes in packages with _spi_ in the name are part of the SPI.  Classes in packages with neither _internal_ nor _spi_ in the name are considered part of the API.  
+
+_Grouping code into packages in this manner is an ongoing process and is still incomplete.  The reason we could not do it en masse is, oddly, backwards compatibility._
+
+_The use of package names for this is unfortunately not granular enough oftentimes.  Ultimately I would envision a better solution (annotations?)_
 
 In terms of compatibility considerations, the SPI categorization is unfortunately too broad.  We have been working on defining it in a more granular fashion.  A good high level break down (good enough for this discussion anyway) is:
 * The contract itself.  E.g., the interfaces a "cache provider" would implement to provide caching services as an integration.
 * Inputs and outputs defined as part of those SPI contracts.
-
-The other thing that plays into compatibility considerations is the actual "jump" in version we are talking about.  Which gets into our versioing philosophy too.  We consider the first number the major version.  Hibernate ORM has had 4 major versions: 1, 2, 3 and 4.  Major versions also have one or more families of releases, which is the second number (4.0 versus 4.1 versus 4.2 e.g.).  And then finally we have maintenance releases within those families, which is the 3rd number.
