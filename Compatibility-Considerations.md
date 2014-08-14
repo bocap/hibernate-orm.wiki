@@ -35,7 +35,7 @@ In terms of compatibility considerations, the SPI categorization is unfortunatel
 
 With the understanding of versioning philosophy and categorizations, we can now discuss the expectations users  should have in terms of compatibility:
 
-### API
+#### API
 
 API contracts should be considered stable across all releases within a major version (3.x or 4.x, etc).  For example, if you develop an application initially using Hibernate version 4.0.0 and the application only relies on the defined APIs, the expectation is that you can drop in any newer Hibernate 4.x version and it will JustWork.  This is what is called backwards compatibility: meaning that any changes done in 4.3, e.g., are done in such a way as to remain compatible with older (backward) versions all the way back to 4.0.  I personally find the terms confusing because I think of it in terms of "porting" the application forward to use a newer version of a library.  The the standard term for this is backward compatibility.
 
@@ -45,10 +45,10 @@ So within a major version we guarantee APIs to be backwards compatible, but not 
 
 _There are times when exceptions to this need to be made.  E.g., if the design of the API itself is deemed to be problematic._
 
-### SPI
+#### SPI
 
 SPI contracts should be considered stable within a release family, not necessarily across different release families.  We do strive to maintain backwards compatibility for SPI contracts across families, it is just not guaranteed.
 
-### Internals
+#### Internals
 
 Users should have no expectations of any kind for compatibility when it comes to "internal" code.
