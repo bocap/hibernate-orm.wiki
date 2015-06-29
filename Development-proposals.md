@@ -25,3 +25,7 @@ Proposals which have fully incubated (or at least incubated enough to start proo
 Past proposals which are fully developed.
 
 * [OSGi Support](Proposal--OSGi)
+
+## Misc
+
+* [Bootstrap considerations](Bootstrap-considerations)
