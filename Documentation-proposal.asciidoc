@@ -1,12 +1,12 @@
 Overall I propose we have the following documents:
 
-* Hibernate Manual - The main reference manual.  The intention is to overhaul the reference manual and re-integrate
+* `Hibernate Manual` - The main reference manual.  The intention is to overhaul the reference manual and re-integrate
  	the pertinent information from the dev-guide.  We'd need to determine whether a separate dev-guide still makes
  	sense.  The intention for the dev-guide was always to describe SPI/integration concerns.  However some "user
  	information" definitely made its way in there.
-* Hibernate Domain Model Mapping - Discussion of annotations and hbm.xml mapping of the domain model.  This is such a
+* `Hibernate Domain Model Mapping` - Discussion of annotations and hbm.xml mapping of the domain model.  This is such a
  	massive topic that it is already split into multiple chapters in the existing manual.
-* Dev Guide - if we decide we wish to keep that doc separate.  The name should be more like "Hibernate Integrations Guide".
+* `Dev Guide` - if we decide we wish to keep that doc separate.  The name should be more like "Hibernate Integrations Guide".
 
 
 == Proposed topics - Hibernate Manual
