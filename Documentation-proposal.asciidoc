@@ -30,6 +30,10 @@ The intent here is to discuss the purely Java aspects of defining a domain model
 separate doc for decribing how to map a domain model.
 
 
+=== Bootstrapping
+
+Move the content from the bootstrapping topical guides.
+
 === Persistence Context
 
 Discuss Session/EntityManager as a persistence context in regards to state (managed, transient, detached) transitions.
