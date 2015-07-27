@@ -1,6 +1,3 @@
-= Documentation proposal
-:toc:
-
 The intention is to overhaul the reference manual and re-integrate the pertinent information from the dev-guide.
 We'd need to determine whether a separate dev-guide still makes sense.  The intention for the dev-guide was always to
 describe SPI/integration concerns.  However some "user information" definitely made its way in there.
