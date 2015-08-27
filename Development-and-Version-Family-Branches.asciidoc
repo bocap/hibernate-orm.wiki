@@ -12,7 +12,7 @@ For example if 1.0 is the current stable release family, then the 1.0 branch is 
 
 ## Red Hat support offerings
 
-Red Hat offers support for Hibernate as part of many of its product offerings.  The support timeframe for these Red Hat product offerings is many years.  This has an impact on the "active development" strategy.  
+Red Hat offers support for Hibernate as part of many of its http://hibernate.org/orm/support/[product offerings].  The support timeframe for these Red Hat product offerings is many years.  This has an impact on the "active development" strategy.  
 
 Above we gave the example of the 1.0 branch no longer being actively developed after 2.0 becomes stable.  However if Red Hat has included 1.0 in one of these product offerings then we may need to fix bugs found in the products during that product support timeframe.  So we do continue to apply fixes to that 1.0 branch, but in a very limited way.
 
@@ -20,6 +20,6 @@ First we only fix bugs.  We do not apply new features.  We do not apply enhancem
 
 Second, we never apply changes to any API or SPI.
 
-Third, the bug must come from a Red Hat customer case.
+Third, the bug must be critical or come from a Red Hat customer case.
 
 The focus in the Red Hat support offerings is stability.  Ideally only critical bug fixes are included.  This helps ensure "enterprise-class stability".
