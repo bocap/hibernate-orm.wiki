@@ -49,3 +49,10 @@ One option is to make these "mapping local" defaults into annotations - i.e., `@
 I like this option.  The easiest is to limit this annotation to TYPE target.  PACKAGE target would be great too (allowing a hierarchical resolution) but would require more work.
 
 Another option would be to somehow build the "entity binding context" relative to the xml.
+
+
+### package name defaults specifically
+
+(see comments in `org.hibernate.boot.model.source.internal.hbm.HbmXmlTransformer#getFullyQualifiedClassName`)
+
+Basically comes down to whether the extended orm.xml schema should support the idea of setting package names per mapping document.  This effects how we transform hbm.xml.
