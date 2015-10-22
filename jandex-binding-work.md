@@ -34,7 +34,7 @@ For reference, the definable defaults in `<persistence-unit-defaults/>` include:
 * (hbm) auto-import
 * (hbm) default-lazy
 
-_To be honest, in retrospect I'd lean towards removing the Hibernate-specific elements from `<persistence-unit-defaults/>`_
+_To be honest, in retrospect I'd lean towards removing the Hibernate-specific elements from `<persistence-unit-defaults/>`_.  I'd still like to explore an extended form of `persistence.xml`, which imo is a much better place for this stuff.
 
 One option is to make these "mapping local" defaults into annotations - i.e., `@LocalDefaults` with schema, catalog, etc (package would make no sense).  
 
