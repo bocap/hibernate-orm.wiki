@@ -2,6 +2,8 @@ A page to collect proposals, todos and follow-up work in regards to the ongoing 
 
 ## Unified mapping (XML) schema
 
-* Deprecate `hbm.xml` source
-* Provide a "unified" `orm.xml` schema 
-* Temporarily provide transformation (both on-the-fly and build-time) of `hbm.xml` to this new schema
+https://hibernate.atlassian.net/browse/HHH-8893
+
+Essentially:
+* Provide an "extended" `orm.xml` schema which adds Hibernate-specific definitions "on top of" the JPA orm.xml schema
+* Deprecate `hbm.xml` source and temporarily provide transformation (both on-the-fly and build-time) of `hbm.xml` to this new schema
