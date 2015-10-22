@@ -23,7 +23,7 @@ Definable defaults include at this level:
 The problem is that there is no corollary in annotations.  `<persistence-unit-defaults/>` does not have the same semantic (its per-SF/EMF, as opposed to per-mapping).  
 
 For reference, the definable defaults in `<persistence-unit-defaults/>` include:
-* (jpa) AccessType
+* (jpa) AccessType (as opposed to Hibernate's caching AccessType)
 * (jpa) catalog
 * (jpa) schema
 * (jpa) entity-listeners
@@ -46,4 +46,6 @@ One option is to make these "mapping local" defaults into annotations - i.e., `@
     @Entity
     public class ...
 
-Another option would be to somehow build the "entity binding context" relative to the xml.  I prefer the explicit annotation option.
+I like this option.  The easiest is to limit this annotation to TYPE target.  PACKAGE target would be great too (allowing a hierarchical resolution) but would require more work.
+
+Another option would be to somehow build the "entity binding context" relative to the xml.
