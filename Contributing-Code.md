@@ -23,12 +23,14 @@ Do yo thang
 ### Commit
 Commit the changes.  Be sure to use the JIRA issue key in the commit message.  
 
-_Prior to commiting, if you want to pull in the latest upstream changes (highly appreciated btw), please use rebasing rather than merging.  Merging creates "merge commits" that really muck up the project timeline._
+_Prior to committing, if you want to pull in the latest upstream changes (highly appreciated btw), please use rebasing rather than merging.  Merging creates "merge commits" that really muck up the project timeline._
 
 ### Push
 This is pushing the changes to your fork of the upstream repo.  Assuming the GitHub remote to your fork is named origin (which is the Git default on clone, although most people change these around based on personal taste): `git push origin HHH-123`
 
 ### Initiate the pull request
 See http://help.github.com/send-pull-requests/ for details.  After the pull request has been sent, add its URL to the JIRA as a comment.
+
+Be sure to see https://github.com/hibernate/hibernate-orm/wiki/Jira-Report-Expectations#in-general for a discussion of what to expect.
 
 ### Profit!
