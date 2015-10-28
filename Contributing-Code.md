@@ -1,7 +1,7 @@
 Intended mainly as a guide for folks that want to contribute that may not be familiar with Git and/or GitHub, although covers some specific "Hibernate way" stuff as well.
 
 ### JIRA issue
-First thing is to make sure there is a JIRA issue that covers the changes you propose.  If not, create one.  The Hibernate JIRA is hosted at https://hibernate.onjira.com
+First thing is to make sure there is a JIRA issue that covers the changes you propose.  If not, create one.  The Hibernate JIRA is hosted at https://hibernate.atlassian.net
 
 ### Fork the repo
 See http://help.github.com/fork-a-repo for details.
